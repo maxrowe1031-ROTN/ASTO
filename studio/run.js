@@ -28,6 +28,7 @@ import { loadEnv } from './env.js';
 import { MIN_PAIR_COUNT, DEFAULT_PAIR_COUNT, MAX_PAIR_COUNT } from './pipeline-config.js';
 import { pickFreshSubject } from './subject.js';
 import { slugify } from './slug.js';
+import { morningDateFromSlug, morningDateFromRunId, assertMorningWindow, guardMorningTransport } from './morning-window.js';
 
 const RUNS_DIR = fileURLToPath(new URL('./runs/', import.meta.url));
 const FIXTURES_DIR = fileURLToPath(new URL('./fixtures/responses/', import.meta.url));
@@ -131,11 +132,19 @@ export function briefFor({ index, theme, count, mock = false, autoRevise = true,
 
 async function main(argv) {
   const options = parseArgv(argv);
-  loadEnv();
   const store = createRunStore({ rootDir: RUNS_DIR });
-  const transport = options.mock
+  // Protect even queued invocations carrying the old automation command. Resume
+  // uses the saved slug, never a new date supplied by a caller. Manual Studio
+  // authoring and fixture runs keep their existing behavior.
+  const morningDate = options.mock ? null : options.runId
+    ? morningDateFromRunId(store.readManifest(options.runId).runId)
+    : morningDateFromSlug(options.slug);
+  if (morningDate) assertMorningWindow(morningDate);
+  loadEnv();
+  const baseTransport = options.mock
     ? createMockTransport({ fixturesDir: FIXTURES_DIR })
     : createAnthropicTransport();
+  const transport = morningDate ? guardMorningTransport(baseTransport, morningDate) : baseTransport;
 
   let runId = options.runId;
   if (runId === null) {
@@ -148,6 +157,7 @@ async function main(argv) {
       options.theme === null
         ? await pickFreshSubject({ store, transport })
         : null;
+    if (morningDate) assertMorningWindow(morningDate);
     const brief = briefFor({
       index,
       theme: options.theme,

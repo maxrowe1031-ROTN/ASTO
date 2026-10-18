@@ -3516,6 +3516,16 @@ published board a day is the need; at a ~50% approval rate two candidates roughl
 pace, and the calendar buffer absorbs a thin day. **Reconsider when** the buffer of
 scheduled boards ahead falls below ~30 days.
 
+**Amended 2026-10-18 — skip missed mornings (Max).** Keep the daily 08:00
+America/Denver private review routine, with an exclusive 09:00 cutoff. Missed
+scheduled dates are skipped, never backfilled. Recheck before generation/resume,
+each paid request, and immediately before email. A request already in flight may
+finish and save its output; no subsequent paid call or late email is allowed.
+Preserve completed and partial candidates for manual review. Future mornings stay
+active. The operational policy is `studio/MORNING-REVIEW.md`; the email gate is
+agent-enforced because Gmail sending lives outside the pipeline. This amendment
+supersedes the earlier send-when-finished wording, not the public puzzle calendar.
+
 ### D-38 — Pipeline slim-down 1: the Pair Author starts at medium (2026-10-07)
 
 **Why now.** Max: he wants to keep running ASTO and adding puzzles, but the pipeline is too

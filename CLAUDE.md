@@ -146,6 +146,11 @@ Headless **PuzzleEngine** → read-only **views** → one thin **GameController*
 
 ## 6. The Studio
 
+**Private morning automation:** read `studio/MORNING-REVIEW.md` before any morning
+candidate generation, resume, or email. Max’s October 18 skip-missed rule supersedes
+older prompts: no automatic work or email at or after 09:00 America/Denver or outside
+the scheduled date. Preserve expired artifacts; never backfill missed days.
+
 Every substantial project gives Max a local, web-based surface where he can see what's
 going on and functionally change things — through the project's real public seams, which
 makes the Studio double as proof the architecture is clean.

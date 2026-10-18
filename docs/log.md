@@ -2,6 +2,36 @@
 
 Append-only build history. Newest first. Written by `/wrapup`, read by `/warmup`.
 
+## 2026-10-18 — Skip missed private morning reviews
+
+- **Max's direction:** if the Mac misses the morning while he is busy/traveling,
+  skip that day instead of catching up. Daily 08:00 America/Denver remains active;
+  09:00 is now an exclusive cutoff. Normal slightly-early scheduler dispatch is allowed.
+- **Changed:** the existing Codex heartbeat prompt (same ID, target and recurrence),
+  `studio/MORNING-REVIEW.md`, CLI morning-slot/resume guards before credentials,
+  and a clock check before every paid transport call. Added a read-only date gate
+  for the agent immediately before email. An in-flight request may finish and save;
+  no subsequent request or late automatic email. Existing candidates stay intact.
+- **Verified:** fake-clock tests cover missed morning, multiple missed days, next
+  eligible day, Denver/UTC boundaries, both DST transitions, exact cutoff and
+  overrun/sleep. Actual CLI rejects old new/resume commands before credentials;
+  email gate rejects stale/missing dates. Full suite passed; final cutoff adjustment
+  rechecked with the targeted eight-test suite. No paid generation or test email.
+- **Scheduler evidence:** the app API returned “Automations are only supported for
+  local threads.” Updated its existing TOML with a backup; read-only SQLite inspection
+  subsequently confirmed exact prompt synchronization, ACTIVE, unchanged recurrence,
+  zero queued items, and next nominal run October 18 at 14:00 UTC (08:00 Denver).
+  No scheduler database was edited. Scheduler-level misfire prevention is unavailable;
+  the earliest repository/agent gates skip stale dispatches. Gmail's send gate remains
+  agent-enforced; already-submitted messages can arrive after the cutoff.
+- **Concurrent old work:** October 17 candidates already existed, and the old invocation
+  reported sending its late email at 03:12 UTC October 18, before prompt activation.
+  The following overdue invocation ended quietly at 03:13:58 UTC. Preserved all boards,
+  emails and unrelated working-tree changes. Public puzzle publication unchanged.
+- **Review:** local diff/behavior review; no independent/plugin review. CLI guards
+  cover reserved morning slots; manual Studio authoring remains available.
+- **Next:** observe the next eligible morning without forcing a generation or email.
+
 ## 2026-10-13 — The pipeline's API bill goes to plan credits
 
 Max: *"can we figure out how to eliminate my api costs for making the puzzles"* — the
