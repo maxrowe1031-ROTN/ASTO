@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-11-02t15-14-00-716z-morning-2026-11-02-2",
+  "title": "Moorland Life",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "worker and the tool of their trade",
+      "explanation": "Each worker is defined by the tool that does their job: the shepherd swings a crook, the peat cutter swings a spade.",
+      "pairs": [
+        [
+          "shepherd",
+          "crook"
+        ],
+        [
+          "peat cutter",
+          "spade"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "moorland occupation",
+        "tool"
+      ]
+    },
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "creature and the thing that belongs to it",
+      "explanation": "Both pairs name a creature alongside something that is simply theirs, one built, one carried in the body.",
+      "pairs": [
+        [
+          "skylark",
+          "nest"
+        ],
+        [
+          "adder",
+          "venom"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "moorland wildlife",
+        "possession"
+      ]
+    },
+    {
+      "id": "set-cause-effect",
+      "relationshipLabel": "something that acts and the result it produces",
+      "explanation": "A sundew's sticky leaves guarantee a trapped insect, just as acidic soil guarantees stunted trees — cause locked to effect.",
+      "pairs": [
+        [
+          "sundew",
+          "trapped insect"
+        ],
+        [
+          "acidic soil",
+          "stunted trees"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "ecology",
+        "cause and effect"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "two ends of a landscape feature's span",
+      "explanation": "A ridge drops to its valley and a river's source runs to its mouth — each pair marks the opposite ends of one continuous span.",
+      "pairs": [
+        [
+          "ridge",
+          "valley"
+        ],
+        [
+          "source",
+          "mouth"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "landscape",
+        "river geography"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sundew",
+      "definition": "a small bog plant with reddish leaves covered in sticky droplets"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "shepherd",
+      "definition": "Someone who looks after a flock of sheep, moving them and keeping them safe."
+    },
+    {
+      "word": "crook",
+      "definition": "A long stick with a hooked end, used to guide or catch sheep."
+    },
+    {
+      "word": "peat cutter",
+      "definition": "Someone who digs up peat from the ground to use or sell as fuel."
+    },
+    {
+      "word": "spade",
+      "definition": "A flat-bladed tool for digging into earth or peat."
+    },
+    {
+      "word": "skylark",
+      "definition": "A small brown bird known for singing while flying high over open ground."
+    },
+    {
+      "word": "nest",
+      "definition": "A built shelter where a bird lays its eggs and raises its young."
+    },
+    {
+      "word": "adder",
+      "definition": "A small venomous snake found on moors and heathland."
+    },
+    {
+      "word": "venom",
+      "definition": "The toxic fluid some snakes carry to defend themselves or kill prey."
+    },
+    {
+      "word": "sundew",
+      "definition": "A small plant with sticky, glistening leaves that catch insects."
+    },
+    {
+      "word": "trapped insect",
+      "definition": "A bug caught and held fast, unable to escape."
+    },
+    {
+      "word": "acidic soil",
+      "definition": "Ground with a low pH, common on moors, that only certain plants can thrive in."
+    },
+    {
+      "word": "stunted trees",
+      "definition": "Trees that have grown small and twisted because conditions are too harsh for normal growth."
+    },
+    {
+      "word": "ridge",
+      "definition": "The high, narrow top of a hill or line of hills."
+    },
+    {
+      "word": "valley",
+      "definition": "The low ground between hills, often shaped by a river."
+    },
+    {
+      "word": "source",
+      "definition": "The place where a river begins, often a spring or trickle high up."
+    },
+    {
+      "word": "mouth",
+      "definition": "The place where a river finally flows out into the sea or a lake."
+    }
+  ],
+  "date": "2027-01-17"
+}

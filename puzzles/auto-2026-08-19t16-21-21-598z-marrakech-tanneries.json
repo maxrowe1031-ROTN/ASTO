@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-08-19t16-21-21-598z-marrakech-tanneries",
+  "title": "Tannery Trade",
+  "sets": [
+    {
+      "id": "set-taxonomic-dye",
+      "relationshipLabel": "a category and one specific kind of it",
+      "explanation": "Indigo is a dye and saffron is a spice — each pair names a broad category followed by one named example of it.",
+      "pairs": [
+        [
+          "Dye",
+          "Indigo"
+        ],
+        [
+          "Spice",
+          "Saffron"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "color",
+        "cooking"
+      ]
+    },
+    {
+      "id": "set-reverse-hide-actions",
+      "relationshipLabel": "an action and the action that undoes it",
+      "explanation": "Drying reverses soaking and shrinking reverses stretching — each pair is an action paired with the action that cancels it out.",
+      "pairs": [
+        [
+          "Soak",
+          "Dry"
+        ],
+        [
+          "Stretch",
+          "Shrink"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "hide-work",
+        "opposites"
+      ]
+    },
+    {
+      "id": "set-sequence-tanning",
+      "relationshipLabel": "a stage and the larger process it opens or closes",
+      "explanation": "Soaking is the stage that opens tanning, and drying is the stage that opens finishing — each pair links a single step to the larger phase it sets in motion.",
+      "pairs": [
+        [
+          "Soaking",
+          "Tanning"
+        ],
+        [
+          "Drying",
+          "Finishing"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "hide-work",
+        "process"
+      ]
+    },
+    {
+      "id": "set-cause-effect-tanning",
+      "relationshipLabel": "a substance and the process it causes in the hide",
+      "explanation": "Lime causes dehairing and tannin causes curing — each pair links a chemical to the specific transformation it triggers in the hide.",
+      "pairs": [
+        [
+          "Lime",
+          "Dehairing"
+        ],
+        [
+          "Tannin",
+          "Curing"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "chemistry",
+        "hide-work"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Tannin",
+      "definition": "A bitter plant compound found in things like tea, bark, and unripe fruit"
+    }
+  ],
+  "date": "2027-01-02",
+  "definitions": [
+    {
+      "word": "Dye",
+      "definition": "A substance used to change the color of something, like cloth or leather"
+    },
+    {
+      "word": "Indigo",
+      "definition": "A deep blue coloring made from a plant, used to tint fabric and leather for ages"
+    },
+    {
+      "word": "Spice",
+      "definition": "A plant-based ingredient added to food to give it flavor or aroma"
+    },
+    {
+      "word": "Saffron",
+      "definition": "A rare golden-red thread from a flower, prized for its flavor and color in cooking"
+    },
+    {
+      "word": "Soak",
+      "definition": "To let something sit in liquid so it softens or absorbs it"
+    },
+    {
+      "word": "Dry",
+      "definition": "To remove moisture from something so it's no longer wet"
+    },
+    {
+      "word": "Stretch",
+      "definition": "To pull something so it becomes longer or wider"
+    },
+    {
+      "word": "Shrink",
+      "definition": "To become smaller, often after being wet or heated"
+    },
+    {
+      "word": "Soaking",
+      "definition": "The early step of leaving material in water to loosen dirt and soften it"
+    },
+    {
+      "word": "Tanning",
+      "definition": "The overall process of turning raw animal skin into sturdy, usable leather"
+    },
+    {
+      "word": "Drying",
+      "definition": "Letting material lose its moisture so it firms up and holds its shape"
+    },
+    {
+      "word": "Finishing",
+      "definition": "The final set of touches that give a material its polished look and feel"
+    },
+    {
+      "word": "Lime",
+      "definition": "A chalky mineral substance used to treat hides and break things down"
+    },
+    {
+      "word": "Dehairing",
+      "definition": "The step of removing hair from an animal skin before it's processed further"
+    },
+    {
+      "word": "Tannin",
+      "definition": "A bitter plant compound found in things like tea, bark, and unripe fruit"
+    },
+    {
+      "word": "Curing",
+      "definition": "A treatment that preserves material and keeps it from decaying over time"
+    }
+  ]
+}

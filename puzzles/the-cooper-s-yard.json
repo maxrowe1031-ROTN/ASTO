@@ -1,0 +1,159 @@
+{
+  "id": "asto-the-cooper-s-yard",
+  "title": "The Cooper's Yard",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "general category and a named kind within it",
+      "explanation": "A cask is the broad vessel type and a firkin is one specific small size of it, just as a tree is the broad plant type and an oak is one specific kind of it.",
+      "pairs": [
+        [
+          "cask",
+          "firkin"
+        ],
+        [
+          "tree",
+          "oak"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "container-words",
+        "wood-words"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw material transformed by process into a new form",
+      "explanation": "Timber is cut and shaped into a stave, just as wood is burned down into char — each pair is a raw material turned into its processed product.",
+      "pairs": [
+        [
+          "timber",
+          "stave"
+        ],
+        [
+          "wood",
+          "char"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "ends-in-ash-like-state",
+        "barrel-building-term"
+      ]
+    },
+    {
+      "id": "set-vessel-part",
+      "relationshipLabel": "a vessel and a fitted part attached to it",
+      "explanation": "A barrel is held together by its hoop and a keg is tapped through its spigot — each vessel paired with the fitted part that belongs to it.",
+      "pairs": [
+        [
+          "barrel",
+          "hoop"
+        ],
+        [
+          "keg",
+          "spigot"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "sounds-like-cask-family",
+        "stave-adjacent-term"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "state at the start and state at the end of a span",
+      "explanation": "A spark burns down to ash just as green wood cures down to seasoned wood — both pairs trace a start state to its end state across a process.",
+      "pairs": [
+        [
+          "spark",
+          "ash"
+        ],
+        [
+          "green",
+          "seasoned"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "ash-echoes-char",
+        "wood-state-words"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "firkin",
+      "definition": "a small wooden container about nine gallons in size, used to hold liquid"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "cask",
+      "definition": "A wooden barrel-shaped container used to store or age liquids like beer and wine."
+    },
+    {
+      "word": "firkin",
+      "definition": "A small cask, traditionally about nine gallons, used for ale or butter."
+    },
+    {
+      "word": "tree",
+      "definition": "A tall plant with a woody trunk, branches, and leaves."
+    },
+    {
+      "word": "oak",
+      "definition": "A sturdy tree known for its strong wood and acorns."
+    },
+    {
+      "word": "timber",
+      "definition": "Wood that's been cut and prepared for building or construction."
+    },
+    {
+      "word": "stave",
+      "definition": "One of the curved wooden strips that form the side of a barrel."
+    },
+    {
+      "word": "wood",
+      "definition": "The solid material that makes up tree trunks and branches."
+    },
+    {
+      "word": "char",
+      "definition": "The blackened, burnt surface left after wood is scorched by fire."
+    },
+    {
+      "word": "barrel",
+      "definition": "A round wooden container with curved sides, used to hold liquids or goods."
+    },
+    {
+      "word": "hoop",
+      "definition": "A metal band that circles a barrel to hold its staves tightly together."
+    },
+    {
+      "word": "keg",
+      "definition": "A small barrel, often used to store and serve beer."
+    },
+    {
+      "word": "spigot",
+      "definition": "A tap or valve fitted to a container to pour out liquid."
+    },
+    {
+      "word": "spark",
+      "definition": "A tiny glowing bit thrown off by fire, capable of starting a blaze."
+    },
+    {
+      "word": "ash",
+      "definition": "The gray powdery remains left behind after something has burned completely."
+    },
+    {
+      "word": "green",
+      "definition": "Freshly cut wood that still holds moisture and hasn't dried out."
+    },
+    {
+      "word": "seasoned",
+      "definition": "Wood that has been dried and cured over time, ready for use."
+    }
+  ],
+  "date": "2026-12-07"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "asto-under-cover",
+  "title": "Under Cover",
+  "sets": [
+    {
+      "id": "set-concealment",
+      "relationshipLabel": "ordinary cover and the hidden weapon it conceals",
+      "explanation": "Both pairs hide a blade inside an innocent-looking object — an umbrella can hide a blade, a cane can hide a sword.",
+      "pairs": [
+        [
+          "umbrella",
+          "blade"
+        ],
+        [
+          "cane",
+          "sword"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "weapon-words",
+        "umbrella-subtype-trap"
+      ]
+    },
+    {
+      "id": "set-prevention",
+      "relationshipLabel": "umbrella built specifically to block this condition",
+      "explanation": "Each umbrella is engineered against one specific condition — a storm umbrella against a downpour, a patio umbrella against glare.",
+      "pairs": [
+        [
+          "storm umbrella",
+          "downpour"
+        ],
+        [
+          "patio umbrella",
+          "glare"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "umbrella-subtype-trap"
+      ]
+    },
+    {
+      "id": "set-component",
+      "relationshipLabel": "umbrella type and a structural feature built into it",
+      "explanation": "Specialty umbrellas carry a feature unique to their purpose — a vent in a golf umbrella, a pick on a cocktail umbrella.",
+      "pairs": [
+        [
+          "golf umbrella",
+          "vent"
+        ],
+        [
+          "cocktail umbrella",
+          "pick"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "umbrella-subtype-trap"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "start and end of a single event's span",
+      "explanation": "Each pair bookends one continuous event — an umbrella's opening and folding, a storm's cloudburst and clear-up.",
+      "pairs": [
+        [
+          "opening",
+          "folding"
+        ],
+        [
+          "cloudburst",
+          "clear-up"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "weather-words"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pick",
+      "definition": "a small pointed tip or spike at the end of a slender object"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "umbrella",
+      "definition": "A folding canopy you hold over yourself to stay dry in the rain."
+    },
+    {
+      "word": "blade",
+      "definition": "A flat, sharp edge used for cutting."
+    },
+    {
+      "word": "cane",
+      "definition": "A slim walking stick that helps steady your steps."
+    },
+    {
+      "word": "sword",
+      "definition": "A long bladed weapon meant for cutting or thrusting."
+    },
+    {
+      "word": "storm umbrella",
+      "definition": "A tough, reinforced umbrella built to survive heavy wind and rain."
+    },
+    {
+      "word": "downpour",
+      "definition": "A sudden, heavy rush of rain."
+    },
+    {
+      "word": "patio umbrella",
+      "definition": "A big standing umbrella that shades an outdoor table or deck."
+    },
+    {
+      "word": "glare",
+      "definition": "Harsh, dazzling light that's hard to look into."
+    },
+    {
+      "word": "golf umbrella",
+      "definition": "An oversized umbrella that gives wide cover on the course."
+    },
+    {
+      "word": "vent",
+      "definition": "A small gap in a canopy that lets wind pass through instead of flipping it."
+    },
+    {
+      "word": "cocktail umbrella",
+      "definition": "A tiny paper umbrella used to decorate a drink."
+    },
+    {
+      "word": "pick",
+      "definition": "A small pointed stick for spearing garnish or skewering a snack."
+    },
+    {
+      "word": "opening",
+      "definition": "The moment something starts up or spreads out, like an umbrella popping open."
+    },
+    {
+      "word": "folding",
+      "definition": "Closing something up by bringing its parts together, like collapsing an umbrella."
+    },
+    {
+      "word": "cloudburst",
+      "definition": "A sudden, intense rainstorm that starts quickly."
+    },
+    {
+      "word": "clear-up",
+      "definition": "The point when rain stops and skies turn fair again."
+    }
+  ],
+  "date": "2026-11-30"
+}

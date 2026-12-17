@@ -1,0 +1,155 @@
+{
+  "id": "asto-desert-logic",
+  "title": "Desert Logic",
+  "sets": [
+    {
+      "id": "set-bodily-feature",
+      "relationshipLabel": "a living thing and a sharp or distinctive feature it bears",
+      "explanation": "Both pairs match a living thing to the one feature that instantly identifies it — the yucca's spike, the camel's hump.",
+      "pairs": [
+        [
+          "yucca",
+          "spike"
+        ],
+        [
+          "camel",
+          "hump"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "living-thing-feature"
+      ]
+    },
+    {
+      "id": "set-warning-signals",
+      "relationshipLabel": "a signal and the thing it announces",
+      "explanation": "A rattle warns of danger just as a cairn marks a trail — each is a small sign standing in for a larger thing.",
+      "pairs": [
+        [
+          "rattle",
+          "danger"
+        ],
+        [
+          "cairn",
+          "trail"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "sign-meaning"
+      ]
+    },
+    {
+      "id": "set-moment-extreme",
+      "relationshipLabel": "a moment in time and the desert phenomenon it brings",
+      "explanation": "Noon's glare conjures a mirage just as dusk settles the desert into its hush — each time of day brings its own signature phenomenon, not just a temperature swing.",
+      "pairs": [
+        [
+          "noon",
+          "mirage"
+        ],
+        [
+          "dusk",
+          "hush"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "time-phenomenon"
+      ]
+    },
+    {
+      "id": "set-mineral-conversion",
+      "relationshipLabel": "a raw substance transformed by natural process into a hardened form",
+      "explanation": "Lightning fuses sand into fulgurite and mineral action hardens clay into caliche — each pair is a raw material forced into a new, hardened identity.",
+      "pairs": [
+        [
+          "sand",
+          "fulgurite"
+        ],
+        [
+          "clay",
+          "caliche"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "material-transformation"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "fulgurite",
+      "definition": "A thin, glassy, tube-shaped rock, often branching like roots, formed in an instant and found buried in sandy ground."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "yucca",
+      "definition": "A tough desert plant with stiff, pointed leaves that grow straight out like a spiky crown."
+    },
+    {
+      "word": "spike",
+      "definition": "A sharp, pointed shape sticking out — the kind of point a yucca leaf ends in."
+    },
+    {
+      "word": "camel",
+      "definition": "A big desert animal known for carrying its own fat reserves on its back."
+    },
+    {
+      "word": "hump",
+      "definition": "A raised bump of stored fat, like the one that marks a camel's back."
+    },
+    {
+      "word": "rattle",
+      "definition": "A buzzing shake sound, like the one a snake makes to say back off."
+    },
+    {
+      "word": "danger",
+      "definition": "A risk of harm — the thing a warning sound or sign is trying to tell you about."
+    },
+    {
+      "word": "cairn",
+      "definition": "A small stack of stones left on purpose to show hikers where to go."
+    },
+    {
+      "word": "trail",
+      "definition": "A path worn into the land that people or animals follow to get somewhere."
+    },
+    {
+      "word": "noon",
+      "definition": "The middle of the day, when the sun sits highest and heat is strongest."
+    },
+    {
+      "word": "mirage",
+      "definition": "A shimmering illusion of water or shapes caused by heat bending light."
+    },
+    {
+      "word": "dusk",
+      "definition": "The dim stretch of evening light just after the sun goes down."
+    },
+    {
+      "word": "hush",
+      "definition": "A deep quiet that settles in, like the stillness that falls over the desert at evening."
+    },
+    {
+      "word": "sand",
+      "definition": "Loose, gritty grains of worn rock that cover deserts and beaches."
+    },
+    {
+      "word": "fulgurite",
+      "definition": "A glassy, branching tube formed when lightning strikes and fuses sand instantly."
+    },
+    {
+      "word": "clay",
+      "definition": "A fine, sticky soil that hardens when dried or baked."
+    },
+    {
+      "word": "caliche",
+      "definition": "A hard, crusty layer of soil formed when minerals cement clay and dirt together over time."
+    }
+  ],
+  "date": "2026-12-05"
+}

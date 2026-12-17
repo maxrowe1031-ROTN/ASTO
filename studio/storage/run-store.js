@@ -139,6 +139,20 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
 
     readManifest,
 
+    // Explicit editorial selection; never rewrites completed attempt artifacts.
+    selectCompletedAttempt(runId, attemptId) {
+      return withLock(runDir(runId), () => {
+        const manifest = readManifest(runId);
+        if (!['failed', 'awaiting-review'].includes(manifest.status)) {
+          throw new Error('only inactive, undecided runs can select a completed attempt');
+        }
+        if (readAttempt(runId, attemptId).status !== 'complete') {
+          throw new Error('only a complete attempt can be selected');
+        }
+        writeManifest(runId, { ...manifest, currentAttemptId: attemptId, status: 'awaiting-review' });
+      });
+    },
+
     updateStatus(runId, to) {
       return withLock(runDir(runId), () => {
         const manifest = readManifest(runId);

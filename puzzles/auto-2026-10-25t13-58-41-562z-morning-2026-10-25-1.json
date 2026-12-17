@@ -1,0 +1,151 @@
+{
+  "id": "asto-auto-2026-10-25t13-58-41-562z-morning-2026-10-25-1",
+  "title": "Potions, Pantries, and Tells",
+  "sets": [
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "a container and a feature it simply has",
+      "explanation": "A jar has a lid and a basket has a handle — each container's built-in part, no extra knowledge required.",
+      "pairs": [
+        [
+          "jar",
+          "lid"
+        ],
+        [
+          "basket",
+          "handle"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "handle could look like a tool, echoing the worker/instrument set"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a worker and the tool of their trade",
+      "explanation": "The apothecary grinds with a pestle and the herbalist cuts with a sickle — each craftsperson paired with the tool that defines their work.",
+      "pairs": [
+        [
+          "apothecary",
+          "pestle"
+        ],
+        [
+          "herbalist",
+          "sickle"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": []
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the start and end of preparing a pantry item",
+      "explanation": "What's picked ends up dried, and what's brewed ends up bottled — each pair tracks a raw start to its preserved finish.",
+      "pairs": [
+        [
+          "picked",
+          "dried"
+        ],
+        [
+          "brewed",
+          "bottled"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "dried could be mistaken for a spoilage sign like curdled milk"
+      ]
+    },
+    {
+      "id": "set-sign-significant",
+      "relationshipLabel": "a visible sign and what it announces",
+      "explanation": "A green flame announces poison and curdled milk announces spoilage — each visible cue stands for an unseen condition.",
+      "pairs": [
+        [
+          "green flame",
+          "poison"
+        ],
+        [
+          "curdled milk",
+          "spoilage"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": []
+    }
+  ],
+  "glossary": [
+    {
+      "word": "green flame",
+      "definition": "a fire that burns with an eerie green color instead of normal orange"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "jar",
+      "definition": "A glass container with a wide mouth, good for storing jam, pickles, or potions."
+    },
+    {
+      "word": "lid",
+      "definition": "The cap that seals a jar shut and keeps whatever's inside fresh."
+    },
+    {
+      "word": "basket",
+      "definition": "A woven container for carrying or holding things like fruit or laundry."
+    },
+    {
+      "word": "handle",
+      "definition": "The part you grip to lift or carry something, like a basket."
+    },
+    {
+      "word": "apothecary",
+      "definition": "Someone who mixes herbs and ingredients into remedies and potions."
+    },
+    {
+      "word": "pestle",
+      "definition": "A small club-shaped tool used to grind things up in a mortar."
+    },
+    {
+      "word": "herbalist",
+      "definition": "Someone who gathers and works with plants for healing or flavor."
+    },
+    {
+      "word": "sickle",
+      "definition": "A curved blade used for cutting crops or plants close to the ground."
+    },
+    {
+      "word": "picked",
+      "definition": "Gathered fresh, usually straight off a plant or vine."
+    },
+    {
+      "word": "dried",
+      "definition": "Had all the moisture removed, often to preserve something for later."
+    },
+    {
+      "word": "brewed",
+      "definition": "Made by steeping or cooking ingredients together, like tea or ale."
+    },
+    {
+      "word": "bottled",
+      "definition": "Sealed into a bottle for storing or selling later."
+    },
+    {
+      "word": "green flame",
+      "definition": "An odd-colored fire that tells you something dangerous is in the mix."
+    },
+    {
+      "word": "poison",
+      "definition": "A substance that can harm or kill if eaten, touched, or breathed."
+    },
+    {
+      "word": "curdled milk",
+      "definition": "Milk that's gone lumpy and sour, a clear sign it's turned bad."
+    },
+    {
+      "word": "spoilage",
+      "definition": "The process of food or drink going bad and becoming unsafe."
+    }
+  ],
+  "date": "2027-01-10"
+}

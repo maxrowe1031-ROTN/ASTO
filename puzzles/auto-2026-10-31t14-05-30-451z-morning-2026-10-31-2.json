@@ -1,0 +1,154 @@
+{
+  "id": "asto-auto-2026-10-31t14-05-30-451z-morning-2026-10-31-2",
+  "title": "Birds on the Wing",
+  "sets": [
+    {
+      "id": "set-taxonomic-birds",
+      "relationshipLabel": "A broad class of bird and a specific kind within it",
+      "explanation": "Starling sits under 'bird' the way falcon sits under 'raptor' — each pair names a general class and one of its members.",
+      "pairs": [
+        [
+          "bird",
+          "starling"
+        ],
+        [
+          "raptor",
+          "falcon"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "bird-of-prey overlap with sparrowhawk"
+      ]
+    },
+    {
+      "id": "set-time-activity-seasonal",
+      "relationshipLabel": "A moment or season and the activity that belongs to it",
+      "explanation": "Wheeling happens at dusk just as migration happens in autumn — each pair ties a stretch of time to its defining activity.",
+      "pairs": [
+        [
+          "dusk",
+          "wheeling"
+        ],
+        [
+          "autumn",
+          "migration"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": []
+    },
+    {
+      "id": "set-cause-effect-flock-dynamics",
+      "relationshipLabel": "A sudden force and the flock behavior it necessarily triggers",
+      "explanation": "A sparrowhawk's strike forces a scatter just as a gust forces a ripple through the flock — each cause guarantees its reaction.",
+      "pairs": [
+        [
+          "sparrowhawk",
+          "scatter"
+        ],
+        [
+          "gust",
+          "ripple"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "sparrowhawk reads like a raptor-species pair"
+      ]
+    },
+    {
+      "id": "set-directional-vertical-axis",
+      "relationshipLabel": "A starting point and the higher point it necessarily leads to, bottom to top",
+      "explanation": "A flock lifts from the roost into the sky just as a tree rises from its roots to its canopy — both pairs move in one fixed direction, low to high, never the reverse.",
+      "pairs": [
+        [
+          "roost",
+          "sky"
+        ],
+        [
+          "roots",
+          "canopy"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "sky echoes the dusk/time set",
+        "roots/canopy echoes a tree-taxonomy misread"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sparrowhawk",
+      "definition": "a small, fast woodland hunter with short rounded wings and a long tail, known for swift surprise attacks"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "bird",
+      "definition": "A feathered, warm-blooded animal that usually flies and lays eggs."
+    },
+    {
+      "word": "starling",
+      "definition": "A small, glossy, speckled bird known for flying in huge swirling flocks."
+    },
+    {
+      "word": "raptor",
+      "definition": "A bird of prey with sharp talons and a hooked beak, built for hunting."
+    },
+    {
+      "word": "falcon",
+      "definition": "A fast, sharp-winged raptor famous for its steep hunting dive."
+    },
+    {
+      "word": "dusk",
+      "definition": "The dim stretch of sky just after sunset, before full dark."
+    },
+    {
+      "word": "wheeling",
+      "definition": "Sweeping, circling flight, turning smoothly through the air as a group."
+    },
+    {
+      "word": "autumn",
+      "definition": "The cooling season between summer and winter, when leaves fall."
+    },
+    {
+      "word": "migration",
+      "definition": "A long seasonal journey animals make to find better weather or food."
+    },
+    {
+      "word": "sparrowhawk",
+      "definition": "A small, quick woodland hawk that ambushes other birds."
+    },
+    {
+      "word": "scatter",
+      "definition": "A sudden burst outward in all directions, usually from fright."
+    },
+    {
+      "word": "gust",
+      "definition": "A short, strong rush of wind."
+    },
+    {
+      "word": "ripple",
+      "definition": "A small wave or ruffling motion that passes through something."
+    },
+    {
+      "word": "roost",
+      "definition": "The spot where birds settle and sleep for the night."
+    },
+    {
+      "word": "sky",
+      "definition": "The open air above the ground, where clouds and birds are seen."
+    },
+    {
+      "word": "roots",
+      "definition": "The underground parts of a plant that anchor it and draw up water."
+    },
+    {
+      "word": "canopy",
+      "definition": "The leafy upper layer of a forest, formed by treetops."
+    }
+  ],
+  "date": "2027-01-14"
+}

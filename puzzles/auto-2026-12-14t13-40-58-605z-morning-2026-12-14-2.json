@@ -1,0 +1,161 @@
+{
+  "id": "asto-auto-2026-12-14t13-40-58-605z-morning-2026-12-14-2",
+  "title": "Rivers & Ravines",
+  "sets": [
+    {
+      "id": "set-creature-structure",
+      "relationshipLabel": "creature and the structure that belongs to it",
+      "explanation": "Beavers build dams and condors build nests — each creature possesses its own signature structure.",
+      "pairs": [
+        [
+          "beaver",
+          "dam"
+        ],
+        [
+          "condor",
+          "nest"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "animal",
+        "structure"
+      ]
+    },
+    {
+      "id": "set-named-instance",
+      "relationshipLabel": "category and a specific named instance",
+      "explanation": "Columbia is a famous gorge and Niagara a famous waterfall — each pair moves from the general category to its most iconic example.",
+      "pairs": [
+        [
+          "gorge",
+          "Columbia"
+        ],
+        [
+          "waterfall",
+          "Niagara"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "landmark",
+        "geography"
+      ]
+    },
+    {
+      "id": "set-course-span",
+      "relationshipLabel": "two ends of one spatial axis",
+      "explanation": "Rim and riverbed mark the top and bottom of a canyon, while source and mouth mark the start and end of a river — both are opposite poles of the same axis.",
+      "pairs": [
+        [
+          "rim",
+          "riverbed"
+        ],
+        [
+          "source",
+          "mouth"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "river",
+        "canyon",
+        "geography"
+      ]
+    },
+    {
+      "id": "set-turbulence-cause",
+      "relationshipLabel": "obstruction or constriction produces turbulent water",
+      "explanation": "A boulder in the current forces an eddy, and a narrowing channel forces whitewater — a physical constriction necessarily churns the flow.",
+      "pairs": [
+        [
+          "boulder",
+          "eddy"
+        ],
+        [
+          "narrows",
+          "whitewater"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "river",
+        "water",
+        "obstacle"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Columbia",
+      "definition": "a major river in the Pacific Northwest of North America"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "beaver",
+      "definition": "A big-toothed river animal famous for gnawing down trees and building in water."
+    },
+    {
+      "word": "dam",
+      "definition": "A wall of sticks and mud built across a stream to hold back the water."
+    },
+    {
+      "word": "condor",
+      "definition": "A huge soaring bird with a bald head, found high in mountain country."
+    },
+    {
+      "word": "nest",
+      "definition": "A perch or hollow a bird builds high up to lay eggs and raise its young."
+    },
+    {
+      "word": "gorge",
+      "definition": "A deep, narrow valley with steep rocky walls, usually cut by a river."
+    },
+    {
+      "word": "Columbia",
+      "definition": "A famous river gorge in the Pacific Northwest, known for its dramatic cliffs."
+    },
+    {
+      "word": "waterfall",
+      "definition": "A spot where a river drops suddenly over a ledge or cliff."
+    },
+    {
+      "word": "Niagara",
+      "definition": "A massive, world-famous waterfall on the border of the US and Canada."
+    },
+    {
+      "word": "rim",
+      "definition": "The upper edge of a canyon, where the land drops away into the depths."
+    },
+    {
+      "word": "riverbed",
+      "definition": "The lowest ground a river flows over, sitting beneath all that water."
+    },
+    {
+      "word": "source",
+      "definition": "The spot where a river first begins, like a spring or melting glacier."
+    },
+    {
+      "word": "mouth",
+      "definition": "The place where a river finally empties into the sea or a lake."
+    },
+    {
+      "word": "boulder",
+      "definition": "A big chunk of rock sitting in or near a riverbed."
+    },
+    {
+      "word": "eddy",
+      "definition": "A swirling little whirlpool where water circles back against the current."
+    },
+    {
+      "word": "narrows",
+      "definition": "A tight, squeezed-in stretch of a river or channel between steep banks."
+    },
+    {
+      "word": "whitewater",
+      "definition": "Fast, foamy, churned-up river water rushing over rocks and drops."
+    }
+  ],
+  "date": "2027-02-11"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "asto-auto-2026-10-18t02-50-36-722z-morning-2026-10-17-2",
+  "title": "Orbital Hazards & Systems",
+  "sets": [
+    {
+      "id": "set-depicted-scene",
+      "relationshipLabel": "a thing and the made image that documents it",
+      "explanation": "A wreck is captured by a photograph just as a debris field is captured by a radar image — object and the record that documents it.",
+      "pairs": [
+        [
+          "wreck",
+          "photograph"
+        ],
+        [
+          "debris field",
+          "radar image"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "imaging",
+        "space-debris"
+      ]
+    },
+    {
+      "id": "set-fixed-component",
+      "relationshipLabel": "a device and the fixed instrument attached to it",
+      "explanation": "An end effector is the fixed tool on a robotic arm, just as a pressure gauge is the fixed instrument on an airlock.",
+      "pairs": [
+        [
+          "robotic arm",
+          "end effector"
+        ],
+        [
+          "airlock",
+          "pressure gauge"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "airlock-hatch-confusion"
+      ]
+    },
+    {
+      "id": "set-complementary-coordinates",
+      "relationshipLabel": "two complementary counterparts forming one spatial system, far before near",
+      "explanation": "Zenith and nadir mark the highest and lowest points of the sky above a station, just as high orbit and low orbit mark the farthest and nearest bands a craft can occupy — both pairs run the same far-to-near vertical axis.",
+      "pairs": [
+        [
+          "zenith",
+          "nadir"
+        ],
+        [
+          "high orbit",
+          "low orbit"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "celestial-vocab",
+        "orbit-distance"
+      ]
+    },
+    {
+      "id": "set-undo-action",
+      "relationshipLabel": "an uncontrolled condition and the action that reverses it",
+      "explanation": "A tumble is corrected by stabilizing, just as a puncture is corrected by patching — each pair runs from uncontrolled mishap to its remedy.",
+      "pairs": [
+        [
+          "tumble",
+          "stabilize"
+        ],
+        [
+          "puncture",
+          "patch"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "mishap-repair"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "end effector",
+      "definition": "The gripping or tool-like part at the very tip of a mechanical arm, used to grab or work on things."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "wreck",
+      "definition": "A crashed or broken craft left drifting or ruined."
+    },
+    {
+      "word": "photograph",
+      "definition": "A picture taken with light to show exactly what something looked like."
+    },
+    {
+      "word": "debris field",
+      "definition": "A scattered cloud of broken fragments left behind after something breaks apart."
+    },
+    {
+      "word": "radar image",
+      "definition": "A picture built from bounced radio waves instead of light."
+    },
+    {
+      "word": "robotic arm",
+      "definition": "A mechanical limb used to grab, move, or fix things from a distance."
+    },
+    {
+      "word": "end effector",
+      "definition": "The gripping or working tool fixed to the tip of a robotic arm."
+    },
+    {
+      "word": "airlock",
+      "definition": "A sealed chamber that lets people pass safely between different pressures."
+    },
+    {
+      "word": "pressure gauge",
+      "definition": "An instrument fixed in place that shows how much pressure is inside something."
+    },
+    {
+      "word": "zenith",
+      "definition": "The point directly overhead, the highest spot in the sky from where you stand."
+    },
+    {
+      "word": "nadir",
+      "definition": "The point directly underfoot, the lowest spot opposite the sky overhead."
+    },
+    {
+      "word": "high orbit",
+      "definition": "A path around a planet that stays far out from the surface."
+    },
+    {
+      "word": "low orbit",
+      "definition": "A path around a planet that stays close to the surface."
+    },
+    {
+      "word": "tumble",
+      "definition": "An uncontrolled spinning or rolling motion a craft can fall into."
+    },
+    {
+      "word": "stabilize",
+      "definition": "To bring something back under control so it stops tumbling or shaking."
+    },
+    {
+      "word": "puncture",
+      "definition": "A small hole torn or poked through a sealed surface."
+    },
+    {
+      "word": "patch",
+      "definition": "A piece used to seal over a hole or tear and stop a leak."
+    }
+  ],
+  "date": "2027-01-09"
+}

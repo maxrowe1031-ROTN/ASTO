@@ -1,0 +1,158 @@
+{
+  "id": "asto-auto-2026-11-06t15-04-32-521z-morning-2026-11-06-1",
+  "title": "Inside the Hive",
+  "sets": [
+    {
+      "id": "set-tool-action",
+      "relationshipLabel": "a tool and the action it exists to perform",
+      "explanation": "A smoker exists to calm bees, just as a hive tool exists to pry frames apart — each object named for its single job.",
+      "pairs": [
+        [
+          "smoker",
+          "calm"
+        ],
+        [
+          "hive tool",
+          "pry"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "hive tool/hive style look related",
+        "pry sounds like a separate action word"
+      ]
+    },
+    {
+      "id": "set-named-kinds",
+      "relationshipLabel": "a category and a named kind within it",
+      "explanation": "Langstroth names a specific hive style and Carniolan names a specific bee breed — each pair a category paired with one of its recognized members.",
+      "pairs": [
+        [
+          "hive style",
+          "Langstroth"
+        ],
+        [
+          "bee breed",
+          "Carniolan"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "hive style echoes hive tool from set 1"
+      ]
+    },
+    {
+      "id": "set-remedy-threat",
+      "relationshipLabel": "a remedy or device and the threat it stops",
+      "explanation": "An entrance reducer is installed to stop robbing, and a mite treatment is applied to stop varroa — each device defined by the danger it neutralizes.",
+      "pairs": [
+        [
+          "entrance reducer",
+          "robbing"
+        ],
+        [
+          "mite treatment",
+          "varroa"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "robbing could be mistaken for a bee behavior like pollinating",
+        "varroa sounds like it could pair with a remedy from set 1"
+      ]
+    },
+    {
+      "id": "set-cover-truth",
+      "relationshipLabel": "a cover and the true thing it hides",
+      "explanation": "A veil hides a face and wax cappings hide the pupa beneath — both pairs a concealment and the reality sealed behind it.",
+      "pairs": [
+        [
+          "veil",
+          "face"
+        ],
+        [
+          "cappings",
+          "pupa"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "face could be mistaken as part of an agent-object pair",
+        "cappings sounds like it belongs with comb/wax material pairs"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "varroa",
+      "definition": "a tiny reddish-brown parasitic mite that attaches to honeybees"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "smoker",
+      "definition": "A little can with a bellows that puffs smoke into a hive to keep the bees settled while you work."
+    },
+    {
+      "word": "calm",
+      "definition": "The quiet, settled state you want bees in so they ignore you instead of getting defensive."
+    },
+    {
+      "word": "hive tool",
+      "definition": "A flat metal bar beekeepers use to separate sticky hive parts and lift out frames."
+    },
+    {
+      "word": "pry",
+      "definition": "To lever two stuck things apart, like frames glued together with wax and propolis."
+    },
+    {
+      "word": "hive style",
+      "definition": "The overall design and box setup a beehive follows, like a blueprint for how it's built."
+    },
+    {
+      "word": "Langstroth",
+      "definition": "The classic stacked-box hive design with removable frames, the most common style used today."
+    },
+    {
+      "word": "bee breed",
+      "definition": "A recognized variety of honeybee, bred for traits like gentleness or honey output."
+    },
+    {
+      "word": "Carniolan",
+      "definition": "A gentle, dark-colored honeybee breed known for calm temperament and quick spring buildup."
+    },
+    {
+      "word": "entrance reducer",
+      "definition": "A small bar or block that narrows a hive's doorway so fewer bees have to guard it."
+    },
+    {
+      "word": "robbing",
+      "definition": "When bees from other hives invade a weaker colony to steal its honey stores."
+    },
+    {
+      "word": "mite treatment",
+      "definition": "A chemical or natural product applied inside the hive to kill off harmful mites."
+    },
+    {
+      "word": "varroa",
+      "definition": "A tiny parasitic mite that attaches to bees and spreads disease through the colony."
+    },
+    {
+      "word": "veil",
+      "definition": "The mesh netting worn over a beekeeper's hat to keep bees away from their face."
+    },
+    {
+      "word": "face",
+      "definition": "The front of your head, the part a beekeeper most wants to keep sting-free."
+    },
+    {
+      "word": "cappings",
+      "definition": "Thin wax seals bees build over cells to cover honey or a developing bee inside."
+    },
+    {
+      "word": "pupa",
+      "definition": "The sealed, developing stage of a young bee between larva and adult."
+    }
+  ],
+  "date": "2027-01-19"
+}

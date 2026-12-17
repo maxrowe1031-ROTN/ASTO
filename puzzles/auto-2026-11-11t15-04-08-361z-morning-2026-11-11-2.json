@@ -1,0 +1,160 @@
+{
+  "id": "asto-auto-2026-11-11t15-04-08-361z-morning-2026-11-11-2",
+  "title": "Pony Express World",
+  "sets": [
+    {
+      "id": "set-tack-features",
+      "relationshipLabel": "a thing and a feature it simply has",
+      "explanation": "A saddle has a stirrup and a bridle has a bit — each is a piece of riding tack that always comes attached to its named part.",
+      "pairs": [
+        [
+          "Saddle",
+          "Stirrup"
+        ],
+        [
+          "Bridle",
+          "Bit"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "horse-gear",
+        "possession"
+      ]
+    },
+    {
+      "id": "set-named-instances",
+      "relationshipLabel": "a kind of thing and one of them by name",
+      "explanation": "A Pony Express is a named postal service and a Mustang is a named horse breed — each pair names a specific instance of its category.",
+      "pairs": [
+        [
+          "Postal service",
+          "Pony Express"
+        ],
+        [
+          "Horse breed",
+          "Mustang"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "pony-express-theme",
+        "class-instance"
+      ]
+    },
+    {
+      "id": "set-material-conversion",
+      "relationshipLabel": "raw material becomes a finished product through a process",
+      "explanation": "Hide is tanned into leather and wax is pressed into a seal — each pair is a raw material turned, by a set process, into a finished object.",
+      "pairs": [
+        [
+          "Hide",
+          "Leather"
+        ],
+        [
+          "Wax",
+          "Seal"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "materials",
+        "wax-mail"
+      ]
+    },
+    {
+      "id": "set-made-image",
+      "relationshipLabel": "a thing and its made image",
+      "explanation": "A mochila is depicted on a postage stamp and a route is depicted on a map — each pair is a real thing rendered as a representational image.",
+      "pairs": [
+        [
+          "Mochila",
+          "Stamp"
+        ],
+        [
+          "Route",
+          "Map"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "mochila-obscurity",
+        "pony-express-theme",
+        "representation"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Mochila",
+      "definition": "A removable rider's bag that fits over a horse's seat, with pockets for carrying mail"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Saddle",
+      "definition": "A seat strapped onto a horse's back so a rider can sit comfortably."
+    },
+    {
+      "word": "Stirrup",
+      "definition": "The little loop hanging down where a rider rests their foot."
+    },
+    {
+      "word": "Bridle",
+      "definition": "The straps on a horse's head used to steer and control it."
+    },
+    {
+      "word": "Bit",
+      "definition": "The metal piece in a horse's mouth that connects to the reins."
+    },
+    {
+      "word": "Postal service",
+      "definition": "A system for collecting and delivering mail."
+    },
+    {
+      "word": "Pony Express",
+      "definition": "A fast horseback mail service that ran across the old American West."
+    },
+    {
+      "word": "Horse breed",
+      "definition": "A specific type of horse known for certain traits."
+    },
+    {
+      "word": "Mustang",
+      "definition": "A tough, wild-roaming horse breed from North America."
+    },
+    {
+      "word": "Hide",
+      "definition": "The raw skin of an animal before it's processed."
+    },
+    {
+      "word": "Leather",
+      "definition": "A durable material made by tanning animal hide."
+    },
+    {
+      "word": "Wax",
+      "definition": "A soft, meltable substance used for coating or sealing things."
+    },
+    {
+      "word": "Seal",
+      "definition": "A stamped blob of hardened wax that marks a letter as official and closed."
+    },
+    {
+      "word": "Mochila",
+      "definition": "A removable leather bag that fit over a saddle to carry mail."
+    },
+    {
+      "word": "Stamp",
+      "definition": "A small printed sticker that shows postage has been paid."
+    },
+    {
+      "word": "Route",
+      "definition": "The path taken to get from one place to another."
+    },
+    {
+      "word": "Map",
+      "definition": "A drawn picture showing where places and paths are."
+    }
+  ],
+  "date": "2027-01-22"
+}

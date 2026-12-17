@@ -1,0 +1,160 @@
+{
+  "id": "asto-auto-2026-12-04t13-28-28-119z-morning-2026-12-04-1",
+  "title": "The Shape of a Poem",
+  "sets": [
+    {
+      "id": "set-taxonomic-forms",
+      "relationshipLabel": "broad poetic category and a specific form within it",
+      "explanation": "Poem and poetry are both broad umbrella terms for verse, just as ballad and limerick are specific named forms beneath them — broad to specific, with no nesting between the two broad terms.",
+      "pairs": [
+        [
+          "poem",
+          "ballad"
+        ],
+        [
+          "poetry",
+          "limerick"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "poetry-form",
+        "category-example"
+      ]
+    },
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "a fixed poetic form and the structural feature it necessarily contains",
+      "explanation": "A sonnet necessarily turns on a volta, and a villanelle necessarily repeats a refrain — the form is defined by owning that feature.",
+      "pairs": [
+        [
+          "sonnet",
+          "volta"
+        ],
+        [
+          "villanelle",
+          "refrain"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "poetry-form",
+        "structural-feature"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "an earlier stage in a poem's making and the later stage that follows it within the same span",
+      "explanation": "A draft precedes its revision just as a rehearsal precedes its performance — each pair is a self-contained span, not links in one long chain.",
+      "pairs": [
+        [
+          "draft",
+          "revision"
+        ],
+        [
+          "rehearsal",
+          "performance"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "process",
+        "sequence"
+      ]
+    },
+    {
+      "id": "set-distinctive-nonpart",
+      "relationshipLabel": "a verse form defined by the formal feature it necessarily lacks",
+      "explanation": "Blank verse is named for the rhyme it refuses, and free verse for the meter it refuses — each form is defined by what it leaves out.",
+      "pairs": [
+        [
+          "blank verse",
+          "rhyme"
+        ],
+        [
+          "free verse",
+          "meter"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "poetry-form",
+        "absence",
+        "definition-by-lack"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "volta",
+      "definition": "a sharp turn in thought or argument partway through a short piece of writing"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "poem",
+      "definition": "A piece of writing that uses rhythm and imagery to express feeling, often in lines rather than sentences."
+    },
+    {
+      "word": "ballad",
+      "definition": "A simple narrative poem, often sung, that tells a story in rhyming verses."
+    },
+    {
+      "word": "poetry",
+      "definition": "The whole art of writing in verse, using sound and imagery to say things plainly can't."
+    },
+    {
+      "word": "limerick",
+      "definition": "A short funny poem with five lines and a bouncy rhythm, usually rhyming AABBA."
+    },
+    {
+      "word": "sonnet",
+      "definition": "A fourteen-line poem with a strict rhyme scheme, often about love or deep feeling."
+    },
+    {
+      "word": "volta",
+      "definition": "The turn or shift in thought partway through a poem, especially a sonnet."
+    },
+    {
+      "word": "villanelle",
+      "definition": "A nineteen-line poem built from two repeating lines woven through its stanzas."
+    },
+    {
+      "word": "refrain",
+      "definition": "A line or phrase repeated at intervals throughout a poem or song."
+    },
+    {
+      "word": "draft",
+      "definition": "An early, unfinished version of something written, before it's polished up."
+    },
+    {
+      "word": "revision",
+      "definition": "The reworked, improved version made by going back over a draft."
+    },
+    {
+      "word": "rehearsal",
+      "definition": "A practice run-through before the real thing happens in front of people."
+    },
+    {
+      "word": "performance",
+      "definition": "The live presentation of something to an audience, after all the practicing."
+    },
+    {
+      "word": "blank verse",
+      "definition": "Poetry written in regular rhythm but with no rhyme at the end of lines."
+    },
+    {
+      "word": "rhyme",
+      "definition": "The matching sound at the ends of words, often used to link lines of verse."
+    },
+    {
+      "word": "free verse",
+      "definition": "Poetry that skips a set rhythm, letting lines flow however feels right."
+    },
+    {
+      "word": "meter",
+      "definition": "The regular rhythm of stressed and unstressed beats in a line of poetry."
+    }
+  ],
+  "date": "2027-01-29"
+}

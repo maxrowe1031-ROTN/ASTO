@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-11-06t15-10-09-031z-morning-2026-11-06-2",
+  "title": "Tools, Traces, and Timelines",
+  "sets": [
+    {
+      "id": "set-plan",
+      "relationshipLabel": "a written plan and the thing it depicts",
+      "explanation": "A schematic depicts a chassis and a wiring diagram depicts a circuit board — each pair is a technical drawing paired with the physical object it maps.",
+      "pairs": [
+        [
+          "schematic",
+          "chassis"
+        ],
+        [
+          "wiring diagram",
+          "circuit board"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "electronics",
+        "technical-drawing"
+      ]
+    },
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "a machine and a part it necessarily has",
+      "explanation": "A drone cannot fly without a propeller, and a tow bot cannot pull without a winch — each machine is defined by a part it cannot function without.",
+      "pairs": [
+        [
+          "drone",
+          "propeller"
+        ],
+        [
+          "tow bot",
+          "winch"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "machinery",
+        "parts"
+      ]
+    },
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a tool and the action it exists to perform",
+      "explanation": "A torque wrench exists to tighten and a soldering iron exists to fuse — each tool is named for the single action it's built to do.",
+      "pairs": [
+        [
+          "torque wrench",
+          "tighten"
+        ],
+        [
+          "soldering iron",
+          "fuse"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "tools",
+        "workshop"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the start and end of a process",
+      "explanation": "Ignition starts an engine's run and shutdown ends it, just as an estimate opens a job and an invoice closes it — same bookend structure, two different worlds.",
+      "pairs": [
+        [
+          "ignition",
+          "shutdown"
+        ],
+        [
+          "estimate",
+          "invoice"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "process",
+        "workflow"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "fuse",
+      "definition": "to melt things together so they join as one solid piece"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "schematic",
+      "definition": "A simplified drawing showing how a machine's parts fit and connect together."
+    },
+    {
+      "word": "chassis",
+      "definition": "The frame or base structure that everything else on a machine is built onto."
+    },
+    {
+      "word": "wiring diagram",
+      "definition": "A drawing showing how wires and connections run through an electrical system."
+    },
+    {
+      "word": "circuit board",
+      "definition": "A flat board holding electronic parts that are wired together to make something work."
+    },
+    {
+      "word": "drone",
+      "definition": "A small flying machine controlled remotely or by computer."
+    },
+    {
+      "word": "propeller",
+      "definition": "Spinning blades that push air or water to create motion."
+    },
+    {
+      "word": "tow bot",
+      "definition": "A small robotic machine built to pull or drag heavy loads."
+    },
+    {
+      "word": "winch",
+      "definition": "A mechanical device that reels in cable or rope to pull something heavy."
+    },
+    {
+      "word": "torque wrench",
+      "definition": "A hand tool that tightens bolts to a precise amount of force."
+    },
+    {
+      "word": "tighten",
+      "definition": "To turn or pull something until it's snug and secure."
+    },
+    {
+      "word": "soldering iron",
+      "definition": "A heated tool used to melt solder and join metal or electrical parts."
+    },
+    {
+      "word": "fuse",
+      "definition": "To melt two things together so they bond into one."
+    },
+    {
+      "word": "ignition",
+      "definition": "The moment an engine or system is switched on and starts running."
+    },
+    {
+      "word": "shutdown",
+      "definition": "The point when a machine or system is turned off and stops running."
+    },
+    {
+      "word": "estimate",
+      "definition": "A rough early quote of what a job will cost before the work begins."
+    },
+    {
+      "word": "invoice",
+      "definition": "The final bill sent once a job is done, stating what's owed."
+    }
+  ],
+  "date": "2027-01-20"
+}

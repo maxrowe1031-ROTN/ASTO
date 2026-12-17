@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-11-24t13-30-32-026z-morning-2026-11-24-1",
+  "title": "Smoke, Spirits, and Specifics",
+  "sets": [
+    {
+      "id": "set-synonyms",
+      "relationshipLabel": "two names for the same thing",
+      "explanation": "A cutter is simply another name for a clipper, and a smoking room was simply another name for a lounge — each pair names the same object or venue without one term being derived from the other.",
+      "pairs": [
+        [
+          "cutter",
+          "clipper"
+        ],
+        [
+          "lounge",
+          "smoking room"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "nautical terms",
+        "room names"
+      ]
+    },
+    {
+      "id": "set-cause-glow",
+      "relationshipLabel": "the act that produces the visible result",
+      "explanation": "Torching a cigar makes the cherry glow, just as drawing on it makes the smoke appear — each action necessarily yields its visible sign.",
+      "pairs": [
+        [
+          "torch",
+          "cherry"
+        ],
+        [
+          "draw",
+          "smoke"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "fire imagery",
+        "cigar slang"
+      ]
+    },
+    {
+      "id": "set-start-end",
+      "relationshipLabel": "the start and end of an indulgence",
+      "explanation": "You light a cigar and stub it out, just as you pour a drink and empty the glass — each pair marks the beginning and the irreversible end of the same small ritual.",
+      "pairs": [
+        [
+          "light",
+          "stub"
+        ],
+        [
+          "pour",
+          "empty"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "fire verbs",
+        "drink verbs"
+      ]
+    },
+    {
+      "id": "set-agent-tool",
+      "relationshipLabel": "a professional and the instrument central to their craft",
+      "explanation": "A roller shapes tobacco with a mold, while a taster relies on their palate — each craft turning on one defining instrument.",
+      "pairs": [
+        [
+          "roller",
+          "mold"
+        ],
+        [
+          "taster",
+          "palate"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "craft tools",
+        "body part as instrument"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "cutter",
+      "definition": "a small, fast sailing ship with one mast, used in past centuries for quick trips or patrol work"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "cutter",
+      "definition": "A fast sailing ship with sharp lines, built for speed."
+    },
+    {
+      "word": "clipper",
+      "definition": "A swift sailing ship known for racing cargo across oceans fast."
+    },
+    {
+      "word": "lounge",
+      "definition": "A relaxed room for sitting, chatting, and taking it easy."
+    },
+    {
+      "word": "smoking room",
+      "definition": "A set-aside room where people once gathered to smoke in comfort."
+    },
+    {
+      "word": "torch",
+      "definition": "To hold a flame to something, like lighting the tip of a cigar."
+    },
+    {
+      "word": "cherry",
+      "definition": "The glowing red tip of a lit cigar or cigarette."
+    },
+    {
+      "word": "draw",
+      "definition": "To pull air through a cigar or pipe to taste the smoke."
+    },
+    {
+      "word": "smoke",
+      "definition": "The visible haze that curls up from something burning."
+    },
+    {
+      "word": "light",
+      "definition": "To set something burning, like the first spark of a cigar."
+    },
+    {
+      "word": "stub",
+      "definition": "What's left of a cigar or cigarette once it's been put out."
+    },
+    {
+      "word": "pour",
+      "definition": "To tip a bottle and fill a glass with a drink."
+    },
+    {
+      "word": "empty",
+      "definition": "A glass with nothing left in it, drained to the last drop."
+    },
+    {
+      "word": "roller",
+      "definition": "Someone skilled at rolling tobacco leaves into finished cigars."
+    },
+    {
+      "word": "mold",
+      "definition": "A shaped frame used to press tobacco into a cigar's form."
+    },
+    {
+      "word": "taster",
+      "definition": "Someone who judges food or drink by flavor and quality."
+    },
+    {
+      "word": "palate",
+      "definition": "A person's sense of taste, trained to tell flavors apart."
+    }
+  ],
+  "date": "2027-01-25"
+}

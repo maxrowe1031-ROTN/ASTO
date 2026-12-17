@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-10-12t18-08-42-625z-morning-2026-10-12-1",
+  "title": "On the Oche",
+  "sets": [
+    {
+      "id": "set-class",
+      "relationshipLabel": "category and a named instance of it",
+      "explanation": "A tournament is the category and the World Championship is one real instance of it, just as a venue is the category and Alexandra Palace is a specific example.",
+      "pairs": [
+        [
+          "tournament",
+          "World Championship"
+        ],
+        [
+          "venue",
+          "Alexandra Palace"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "darts-trivia",
+        "named-landmark"
+      ]
+    },
+    {
+      "id": "set-instrument",
+      "relationshipLabel": "worker and the tool of their trade",
+      "explanation": "A thrower's tool is the dart, and in exactly the same way a chalker's tool is the chalk they mark the score with.",
+      "pairs": [
+        [
+          "thrower",
+          "dart"
+        ],
+        [
+          "chalker",
+          "chalk"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "obscure-role",
+        "tool-material"
+      ]
+    },
+    {
+      "id": "set-component",
+      "relationshipLabel": "thing and the feature it has",
+      "explanation": "A dartboard has its wire segments just as a cabinet has its surround, each a built-in part rather than a separate accessory.",
+      "pairs": [
+        [
+          "dartboard",
+          "wire"
+        ],
+        [
+          "cabinet",
+          "surround"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "tool-material",
+        "equipment-jargon"
+      ]
+    },
+    {
+      "id": "set-sign",
+      "relationshipLabel": "signal that announces the thing to come",
+      "explanation": "Walk-on music always precedes and announces a player's entrance, and this board treats raised arms the same way, as the signal that precedes the win being confirmed.",
+      "pairs": [
+        [
+          "walk-on music",
+          "entrance"
+        ],
+        [
+          "raised arms",
+          "victory"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "sequence-lookalike",
+        "near-miss-timing"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "chalker",
+      "definition": "someone whose job is to keep score by hand during a game, traditionally writing it up on a board"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "tournament",
+      "definition": "A organized competition where players face off, usually over several rounds, to find a winner."
+    },
+    {
+      "word": "World Championship",
+      "definition": "The biggest annual darts tournament, where players battle to be crowned the best in the world."
+    },
+    {
+      "word": "venue",
+      "definition": "The place where an event actually happens, like a hall or arena set up for the crowd."
+    },
+    {
+      "word": "Alexandra Palace",
+      "definition": "The famous London hall that hosts the World Championship every year."
+    },
+    {
+      "word": "thrower",
+      "definition": "The player standing at the oche, throwing darts at the board."
+    },
+    {
+      "word": "dart",
+      "definition": "The small pointed object thrown at the board to score points."
+    },
+    {
+      "word": "chalker",
+      "definition": "The person who tracks and calls out the score during a match."
+    },
+    {
+      "word": "chalk",
+      "definition": "The chalk used to mark up the running score on the board."
+    },
+    {
+      "word": "dartboard",
+      "definition": "The round target divided into numbered sections where darts land."
+    },
+    {
+      "word": "wire",
+      "definition": "The thin metal strip that separates the scoring sections on the board."
+    },
+    {
+      "word": "cabinet",
+      "definition": "The wooden frame that holds the dartboard and protects the wall around it."
+    },
+    {
+      "word": "surround",
+      "definition": "The padded ring around a dartboard that catches stray darts and softens misses."
+    },
+    {
+      "word": "walk-on music",
+      "definition": "The song played as a player heads toward the stage before their match."
+    },
+    {
+      "word": "entrance",
+      "definition": "The moment a player steps out and approaches the stage to begin."
+    },
+    {
+      "word": "raised arms",
+      "definition": "A player throwing their arms up in triumph after a big finish."
+    },
+    {
+      "word": "victory",
+      "definition": "The win, when a player has beaten their opponent and the match is over."
+    }
+  ],
+  "date": "2027-01-04"
+}

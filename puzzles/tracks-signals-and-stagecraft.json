@@ -1,0 +1,158 @@
+{
+  "id": "asto-tracks-signals-and-stagecraft",
+  "title": "Tracks, Signals, and Stagecraft",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "general category and a kind within it",
+      "explanation": "A train is a kind of vehicle just as a station is a kind of building — each pair nests a specific instance inside its broader category.",
+      "pairs": [
+        [
+          "vehicle",
+          "train"
+        ],
+        [
+          "building",
+          "station"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "railway-theme"
+      ]
+    },
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a mechanism and the action it exists to perform",
+      "explanation": "A switch exists to divert and a turntable exists to rotate — each device is defined by the single motion it was built to produce.",
+      "pairs": [
+        [
+          "switch",
+          "divert"
+        ],
+        [
+          "turntable",
+          "rotate"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "railway-theme",
+        "mechanism"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "two moments facing each other across a span",
+      "explanation": "Departure and arrival bookend a journey the same way sunrise and sunset bookend a day — opposite endpoints of two very different spans.",
+      "pairs": [
+        [
+          "departure",
+          "arrival"
+        ],
+        [
+          "sunrise",
+          "sunset"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "railway-theme",
+        "temporal"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw material transformed by process into scenic feature",
+      "explanation": "Plaster is worked into rock and foam is shaped into a hill — each raw material becomes a specific scenic feature once a modeler's process is applied.",
+      "pairs": [
+        [
+          "plaster",
+          "rock"
+        ],
+        [
+          "foam",
+          "hill"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "model-making",
+        "material"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "plaster",
+      "definition": "a powder that mixes with water into a paste and hardens into a solid white surface"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "vehicle",
+      "definition": "Anything built to carry people or goods from one place to another."
+    },
+    {
+      "word": "train",
+      "definition": "A line of connected cars that runs on rails, carrying passengers or freight."
+    },
+    {
+      "word": "building",
+      "definition": "A structure with walls and a roof, built for people to use inside it."
+    },
+    {
+      "word": "station",
+      "definition": "A building where trains stop so people can get on or off."
+    },
+    {
+      "word": "switch",
+      "definition": "A track piece that shifts a train from one rail line onto another."
+    },
+    {
+      "word": "divert",
+      "definition": "To send something off its usual path onto a different one."
+    },
+    {
+      "word": "turntable",
+      "definition": "A rotating platform that turns a train or car around to face another direction."
+    },
+    {
+      "word": "rotate",
+      "definition": "To turn around a central point."
+    },
+    {
+      "word": "departure",
+      "definition": "The moment something leaves and starts its journey."
+    },
+    {
+      "word": "arrival",
+      "definition": "The moment something reaches its destination."
+    },
+    {
+      "word": "sunrise",
+      "definition": "The moment the sun comes up and a new day begins."
+    },
+    {
+      "word": "sunset",
+      "definition": "The moment the sun goes down and the day ends."
+    },
+    {
+      "word": "plaster",
+      "definition": "A powdery mix that hardens into a solid shape once it dries."
+    },
+    {
+      "word": "rock",
+      "definition": "A hard, solid chunk of stone."
+    },
+    {
+      "word": "foam",
+      "definition": "A light, spongy material that's easy to carve or shape."
+    },
+    {
+      "word": "hill",
+      "definition": "A raised bump of land, smaller than a mountain."
+    }
+  ],
+  "date": "2026-12-03"
+}

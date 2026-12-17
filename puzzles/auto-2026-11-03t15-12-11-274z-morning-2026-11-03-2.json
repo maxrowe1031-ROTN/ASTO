@@ -1,0 +1,161 @@
+{
+  "id": "asto-auto-2026-11-03t15-12-11-274z-morning-2026-11-03-2",
+  "title": "Tidewater Analogies",
+  "sets": [
+    {
+      "id": "set-bird-category",
+      "relationshipLabel": "category of bird and a kind within it",
+      "explanation": "A heron is a kind of wading bird, just as a gull is a kind of seabird — each pair names a broad category and one familiar member of it.",
+      "pairs": [
+        [
+          "wading bird",
+          "heron"
+        ],
+        [
+          "seabird",
+          "gull"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "bird",
+        "coastal"
+      ]
+    },
+    {
+      "id": "set-time-activity",
+      "relationshipLabel": "a moment and the activity that belongs to it",
+      "explanation": "Low tide is when clamming happens, and a full moon is when spawning peaks — each pair ties a natural moment to the activity it triggers.",
+      "pairs": [
+        [
+          "low tide",
+          "clamming"
+        ],
+        [
+          "full moon",
+          "spawning"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "tide",
+        "moon",
+        "timing"
+      ]
+    },
+    {
+      "id": "set-location-product",
+      "relationshipLabel": "a working ground and what it is worked to produce",
+      "explanation": "A lease is worked for its harvest, and a hatchery is run to produce spat — each pair links a managed site to the yield it exists to generate.",
+      "pairs": [
+        [
+          "lease",
+          "harvest"
+        ],
+        [
+          "hatchery",
+          "spat"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "aquaculture",
+        "production"
+      ]
+    },
+    {
+      "id": "set-reverse",
+      "relationshipLabel": "an action and the action that reverses it",
+      "explanation": "Flood is undone by ebb out at sea, and casting off undoes anchoring at the dock — each pair names an action and the one that precisely cancels it, drawn from two separate tidewater routines so the four words don't also form a hidden synonym analogy.",
+      "pairs": [
+        [
+          "flood",
+          "ebb"
+        ],
+        [
+          "anchor",
+          "cast off"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "tide",
+        "boating",
+        "opposite"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "spat",
+      "definition": "tiny baby shellfish, like young oysters or clams, just after they settle down to grow"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "wading bird",
+      "definition": "A long-legged bird that walks through shallow water hunting for food."
+    },
+    {
+      "word": "heron",
+      "definition": "A tall, slender bird that stands still in shallow water waiting to spear fish."
+    },
+    {
+      "word": "seabird",
+      "definition": "A bird that lives most of its life around the open ocean and coast."
+    },
+    {
+      "word": "gull",
+      "definition": "A noisy, grey-and-white seabird often seen scavenging near docks and beaches."
+    },
+    {
+      "word": "low tide",
+      "definition": "The point when the sea pulls back furthest from shore, exposing the flats."
+    },
+    {
+      "word": "clamming",
+      "definition": "Digging in the mud or sand to pull up clams."
+    },
+    {
+      "word": "full moon",
+      "definition": "The night the moon looks completely round and bright in the sky."
+    },
+    {
+      "word": "spawning",
+      "definition": "When fish or shellfish release eggs and sperm to reproduce."
+    },
+    {
+      "word": "lease",
+      "definition": "A plot of water or bottom that someone is granted rights to farm or fish."
+    },
+    {
+      "word": "harvest",
+      "definition": "The crop of shellfish or fish gathered in from the water."
+    },
+    {
+      "word": "hatchery",
+      "definition": "A facility where young shellfish or fish are raised from eggs."
+    },
+    {
+      "word": "spat",
+      "definition": "Tiny baby oysters or clams, just settled and starting to grow."
+    },
+    {
+      "word": "flood",
+      "definition": "The tide coming in, pushing water up onto the shore."
+    },
+    {
+      "word": "ebb",
+      "definition": "The tide going out, pulling water back toward the sea."
+    },
+    {
+      "word": "anchor",
+      "definition": "A heavy weight dropped to hold a boat in place."
+    },
+    {
+      "word": "cast off",
+      "definition": "To untie a boat from the dock and head out."
+    }
+  ],
+  "date": "2027-01-18"
+}

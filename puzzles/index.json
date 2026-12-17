@@ -348,6 +348,450 @@
       "id": "asto-tomb-and-trade",
       "title": "Tomb and Trade",
       "date": "2026-11-27"
+    },
+    {
+      "slug": "tools-of-the-scriptorium",
+      "id": "asto-tools-of-the-scriptorium",
+      "title": "Tools of the Scriptorium",
+      "date": "2026-11-28"
+    },
+    {
+      "slug": "wagons-west",
+      "id": "asto-wagons-west",
+      "title": "Wagons West",
+      "date": "2026-11-29"
+    },
+    {
+      "slug": "under-cover",
+      "id": "asto-under-cover",
+      "title": "Under Cover",
+      "date": "2026-11-30"
+    },
+    {
+      "slug": "of-the-sea",
+      "id": "asto-of-the-sea",
+      "title": "Of the Sea",
+      "date": "2026-12-01"
+    },
+    {
+      "slug": "last-call",
+      "id": "asto-last-call",
+      "title": "Last Call",
+      "date": "2026-12-02"
+    },
+    {
+      "slug": "tracks-signals-and-stagecraft",
+      "id": "asto-tracks-signals-and-stagecraft",
+      "title": "Tracks, Signals, and Stagecraft",
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "chess-and-beyond",
+      "id": "asto-chess-and-beyond",
+      "title": "Chess and Beyond",
+      "date": "2026-12-04"
+    },
+    {
+      "slug": "desert-logic",
+      "id": "asto-desert-logic",
+      "title": "Desert Logic",
+      "date": "2026-12-05"
+    },
+    {
+      "slug": "toll-trade-and-timing",
+      "id": "asto-toll-trade-and-timing",
+      "title": "Toll, Trade, and Timing",
+      "date": "2026-12-06"
+    },
+    {
+      "slug": "the-cooper-s-yard",
+      "id": "asto-the-cooper-s-yard",
+      "title": "The Cooper's Yard",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "carving-up-analogies",
+      "id": "asto-carving-up-analogies",
+      "title": "Carving Up Analogies",
+      "date": "2026-12-08"
+    },
+    {
+      "slug": "auto-2026-08-03t03-30-11-587z-music",
+      "id": "asto-auto-2026-08-03t03-30-11-587z-music",
+      "title": "Music in Motion",
+      "date": "2026-12-17"
+    },
+    {
+      "slug": "auto-2026-08-03t04-11-05-778z-weather",
+      "id": "asto-auto-2026-08-03t04-11-05-778z-weather",
+      "title": "Weather's Cause and Effect",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "auto-2026-08-04t00-42-06-386z-history",
+      "id": "asto-auto-2026-08-04t00-42-06-386z-history",
+      "title": "From Old to New: Chains of Transformation",
+      "date": "2026-12-19"
+    },
+    {
+      "slug": "auto-2026-08-04t03-07-02-471z-travel",
+      "id": "asto-auto-2026-08-04t03-07-02-471z-travel",
+      "title": "Travel & Transport Analogies",
+      "date": "2026-12-20"
+    },
+    {
+      "slug": "auto-2026-08-05t23-16-13-005z-astronomy",
+      "id": "asto-auto-2026-08-05t23-16-13-005z-astronomy",
+      "title": "Celestial Connections",
+      "date": "2026-12-21"
+    },
+    {
+      "slug": "auto-2026-08-05t23-16-32-112z-the-solar-system",
+      "id": "asto-auto-2026-08-05t23-16-32-112z-the-solar-system",
+      "title": "Celestial Bodies and Cycles",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "auto-2026-08-05t23-39-52-904z-flowers",
+      "id": "asto-auto-2026-08-05t23-39-52-904z-flowers",
+      "title": "Bloom Logic",
+      "date": "2026-12-23"
+    },
+    {
+      "slug": "auto-2026-08-05t23-46-11-740z-lord-of-the-rings",
+      "id": "asto-auto-2026-08-05t23-46-11-740z-lord-of-the-rings",
+      "title": "Middle-earth Relations",
+      "date": "2026-12-24"
+    },
+    {
+      "slug": "auto-2026-08-06t02-52-37-926z-sleep-and-dreams",
+      "id": "asto-auto-2026-08-06t02-52-37-926z-sleep-and-dreams",
+      "title": "Sleep & Bedtime",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "auto-2026-08-08t03-10-38-621z-the-seasons",
+      "id": "asto-auto-2026-08-08t03-10-38-621z-the-seasons",
+      "title": "Harvest and Habit",
+      "date": "2026-12-26"
+    },
+    {
+      "slug": "auto-2026-08-08t04-22-15-760z-a-rose",
+      "id": "asto-auto-2026-08-08t04-22-15-760z-a-rose",
+      "title": "A Rose By Any Relationship",
+      "date": "2026-12-27"
+    },
+    {
+      "slug": "auto-2026-08-08t23-30-08-187z-architecture",
+      "id": "asto-auto-2026-08-08t23-30-08-187z-architecture",
+      "title": "Building Blocks",
+      "date": "2026-12-28"
+    },
+    {
+      "slug": "auto-2026-08-11t18-21-54-258z-low-tide-at-dawn",
+      "id": "asto-auto-2026-08-11t18-21-54-258z-low-tide-at-dawn",
+      "title": "By the Shore",
+      "date": "2026-12-29"
+    },
+    {
+      "slug": "auto-2026-08-18t20-07-54-049z-the-spice-bazaar",
+      "id": "asto-auto-2026-08-18t20-07-54-049z-the-spice-bazaar",
+      "title": "The Spice Market",
+      "date": "2026-12-30"
+    },
+    {
+      "slug": "auto-2026-08-18t20-51-00-072z-the-puppeteer-s-trunk",
+      "id": "asto-auto-2026-08-18t20-51-00-072z-the-puppeteer-s-trunk",
+      "title": "Strings Attached",
+      "date": "2026-12-31"
+    },
+    {
+      "slug": "auto-2026-08-18t21-16-38-666z-the-last-day-of-the-fair",
+      "id": "asto-auto-2026-08-18t21-16-38-666z-the-last-day-of-the-fair",
+      "title": "A Day at the Fairground",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "auto-2026-08-19t16-21-21-598z-marrakech-tanneries",
+      "id": "asto-auto-2026-08-19t16-21-21-598z-marrakech-tanneries",
+      "title": "Tannery Trade",
+      "date": "2027-01-02"
+    },
+    {
+      "slug": "auto-2026-08-19t17-08-35-118z-brass-band-parade",
+      "id": "asto-auto-2026-08-19t17-08-35-118z-brass-band-parade",
+      "title": "March Order",
+      "date": "2027-01-03"
+    },
+    {
+      "slug": "auto-2026-10-12t18-08-42-625z-morning-2026-10-12-1",
+      "id": "asto-auto-2026-10-12t18-08-42-625z-morning-2026-10-12-1",
+      "title": "On the Oche",
+      "date": "2027-01-04"
+    },
+    {
+      "slug": "auto-2026-10-12t18-18-41-234z-morning-2026-10-12-2",
+      "id": "asto-auto-2026-10-12t18-18-41-234z-morning-2026-10-12-2",
+      "title": "Winter Infrastructure",
+      "date": "2027-01-05"
+    },
+    {
+      "slug": "auto-2026-10-13t13-59-34-298z-morning-2026-10-13-1",
+      "id": "asto-auto-2026-10-13t13-59-34-298z-morning-2026-10-13-1",
+      "title": "Tides, Shells, and Reef Life",
+      "date": "2027-01-06"
+    },
+    {
+      "slug": "auto-2026-10-13t14-12-23-811z-morning-2026-10-13-2",
+      "id": "asto-auto-2026-10-13t14-12-23-811z-morning-2026-10-13-2",
+      "title": "The Pickling Shed",
+      "date": "2027-01-07"
+    },
+    {
+      "slug": "auto-2026-10-18t02-39-24-866z-morning-2026-10-17-1",
+      "id": "asto-auto-2026-10-18t02-39-24-866z-morning-2026-10-17-1",
+      "title": "Hidden Structures",
+      "date": "2027-01-08"
+    },
+    {
+      "slug": "auto-2026-10-18t02-50-36-722z-morning-2026-10-17-2",
+      "id": "asto-auto-2026-10-18t02-50-36-722z-morning-2026-10-17-2",
+      "title": "Orbital Hazards & Systems",
+      "date": "2027-01-09"
+    },
+    {
+      "slug": "auto-2026-10-25t13-58-41-562z-morning-2026-10-25-1",
+      "id": "asto-auto-2026-10-25t13-58-41-562z-morning-2026-10-25-1",
+      "title": "Potions, Pantries, and Tells",
+      "date": "2027-01-10"
+    },
+    {
+      "slug": "auto-2026-10-25t14-02-56-634z-morning-2026-10-25-2",
+      "id": "asto-auto-2026-10-25t14-02-56-634z-morning-2026-10-25-2",
+      "title": "Farmyards, Fables, and Hidden Things",
+      "date": "2027-01-11"
+    },
+    {
+      "slug": "auto-2026-10-27t14-10-47-882z-morning-2026-10-27-2",
+      "id": "asto-auto-2026-10-27t14-10-47-882z-morning-2026-10-27-2",
+      "title": "Behind the Curtain",
+      "date": "2027-01-12"
+    },
+    {
+      "slug": "auto-2026-10-31t13-56-14-109z-morning-2026-10-31-1",
+      "id": "asto-auto-2026-10-31t13-56-14-109z-morning-2026-10-31-1",
+      "title": "Ranch Life",
+      "date": "2027-01-13"
+    },
+    {
+      "slug": "auto-2026-10-31t14-05-30-451z-morning-2026-10-31-2",
+      "id": "asto-auto-2026-10-31t14-05-30-451z-morning-2026-10-31-2",
+      "title": "Birds on the Wing",
+      "date": "2027-01-14"
+    },
+    {
+      "slug": "auto-2026-11-01t14-55-46-082z-morning-2026-11-01-1",
+      "id": "asto-auto-2026-11-01t14-55-46-082z-morning-2026-11-01-1",
+      "title": "Insect World Analogies",
+      "date": "2027-01-15"
+    },
+    {
+      "slug": "auto-2026-11-01t15-06-29-729z-morning-2026-11-01-2",
+      "id": "asto-auto-2026-11-01t15-06-29-729z-morning-2026-11-01-2",
+      "title": "Tombs, Titles, and Trades",
+      "date": "2027-01-16"
+    },
+    {
+      "slug": "auto-2026-11-02t15-14-00-716z-morning-2026-11-02-2",
+      "id": "asto-auto-2026-11-02t15-14-00-716z-morning-2026-11-02-2",
+      "title": "Moorland Life",
+      "date": "2027-01-17"
+    },
+    {
+      "slug": "auto-2026-11-03t15-12-11-274z-morning-2026-11-03-2",
+      "id": "asto-auto-2026-11-03t15-12-11-274z-morning-2026-11-03-2",
+      "title": "Tidewater Analogies",
+      "date": "2027-01-18"
+    },
+    {
+      "slug": "auto-2026-11-06t15-04-32-521z-morning-2026-11-06-1",
+      "id": "asto-auto-2026-11-06t15-04-32-521z-morning-2026-11-06-1",
+      "title": "Inside the Hive",
+      "date": "2027-01-19"
+    },
+    {
+      "slug": "auto-2026-11-06t15-10-09-031z-morning-2026-11-06-2",
+      "id": "asto-auto-2026-11-06t15-10-09-031z-morning-2026-11-06-2",
+      "title": "Tools, Traces, and Timelines",
+      "date": "2027-01-20"
+    },
+    {
+      "slug": "auto-2026-11-11t14-57-35-481z-morning-2026-11-11-1",
+      "id": "asto-auto-2026-11-11t14-57-35-481z-morning-2026-11-11-1",
+      "title": "Of Monsters and the Sea",
+      "date": "2027-01-21"
+    },
+    {
+      "slug": "auto-2026-11-11t15-04-08-361z-morning-2026-11-11-2",
+      "id": "asto-auto-2026-11-11t15-04-08-361z-morning-2026-11-11-2",
+      "title": "Pony Express World",
+      "date": "2027-01-22"
+    },
+    {
+      "slug": "auto-2026-11-13t15-02-18-784z-morning-2026-11-13-1",
+      "id": "asto-auto-2026-11-13t15-02-18-784z-morning-2026-11-13-1",
+      "title": "Needle & Thread",
+      "date": "2027-01-23"
+    },
+    {
+      "slug": "auto-2026-11-13t15-15-28-356z-morning-2026-11-13-2",
+      "id": "asto-auto-2026-11-13t15-15-28-356z-morning-2026-11-13-2",
+      "title": "Beaver Wetlands",
+      "date": "2027-01-24"
+    },
+    {
+      "slug": "auto-2026-11-24t13-30-32-026z-morning-2026-11-24-1",
+      "id": "asto-auto-2026-11-24t13-30-32-026z-morning-2026-11-24-1",
+      "title": "Smoke, Spirits, and Specifics",
+      "date": "2027-01-25"
+    },
+    {
+      "slug": "auto-2026-11-24t13-47-20-131z-morning-2026-11-24-2",
+      "id": "asto-auto-2026-11-24t13-47-20-131z-morning-2026-11-24-2",
+      "title": "Grand Prix Grammar",
+      "date": "2027-01-26"
+    },
+    {
+      "slug": "auto-2026-12-03t13-33-12-588z-morning-2026-12-03-1",
+      "id": "asto-auto-2026-12-03t13-33-12-588z-morning-2026-12-03-1",
+      "title": "Desert Crossings",
+      "date": "2027-01-27"
+    },
+    {
+      "slug": "auto-2026-12-03t13-40-22-607z-morning-2026-12-03-2",
+      "id": "asto-auto-2026-12-03t13-40-22-607z-morning-2026-12-03-2",
+      "title": "Thread & Loom",
+      "date": "2027-01-28"
+    },
+    {
+      "slug": "auto-2026-12-04t13-28-28-119z-morning-2026-12-04-1",
+      "id": "asto-auto-2026-12-04t13-28-28-119z-morning-2026-12-04-1",
+      "title": "The Shape of a Poem",
+      "date": "2027-01-29"
+    },
+    {
+      "slug": "auto-2026-12-04t13-44-36-016z-morning-2026-12-04-2",
+      "id": "asto-auto-2026-12-04t13-44-36-016z-morning-2026-12-04-2",
+      "title": "Harbor Lights: A Nautical Analogy Set",
+      "date": "2027-01-30"
+    },
+    {
+      "slug": "auto-2026-12-05t13-26-15-046z-morning-2026-12-05-1",
+      "id": "asto-auto-2026-12-05t13-26-15-046z-morning-2026-12-05-1",
+      "title": "Newsroom Logic",
+      "date": "2027-01-31"
+    },
+    {
+      "slug": "auto-2026-12-05t13-39-43-105z-morning-2026-12-05-2",
+      "id": "asto-auto-2026-12-05t13-39-43-105z-morning-2026-12-05-2",
+      "title": "Marks, Makings, and Spans",
+      "date": "2027-02-01"
+    },
+    {
+      "slug": "auto-2026-12-06t13-30-24-979z-morning-2026-12-06-1",
+      "id": "asto-auto-2026-12-06t13-30-24-979z-morning-2026-12-06-1",
+      "title": "Taste of the Market",
+      "date": "2027-02-02"
+    },
+    {
+      "slug": "auto-2026-12-06t13-36-08-871z-morning-2026-12-06-2",
+      "id": "asto-auto-2026-12-06t13-36-08-871z-morning-2026-12-06-2",
+      "title": "Pantry Logic",
+      "date": "2027-02-03"
+    },
+    {
+      "slug": "auto-2026-12-08t13-32-07-606z-morning-2026-12-08-1",
+      "id": "asto-auto-2026-12-08t13-32-07-606z-morning-2026-12-08-1",
+      "title": "Categories, Crews, Covers, and Courses",
+      "date": "2027-02-04"
+    },
+    {
+      "slug": "auto-2026-12-08t13-39-36-286z-morning-2026-12-08-2",
+      "id": "asto-auto-2026-12-08t13-39-36-286z-morning-2026-12-08-2",
+      "title": "The Working Harbor",
+      "date": "2027-02-05"
+    },
+    {
+      "slug": "auto-2026-12-09t13-32-03-573z-morning-2026-12-09-1",
+      "id": "asto-auto-2026-12-09t13-32-03-573z-morning-2026-12-09-1",
+      "title": "Den Life",
+      "date": "2027-02-06"
+    },
+    {
+      "slug": "auto-2026-12-09t13-45-30-572z-morning-2026-12-09-2",
+      "id": "asto-auto-2026-12-09t13-45-30-572z-morning-2026-12-09-2",
+      "title": "Harbor & Weather",
+      "date": "2027-02-07"
+    },
+    {
+      "slug": "auto-2026-12-10t13-28-14-418z-morning-2026-12-10-1",
+      "id": "asto-auto-2026-12-10t13-28-14-418z-morning-2026-12-10-1",
+      "title": "Garden & Table",
+      "date": "2027-02-08"
+    },
+    {
+      "slug": "auto-2026-12-10t13-37-49-245z-morning-2026-12-10-2",
+      "id": "asto-auto-2026-12-10t13-37-49-245z-morning-2026-12-10-2",
+      "title": "Steelband Life",
+      "date": "2027-02-09"
+    },
+    {
+      "slug": "auto-2026-12-14t13-30-12-356z-morning-2026-12-14-1",
+      "id": "asto-auto-2026-12-14t13-30-12-356z-morning-2026-12-14-1",
+      "title": "Winter Garden Analogies",
+      "date": "2027-02-10"
+    },
+    {
+      "slug": "auto-2026-12-14t13-40-58-605z-morning-2026-12-14-2",
+      "id": "asto-auto-2026-12-14t13-40-58-605z-morning-2026-12-14-2",
+      "title": "Rivers & Ravines",
+      "date": "2027-02-11"
+    },
+    {
+      "slug": "auto-2026-12-15t13-32-57-655z-morning-2026-12-15-1",
+      "id": "asto-auto-2026-12-15t13-32-57-655z-morning-2026-12-15-1",
+      "title": "Crypts and Castles",
+      "date": "2027-02-12"
+    },
+    {
+      "slug": "auto-2026-12-15t13-40-45-365z-morning-2026-12-15-2",
+      "id": "asto-auto-2026-12-15t13-40-45-365z-morning-2026-12-15-2",
+      "title": "At the Barbershop",
+      "date": "2027-02-13"
+    },
+    {
+      "slug": "auto-2026-12-16t13-26-20-964z-morning-2026-12-16-1",
+      "id": "asto-auto-2026-12-16t13-26-20-964z-morning-2026-12-16-1",
+      "title": "The Glass Shop",
+      "date": "2027-02-14"
+    },
+    {
+      "slug": "auto-2026-12-16t13-50-09-916z-morning-2026-12-16-2",
+      "id": "asto-auto-2026-12-16t13-50-09-916z-morning-2026-12-16-2",
+      "title": "Arms and Signals",
+      "date": "2027-02-15"
+    },
+    {
+      "slug": "auto-2026-12-17t13-33-10-406z-morning-2026-12-17-1",
+      "id": "asto-auto-2026-12-17t13-33-10-406z-morning-2026-12-17-1",
+      "title": "Mars Mission Control",
+      "date": "2027-02-16"
+    },
+    {
+      "slug": "auto-2026-12-17t13-38-15-442z-morning-2026-12-17-2",
+      "id": "asto-auto-2026-12-17t13-38-15-442z-morning-2026-12-17-2",
+      "title": "Tilt & Score",
+      "date": "2027-02-17"
     }
   ]
 }

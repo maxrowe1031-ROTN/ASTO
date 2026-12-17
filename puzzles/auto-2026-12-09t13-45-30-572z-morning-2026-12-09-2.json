@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-09t13-45-30-572z-morning-2026-12-09-2",
+  "title": "Harbor & Weather",
+  "sets": [
+    {
+      "id": "set-taxonomic-vessels",
+      "relationshipLabel": "a category and a kind of thing within it",
+      "explanation": "A tugboat is a kind of boat and a gull is a kind of bird — each pair names a broad category and one specific member of it.",
+      "pairs": [
+        [
+          "boat",
+          "tugboat"
+        ],
+        [
+          "bird",
+          "gull"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "nautical",
+        "animal"
+      ]
+    },
+    {
+      "id": "set-conversion-thaw",
+      "relationshipLabel": "one thing becomes another through a process",
+      "explanation": "Snow turns to slush and frost turns to a puddle — both show a cold substance changing state as temperature shifts.",
+      "pairs": [
+        [
+          "snow",
+          "slush"
+        ],
+        [
+          "frost",
+          "puddle"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "weather",
+        "temperature"
+      ]
+    },
+    {
+      "id": "set-sign-significant-weather",
+      "relationshipLabel": "a signal and what it announces",
+      "explanation": "A foghorn warns of a hazard and a flag warns of a storm — each is a signal standing in for a danger it points to, not causing it.",
+      "pairs": [
+        [
+          "foghorn",
+          "hazard"
+        ],
+        [
+          "flag",
+          "storm"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "weather",
+        "nautical warning"
+      ]
+    },
+    {
+      "id": "set-before-after-span",
+      "relationshipLabel": "two moments facing each other across one span",
+      "explanation": "Freeze and thaw bookend a season's cold spell just as arrival and departure bookend a journey — each pair is the start and end of one stretch of time.",
+      "pairs": [
+        [
+          "freeze",
+          "thaw"
+        ],
+        [
+          "arrival",
+          "departure"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "temperature",
+        "journey"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "flag",
+      "definition": "a piece of cloth on a pole, often used as a symbol or marker"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "boat",
+      "definition": "A craft built to float and carry people or cargo across water."
+    },
+    {
+      "word": "tugboat",
+      "definition": "A small, powerful boat that pushes or pulls bigger ships into place."
+    },
+    {
+      "word": "bird",
+      "definition": "A feathered animal that usually flies and lays eggs."
+    },
+    {
+      "word": "gull",
+      "definition": "A noisy white and gray seabird often seen near harbors scavenging food."
+    },
+    {
+      "word": "snow",
+      "definition": "Soft white flakes of frozen water that fall from the sky in cold weather."
+    },
+    {
+      "word": "slush",
+      "definition": "Melting snow turned sloppy and half-liquid underfoot."
+    },
+    {
+      "word": "frost",
+      "definition": "A thin, icy coating that forms on surfaces in cold, still air."
+    },
+    {
+      "word": "puddle",
+      "definition": "A small pool of water left after rain or melted ice."
+    },
+    {
+      "word": "foghorn",
+      "definition": "A loud horn that sounds through fog to warn boats of danger nearby."
+    },
+    {
+      "word": "hazard",
+      "definition": "Something dangerous that could cause harm or an accident."
+    },
+    {
+      "word": "flag",
+      "definition": "A piece of cloth raised as a signal or symbol, often to warn or mark something."
+    },
+    {
+      "word": "storm",
+      "definition": "A burst of intense, often dangerous weather with wind, rain, or snow."
+    },
+    {
+      "word": "freeze",
+      "definition": "The moment when water or ground turns solid from the cold."
+    },
+    {
+      "word": "thaw",
+      "definition": "The moment when ice or snow softens and melts as it warms up."
+    },
+    {
+      "word": "arrival",
+      "definition": "The moment someone or something reaches a destination."
+    },
+    {
+      "word": "departure",
+      "definition": "The moment someone or something leaves a place to start a journey."
+    }
+  ],
+  "date": "2027-02-07"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "asto-last-call",
+  "title": "Last Call",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "worker and the tool/instrument of their trade",
+      "explanation": "A pianist plays the upright piano and a bartender measures with a jigger — each worker paired with the instrument that defines their craft.",
+      "pairs": [
+        [
+          "pianist",
+          "upright piano"
+        ],
+        [
+          "bartender",
+          "jigger"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "piano",
+        "bar tools"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw grain becomes the drink it's processed into",
+      "explanation": "Corn is distilled into whiskey and barley is brewed into beer — each pair is a grain and the drink it necessarily becomes.",
+      "pairs": [
+        [
+          "corn",
+          "whiskey"
+        ],
+        [
+          "barley",
+          "beer"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "drinks",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "category and a specific kind within it",
+      "explanation": "Honky tonk is a genre and the two-step is a dance — each pair names a broad category followed by one specific thing inside it.",
+      "pairs": [
+        [
+          "genre",
+          "honky tonk"
+        ],
+        [
+          "dance",
+          "two-step"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "music",
+        "dancing"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "start and end of one span of time",
+      "explanation": "Happy hour runs into closing time and a pour ends at the last sip — both pairs mark the opening and closing moment of the same stretch, just at wildly different scales.",
+      "pairs": [
+        [
+          "happy hour",
+          "closing time"
+        ],
+        [
+          "pour",
+          "last sip"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "bar night",
+        "drinking"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "jigger",
+      "definition": "a small metal cup used to measure out a shot of liquid"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "pianist",
+      "definition": "Someone who plays the piano for a living or for fun."
+    },
+    {
+      "word": "upright piano",
+      "definition": "A tall piano that stands against a wall, common in bars and parlors."
+    },
+    {
+      "word": "bartender",
+      "definition": "The person behind the bar who mixes and pours your drinks."
+    },
+    {
+      "word": "jigger",
+      "definition": "A small two-sided metal cup used to measure shots of liquor."
+    },
+    {
+      "word": "corn",
+      "definition": "A tall yellow grain crop, a staple in Southern and Midwestern farming."
+    },
+    {
+      "word": "whiskey",
+      "definition": "A strong brown liquor distilled from fermented grain mash."
+    },
+    {
+      "word": "barley",
+      "definition": "A cereal grain with a nutty taste, grown for food and brewing."
+    },
+    {
+      "word": "beer",
+      "definition": "A fizzy alcoholic drink brewed from grain and hops."
+    },
+    {
+      "word": "genre",
+      "definition": "A category or style that groups similar kinds of music, art, or writing."
+    },
+    {
+      "word": "honky tonk",
+      "definition": "A rowdy, twangy style of country music played in roadside bars."
+    },
+    {
+      "word": "dance",
+      "definition": "A set of rhythmic movements people do to music."
+    },
+    {
+      "word": "two-step",
+      "definition": "A simple partnered country dance with a quick-quick-slow step pattern."
+    },
+    {
+      "word": "happy hour",
+      "definition": "The early evening window when bars sell drinks at a discount."
+    },
+    {
+      "word": "closing time",
+      "definition": "The moment a bar shuts its doors and stops serving for the night."
+    },
+    {
+      "word": "pour",
+      "definition": "The act of filling a glass with a drink."
+    },
+    {
+      "word": "last sip",
+      "definition": "The final mouthful that finishes off a drink."
+    }
+  ],
+  "date": "2026-12-02"
+}

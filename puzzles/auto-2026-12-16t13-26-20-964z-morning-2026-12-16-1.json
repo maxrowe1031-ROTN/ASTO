@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-16t13-26-20-964z-morning-2026-12-16-1",
+  "title": "The Glass Shop",
+  "sets": [
+    {
+      "id": "set-state-synonyms",
+      "relationshipLabel": "two words naming the same physical state of glass",
+      "explanation": "Molten and liquid describe the same hot state, just as hardened and solidified describe the same cooled one.",
+      "pairs": [
+        [
+          "molten",
+          "liquid"
+        ],
+        [
+          "hardened",
+          "solidified"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "synonymity",
+        "inclusion"
+      ]
+    },
+    {
+      "id": "set-equipment-fitting",
+      "relationshipLabel": "a furnace-type object and a fitting it has",
+      "explanation": "A kiln has a shelf and an oven has a door — each heating chamber paired with the fixture it's built with.",
+      "pairs": [
+        [
+          "kiln",
+          "shelf"
+        ],
+        [
+          "oven",
+          "door"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "possession",
+        "object-part"
+      ]
+    },
+    {
+      "id": "set-trade-tool",
+      "relationshipLabel": "a glassworking tradesperson and their signature tool",
+      "explanation": "The gaffer works with a punty and the cutter works with shears — each craftsperson defined by the tool in their hand.",
+      "pairs": [
+        [
+          "gaffer",
+          "punty"
+        ],
+        [
+          "cutter",
+          "shears"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "event",
+        "agent-instrument"
+      ]
+    },
+    {
+      "id": "set-day-bookends",
+      "relationshipLabel": "the step that opens a process and the step that closes it",
+      "explanation": "Gathering starts the glassmaking sequence and annealing ends it, just as stoking starts the furnace's day and banking ends it.",
+      "pairs": [
+        [
+          "gathering",
+          "annealing"
+        ],
+        [
+          "stoking",
+          "banking"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "time",
+        "before-after"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "punty",
+      "definition": "a long metal rod craftsmen use to hold and turn a hot glass piece while shaping it"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "molten",
+      "definition": "So hot it's melted into a glowing, flowing state."
+    },
+    {
+      "word": "liquid",
+      "definition": "Runny and flowing, not solid or gas — able to pour and take any shape."
+    },
+    {
+      "word": "hardened",
+      "definition": "Gone firm and stiff after cooling down from something soft or melted."
+    },
+    {
+      "word": "solidified",
+      "definition": "Turned solid after being liquid — set firm and no longer flowing."
+    },
+    {
+      "word": "kiln",
+      "definition": "A heavy-duty oven for firing or baking materials at very high heat."
+    },
+    {
+      "word": "shelf",
+      "definition": "A flat surface inside a heating chamber where pieces sit while they bake."
+    },
+    {
+      "word": "oven",
+      "definition": "An enclosed box that gets hot inside, used for baking or heating things."
+    },
+    {
+      "word": "door",
+      "definition": "The hinged panel you open to get inside a closed space."
+    },
+    {
+      "word": "gaffer",
+      "definition": "The lead glassblower who shapes the hot glass into its final form."
+    },
+    {
+      "word": "punty",
+      "definition": "A long metal rod used to hold and turn hot glass while shaping it."
+    },
+    {
+      "word": "cutter",
+      "definition": "Someone whose job is slicing or trimming material to the right size."
+    },
+    {
+      "word": "shears",
+      "definition": "Large scissor-like blades used for cutting through tougher material."
+    },
+    {
+      "word": "gathering",
+      "definition": "Scooping up a blob of molten glass on a rod to begin working it."
+    },
+    {
+      "word": "annealing",
+      "definition": "Slowly cooling finished glass in stages so it doesn't crack."
+    },
+    {
+      "word": "stoking",
+      "definition": "Feeding fuel into a fire to build it up and get it burning hot."
+    },
+    {
+      "word": "banking",
+      "definition": "Covering or damping a fire down so it stays low and lasts overnight."
+    }
+  ],
+  "date": "2027-02-14"
+}

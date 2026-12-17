@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-11-01t15-06-29-729z-morning-2026-11-01-2",
+  "title": "Tombs, Titles, and Trades",
+  "sets": [
+    {
+      "id": "set-worker-tool",
+      "relationshipLabel": "the worker and the tool of their trade",
+      "explanation": "Each worker is defined by the instrument they wield: the embalmer by natron, the scribe by the reed pen.",
+      "pairs": [
+        [
+          "embalmer",
+          "natron"
+        ],
+        [
+          "scribe",
+          "reed pen"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "agent-instrument",
+        "egypt-craft"
+      ]
+    },
+    {
+      "id": "set-ruler-name",
+      "relationshipLabel": "a category of ruler and one specific ruler by name",
+      "explanation": "Pharaoh and emperor are titles; Tutankhamun and Qin Shi Huang are the named rulers who held them.",
+      "pairs": [
+        [
+          "pharaoh",
+          "Tutankhamun"
+        ],
+        [
+          "emperor",
+          "Qin Shi Huang"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "class-individual",
+        "ancient-rulers"
+      ]
+    },
+    {
+      "id": "set-workplace-product",
+      "relationshipLabel": "the workplace and the grave good it exists to produce",
+      "explanation": "A workshop turns out canopic jars just as a foundry turns out bronze mirrors — each site exists to make its funerary product.",
+      "pairs": [
+        [
+          "workshop",
+          "canopic jar"
+        ],
+        [
+          "foundry",
+          "bronze mirror"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "location-product",
+        "funerary-craft"
+      ]
+    },
+    {
+      "id": "set-person-image",
+      "relationshipLabel": "a true feature and its made funerary image",
+      "explanation": "A death mask preserves a face and a ka statue preserves a king — both are crafted stand-ins for what death takes away.",
+      "pairs": [
+        [
+          "face",
+          "death mask"
+        ],
+        [
+          "king",
+          "ka statue"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "representation",
+        "funerary-art"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "natron",
+      "definition": "a natural salty mineral mixture used in ancient times to dry things out"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "embalmer",
+      "definition": "The person whose job is preserving a body after death, using salts and careful wrapping."
+    },
+    {
+      "word": "natron",
+      "definition": "A natural salt used to dry out and preserve a body before wrapping."
+    },
+    {
+      "word": "scribe",
+      "definition": "A trained writer who records and copies texts for a living."
+    },
+    {
+      "word": "reed pen",
+      "definition": "A pen cut from a reed stem, used for writing on papyrus."
+    },
+    {
+      "word": "pharaoh",
+      "definition": "The title for a ruler of ancient Egypt, seen as a living god on earth."
+    },
+    {
+      "word": "Tutankhamun",
+      "definition": "A young Egyptian ruler famous for his nearly untouched tomb full of treasures."
+    },
+    {
+      "word": "emperor",
+      "definition": "The title for a ruler who commands a vast empire of many lands and peoples."
+    },
+    {
+      "word": "Qin Shi Huang",
+      "definition": "The first emperor of a unified China, buried with an army of terracotta soldiers."
+    },
+    {
+      "word": "workshop",
+      "definition": "A small working space where craftsmen make objects by hand."
+    },
+    {
+      "word": "canopic jar",
+      "definition": "A container made to hold a mummified person's preserved organs."
+    },
+    {
+      "word": "foundry",
+      "definition": "A workplace where metal is melted and cast into shaped objects."
+    },
+    {
+      "word": "bronze mirror",
+      "definition": "A polished metal disc used to see one's reflection in ancient times."
+    },
+    {
+      "word": "face",
+      "definition": "The front part of a person's head, showing who they are."
+    },
+    {
+      "word": "death mask",
+      "definition": "A crafted likeness of a person's face made to preserve it after death."
+    },
+    {
+      "word": "king",
+      "definition": "A male ruler who holds power over a kingdom."
+    },
+    {
+      "word": "ka statue",
+      "definition": "A carved figure made to house a person's spirit after death."
+    }
+  ],
+  "date": "2027-01-16"
+}

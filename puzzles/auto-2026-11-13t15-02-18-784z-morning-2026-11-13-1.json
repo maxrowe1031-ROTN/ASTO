@@ -1,0 +1,155 @@
+{
+  "id": "asto-auto-2026-11-13t15-02-18-784z-morning-2026-11-13-1",
+  "title": "Needle & Thread",
+  "sets": [
+    {
+      "id": "set-item-location",
+      "relationshipLabel": "the counter item and what is kept in or on it",
+      "explanation": "A pincushion holds needles and a sewing box holds bobbins — each is the container paired with the small sewing item it's built to hold.",
+      "pairs": [
+        [
+          "pincushion",
+          "needles"
+        ],
+        [
+          "sewing box",
+          "bobbins"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "bobbins could tempt a tool-for-material misread, but it's the contents, not the instrument"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a sewing worker and the tool of her trade",
+      "explanation": "A seamstress works with shears and a milliner works with a hat block — each craftsperson is defined by the signature tool she handles.",
+      "pairs": [
+        [
+          "seamstress",
+          "shears"
+        ],
+        [
+          "milliner",
+          "hat block"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "shears could be mistaken for a prevention tool like pinking shears from a different set"
+      ]
+    },
+    {
+      "id": "set-prevention",
+      "relationshipLabel": "the thing that stops a specific fabric flaw",
+      "explanation": "Interfacing stops puckering and a selvage stops unraveling — each is the built-in guard against one particular fabric failure.",
+      "pairs": [
+        [
+          "interfacing",
+          "puckering"
+        ],
+        [
+          "selvage",
+          "unraveling"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "selvage sounds like it belongs with raw edge in the concealment set, but it prevents rather than conceals"
+      ]
+    },
+    {
+      "id": "set-concealment",
+      "relationshipLabel": "the piece that folds under or encases and hides the raw edge beneath it",
+      "explanation": "A facing tucks under to hide the seam allowance and bias binding wraps over to hide the raw edge — each pair is a covering piece and the rough edge it conceals.",
+      "pairs": [
+        [
+          "facing",
+          "seam allowance"
+        ],
+        [
+          "bias binding",
+          "raw edge"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "raw edge echoes unraveling from the prevention set, tempting a cause/effect misread instead of concealment"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hat block",
+      "definition": "A smooth wooden mold carved in a head shape, used to shape and stretch material into form."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "pincushion",
+      "definition": "A small stuffed cushion you stick pins and needles into so they're easy to grab and don't get lost."
+    },
+    {
+      "word": "needles",
+      "definition": "Thin pointed tools used to pull thread through fabric for hand sewing."
+    },
+    {
+      "word": "sewing box",
+      "definition": "A box for storing all your sewing supplies, neat and ready to grab."
+    },
+    {
+      "word": "bobbins",
+      "definition": "Small spools that hold the lower thread in a sewing machine."
+    },
+    {
+      "word": "seamstress",
+      "definition": "A woman who sews clothes and other fabric items for a living."
+    },
+    {
+      "word": "shears",
+      "definition": "Large sharp scissors made for cutting through fabric cleanly."
+    },
+    {
+      "word": "milliner",
+      "definition": "Someone who designs and makes hats for a living."
+    },
+    {
+      "word": "hat block",
+      "definition": "A solid shaped form used to mold and stretch fabric or felt into a hat."
+    },
+    {
+      "word": "interfacing",
+      "definition": "A stiff fabric layer ironed or sewn in to keep a garment part firm and smooth."
+    },
+    {
+      "word": "puckering",
+      "definition": "Small unwanted wrinkles or bunching that show up along a seam."
+    },
+    {
+      "word": "selvage",
+      "definition": "The tightly woven edge of fabric that keeps it from fraying."
+    },
+    {
+      "word": "unraveling",
+      "definition": "When threads at a fabric's edge come loose and pull apart."
+    },
+    {
+      "word": "facing",
+      "definition": "A piece of fabric sewn inside a garment to finish and hide a raw edge."
+    },
+    {
+      "word": "seam allowance",
+      "definition": "The extra strip of fabric between the stitching line and the raw edge of a seam."
+    },
+    {
+      "word": "bias binding",
+      "definition": "A strip of fabric cut on the diagonal and folded over an edge to finish it neatly."
+    },
+    {
+      "word": "raw edge",
+      "definition": "The cut edge of fabric that hasn't been finished or sewn over."
+    }
+  ],
+  "date": "2027-01-23"
+}

@@ -5,15 +5,16 @@ import { StudioFailure, TERMINAL_CONTENT } from './failures.js';
 export const MORNING_TIME_ZONE = 'America/Denver';
 const formatter = new Intl.DateTimeFormat('en-CA', {
   timeZone: MORNING_TIME_ZONE, year: 'numeric', month: '2-digit', day: '2-digit',
-  hour: '2-digit', hourCycle: 'h23',
+  hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
 });
 
 export function morningWindow(date, now = new Date()) {
   const parts = Object.fromEntries(formatter.formatToParts(now).map(p => [p.type, p.value]));
   const today = `${parts.year}-${parts.month}-${parts.day}`;
-  const allowed = date === today && Number(parts.hour) < 9;
+  const minutes = Number(parts.hour) * 60 + Number(parts.minute);
+  const allowed = date === today && minutes < 7 * 60 + 30;
   return { allowed, date, today, timeZone: MORNING_TIME_ZONE,
-    reason: allowed ? 'within morning window' : 'skip: outside the scheduled date’s pre-09:00 America/Denver window' };
+    reason: allowed ? 'within morning window' : 'skip: outside the scheduled date’s pre-07:30 America/Denver window' };
 }
 
 export function morningDateFromSlug(slug) {

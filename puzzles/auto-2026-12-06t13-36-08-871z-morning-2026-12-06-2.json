@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-06t13-36-08-871z-morning-2026-12-06-2",
+  "title": "Pantry Logic",
+  "sets": [
+    {
+      "id": "set-food-category",
+      "relationshipLabel": "category and a kind within it",
+      "explanation": "Oats are a grain and lentils are a legume — each pair names a food family and one of its members.",
+      "pairs": [
+        [
+          "grain",
+          "oats"
+        ],
+        [
+          "legume",
+          "lentil"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "food",
+        "taxonomy"
+      ]
+    },
+    {
+      "id": "set-vessel-scale",
+      "relationshipLabel": "same kind of storage vessel, smaller then larger",
+      "explanation": "A crock is a bigger jar and a drum is a bigger tin — each pair is the same vessel scaled up.",
+      "pairs": [
+        [
+          "jar",
+          "crock"
+        ],
+        [
+          "tin",
+          "drum"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "containers",
+        "scale"
+      ]
+    },
+    {
+      "id": "set-process-bookends",
+      "relationshipLabel": "first stage and final stage of one process",
+      "explanation": "Proofing starts a bake and brining starts a can — each pair marks where a preservation process begins and ends.",
+      "pairs": [
+        [
+          "proof",
+          "bake"
+        ],
+        [
+          "brine",
+          "can"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "process",
+        "sequence"
+      ]
+    },
+    {
+      "id": "set-agent-cause-effect",
+      "relationshipLabel": "agent acts to produce this process or substance as its effect",
+      "explanation": "Yeast necessarily causes fermentation and rennet necessarily causes curd — each agent produces its effect, not just sometimes but by definition.",
+      "pairs": [
+        [
+          "yeast",
+          "fermentation"
+        ],
+        [
+          "rennet",
+          "curd"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "biology",
+        "cause"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "rennet",
+      "definition": "A substance from an animal's stomach lining used in traditional cheesemaking"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "grain",
+      "definition": "A food family of small edible seeds from grasses, like wheat or rice."
+    },
+    {
+      "word": "oats",
+      "definition": "A hearty cereal grain often cooked into porridge or baked into granola."
+    },
+    {
+      "word": "legume",
+      "definition": "A food family of plants that grow their seeds in pods, like beans or peas."
+    },
+    {
+      "word": "lentil",
+      "definition": "A small round legume that cooks quickly and is great in soups."
+    },
+    {
+      "word": "jar",
+      "definition": "A small glass or ceramic container with a lid, used for storing food."
+    },
+    {
+      "word": "crock",
+      "definition": "A large, heavy earthenware container for storing or pickling food."
+    },
+    {
+      "word": "tin",
+      "definition": "A small metal container used to hold or seal food."
+    },
+    {
+      "word": "drum",
+      "definition": "A large cylindrical metal container used for storing bulk liquids or food."
+    },
+    {
+      "word": "proof",
+      "definition": "To let dough rest so yeast can make it rise before baking."
+    },
+    {
+      "word": "bake",
+      "definition": "To cook food with dry heat in an oven until it's done."
+    },
+    {
+      "word": "brine",
+      "definition": "To soak food in a salty liquid to preserve or flavor it."
+    },
+    {
+      "word": "can",
+      "definition": "To seal food in an airtight container so it keeps for a long time."
+    },
+    {
+      "word": "yeast",
+      "definition": "A living microorganism that eats sugar and produces gas, making dough rise."
+    },
+    {
+      "word": "fermentation",
+      "definition": "The chemical process where microbes break down sugars, producing gas or alcohol."
+    },
+    {
+      "word": "rennet",
+      "definition": "An enzyme that causes milk proteins to solidify when making cheese."
+    },
+    {
+      "word": "curd",
+      "definition": "The thickened, solid part of milk that separates out to become cheese."
+    }
+  ],
+  "date": "2027-02-03"
+}

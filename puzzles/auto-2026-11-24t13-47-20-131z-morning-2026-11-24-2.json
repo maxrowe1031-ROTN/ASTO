@@ -1,0 +1,155 @@
+{
+  "id": "asto-auto-2026-11-24t13-47-20-131z-morning-2026-11-24-2",
+  "title": "Grand Prix Grammar",
+  "sets": [
+    {
+      "id": "set-recipient-instrument",
+      "relationshipLabel": "a role marked by the object that signals it",
+      "explanation": "A driver is known by the fireproof suit they wear, just as a marshal is known by the flag they carry — each role is instantly identified by its signature object.",
+      "pairs": [
+        [
+          "driver",
+          "fireproof suit"
+        ],
+        [
+          "marshal",
+          "flag"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "role-item pairs read as simple occupation matches"
+      ]
+    },
+    {
+      "id": "set-location-activity",
+      "relationshipLabel": "a place that exists for the activity performed there",
+      "explanation": "Pit lane exists for refuelling and paddock exists for preparation — each space is defined entirely by the work it's built to host.",
+      "pairs": [
+        [
+          "pit lane",
+          "refuelling"
+        ],
+        [
+          "paddock",
+          "preparation"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "location words could be mistaken for a counterpart/coordinate pairing"
+      ]
+    },
+    {
+      "id": "set-prevention",
+      "relationshipLabel": "a safety structure built to stop a specific harm",
+      "explanation": "A guardrail exists to stop a crash and a roll cage exists to stop injury — each structure is purpose-built against one named danger.",
+      "pairs": [
+        [
+          "guardrail",
+          "crash"
+        ],
+        [
+          "roll cage",
+          "injury"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "guardrail/roll cage look like a matched equipment pair rather than cause-effect pairs"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "a stage that necessarily opens or closes the larger event it belongs to",
+      "explanation": "A parade lap necessarily precedes the Grand Prix it opens, and the podium ceremony necessarily closes the weekend it belongs to — each stage is fixed in order, not interchangeable.",
+      "pairs": [
+        [
+          "parade lap",
+          "Grand Prix"
+        ],
+        [
+          "podium ceremony",
+          "weekend"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "parade lap and podium ceremony look like simple event-location words rather than ordered boundary markers"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "parade lap",
+      "definition": "a slow lap cars take in formation before the real racing starts"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "driver",
+      "definition": "The person steering the car, racing wheel-to-wheel against everyone else on track."
+    },
+    {
+      "word": "fireproof suit",
+      "definition": "A flame-resistant outfit that keeps a driver safe if there's ever a fire."
+    },
+    {
+      "word": "marshal",
+      "definition": "An official stationed around the track who keeps things safe and signals what's happening."
+    },
+    {
+      "word": "flag",
+      "definition": "A colored signal waved to tell drivers what's going on, like danger or a finish."
+    },
+    {
+      "word": "pit lane",
+      "definition": "The strip off the main track where cars pull in for service during a race."
+    },
+    {
+      "word": "refuelling",
+      "definition": "Adding fuel to a car so it can keep running."
+    },
+    {
+      "word": "paddock",
+      "definition": "The area behind the scenes where teams set up and get their cars ready."
+    },
+    {
+      "word": "preparation",
+      "definition": "Getting everything ready and checked before the action starts."
+    },
+    {
+      "word": "guardrail",
+      "definition": "A barrier along the track edge meant to keep cars from flying off course."
+    },
+    {
+      "word": "crash",
+      "definition": "A collision or wreck involving a vehicle."
+    },
+    {
+      "word": "roll cage",
+      "definition": "A metal frame inside a car that protects the driver if it flips or rolls."
+    },
+    {
+      "word": "injury",
+      "definition": "Physical harm done to a person's body."
+    },
+    {
+      "word": "parade lap",
+      "definition": "A slow lap cars take before the race to warm up and greet the crowd."
+    },
+    {
+      "word": "Grand Prix",
+      "definition": "A major racing event where top drivers compete on a set circuit."
+    },
+    {
+      "word": "podium ceremony",
+      "definition": "The moment top finishers stand up front to get trophies and spray champagne."
+    },
+    {
+      "word": "weekend",
+      "definition": "The few days a race event runs, from practice through to the finish."
+    }
+  ],
+  "date": "2027-01-26"
+}

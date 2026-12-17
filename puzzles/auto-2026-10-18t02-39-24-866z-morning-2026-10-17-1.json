@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-10-18t02-39-24-866z-morning-2026-10-17-1",
+  "title": "Hidden Structures",
+  "sets": [
+    {
+      "id": "set-diet-class",
+      "relationshipLabel": "a diet class and a named dinosaur species within it",
+      "explanation": "Velociraptor and Triceratops are textbook examples of the predator and herbivore categories they belong to.",
+      "pairs": [
+        [
+          "predator",
+          "Velociraptor"
+        ],
+        [
+          "herbivore",
+          "Triceratops"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "dinosaur",
+        "category"
+      ]
+    },
+    {
+      "id": "set-role-marker",
+      "relationshipLabel": "a role and the object that marks it",
+      "explanation": "A cane signals an owner's standing just as a master keycard signals a chief engineer's rank — the object is a badge of the role, not just a tool for it.",
+      "pairs": [
+        [
+          "owner",
+          "cane"
+        ],
+        [
+          "chief engineer",
+          "master keycard"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "tool",
+        "job"
+      ]
+    },
+    {
+      "id": "set-span-moments",
+      "relationshipLabel": "the first moment of a span and the moment that closes it",
+      "explanation": "An alarm opens a period of alert just as morning opens a day, each closed by its counterpart — all clear and evening.",
+      "pairs": [
+        [
+          "alarm",
+          "all clear"
+        ],
+        [
+          "morning",
+          "evening"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "time",
+        "sequence"
+      ]
+    },
+    {
+      "id": "set-cover-truth",
+      "relationshipLabel": "a cover and the true thing hidden beneath",
+      "explanation": "The shaving cream can and the routine diagnostic are innocent fronts concealing the stolen embryos and the computer virus actually smuggled inside.",
+      "pairs": [
+        [
+          "shaving cream can",
+          "stolen embryos"
+        ],
+        [
+          "routine diagnostic",
+          "computer virus"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "disguise",
+        "secret"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "master keycard",
+      "definition": "a special card that unlocks doors or systems other cards can't"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "predator",
+      "definition": "An animal that hunts and eats other animals to survive."
+    },
+    {
+      "word": "Velociraptor",
+      "definition": "A fast, clawed dinosaur that hunted other creatures for food."
+    },
+    {
+      "word": "herbivore",
+      "definition": "An animal that eats only plants, never meat."
+    },
+    {
+      "word": "Triceratops",
+      "definition": "A horned, plant-eating dinosaur with a big bony frill."
+    },
+    {
+      "word": "owner",
+      "definition": "The person whose property or business something belongs to."
+    },
+    {
+      "word": "cane",
+      "definition": "A walking stick, sometimes carried as a sign of status or age."
+    },
+    {
+      "word": "chief engineer",
+      "definition": "The person in charge of a ship or vessel's machinery and systems."
+    },
+    {
+      "word": "master keycard",
+      "definition": "A single card that unlocks every door on a ship or building, given to someone in charge."
+    },
+    {
+      "word": "alarm",
+      "definition": "A signal that warns people something is wrong and tells them to act."
+    },
+    {
+      "word": "all clear",
+      "definition": "A signal telling people the danger has passed and it's safe again."
+    },
+    {
+      "word": "morning",
+      "definition": "The early part of the day, right after waking up."
+    },
+    {
+      "word": "evening",
+      "definition": "The later part of the day, as light fades toward night."
+    },
+    {
+      "word": "shaving cream can",
+      "definition": "An ordinary bathroom item that looks harmless but can hide something inside."
+    },
+    {
+      "word": "stolen embryos",
+      "definition": "Embryos taken illegally, smuggled away hidden inside something innocent-looking."
+    },
+    {
+      "word": "routine diagnostic",
+      "definition": "A normal-seeming system check that looks harmless on the surface."
+    },
+    {
+      "word": "computer virus",
+      "definition": "Harmful code secretly slipped into a system disguised as something ordinary."
+    }
+  ],
+  "date": "2027-01-08"
+}

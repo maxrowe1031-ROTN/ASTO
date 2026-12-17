@@ -1,0 +1,155 @@
+{
+  "id": "asto-tools-of-the-scriptorium",
+  "title": "Tools of the Scriptorium",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a worker and the tool of their trade",
+      "explanation": "A writer wields a pen just as an artist wields a brush — each tool defines its craft.",
+      "pairs": [
+        [
+          "writer",
+          "pen"
+        ],
+        [
+          "artist",
+          "brush"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "pen also appears in 'pen case' at difficulty 2"
+      ]
+    },
+    {
+      "id": "set-item-location",
+      "relationshipLabel": "the container that holds the scribe's supply",
+      "explanation": "An inkwell holds ink and a pen case holds nibs — each container matched to what it's built to store.",
+      "pairs": [
+        [
+          "inkwell",
+          "ink"
+        ],
+        [
+          "pen case",
+          "nibs"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "pen case echoes 'pen' from difficulty 1's agent-instrument set"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "two counterpart boundaries of a page's layout",
+      "explanation": "Header and footer bound a page top to bottom, while margin and gutter bound its printed text side to side — same page-layout grain, different axis.",
+      "pairs": [
+        [
+          "header",
+          "footer"
+        ],
+        [
+          "margin",
+          "gutter"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "gutter can be mistaken for a bookbinding term (the gutter of a bound spine) rather than a page-layout boundary"
+      ]
+    },
+    {
+      "id": "set-sequence",
+      "relationshipLabel": "a preparatory or finishing stage and the whole it belongs to",
+      "explanation": "Ruling prepares the blank page before a manuscript is written, while gilding finishes the painted gold of an illumination — two different crafts, each with its own stage-to-whole pairing.",
+      "pairs": [
+        [
+          "ruling",
+          "manuscript"
+        ],
+        [
+          "gilding",
+          "illumination"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "gilding/illumination can be mistaken as an artist's craft, pulling toward the agent-instrument set rather than the production-stage logic"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ruling",
+      "definition": "thin guide lines drawn or scored onto a blank page before anything is written on it"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "writer",
+      "definition": "Someone who puts words together, crafting stories, letters, or texts."
+    },
+    {
+      "word": "pen",
+      "definition": "A tool used for writing or drawing with ink."
+    },
+    {
+      "word": "artist",
+      "definition": "Someone who creates visual works, like paintings or drawings."
+    },
+    {
+      "word": "brush",
+      "definition": "A tool with bristles used to apply paint or ink."
+    },
+    {
+      "word": "inkwell",
+      "definition": "A small container that holds ink for dipping a pen."
+    },
+    {
+      "word": "ink",
+      "definition": "A liquid used for writing or drawing, often with a pen or brush."
+    },
+    {
+      "word": "pen case",
+      "definition": "A small case used to store pens or writing tools."
+    },
+    {
+      "word": "nibs",
+      "definition": "The pointed tips of a pen, used for writing or drawing."
+    },
+    {
+      "word": "header",
+      "definition": "Text or space at the top of a page, often containing titles or page numbers."
+    },
+    {
+      "word": "footer",
+      "definition": "Text or space at the bottom of a page, often containing page numbers or notes."
+    },
+    {
+      "word": "margin",
+      "definition": "The blank space around the edges of a page, outside the main text."
+    },
+    {
+      "word": "gutter",
+      "definition": "The space between two facing pages, near the binding."
+    },
+    {
+      "word": "ruling",
+      "definition": "The process of drawing guide lines on a page before writing or printing."
+    },
+    {
+      "word": "manuscript",
+      "definition": "A handwritten document, often older or historical."
+    },
+    {
+      "word": "gilding",
+      "definition": "The process of applying a thin layer of gold to a surface for decoration."
+    },
+    {
+      "word": "illumination",
+      "definition": "A decorative artwork, often in manuscripts, using gold or vibrant colors."
+    }
+  ],
+  "date": "2026-11-28"
+}

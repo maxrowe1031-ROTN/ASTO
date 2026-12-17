@@ -1,0 +1,160 @@
+{
+  "id": "asto-auto-2026-11-01t14-55-46-082z-morning-2026-11-01-1",
+  "title": "Insect World Analogies",
+  "sets": [
+    {
+      "id": "set-synonyms",
+      "relationshipLabel": "two names for the same insect",
+      "explanation": "Ladybug/ladybird and firefly/lightning bug are simply regional names for the identical creature.",
+      "pairs": [
+        [
+          "ladybug",
+          "ladybird"
+        ],
+        [
+          "firefly",
+          "lightning bug"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "synonym",
+        "naming"
+      ]
+    },
+    {
+      "id": "set-tool-action",
+      "relationshipLabel": "a body tool and the action it exists to perform",
+      "explanation": "A stinger exists to sting and a mandible exists to bite — each part is defined by the single act it was built for.",
+      "pairs": [
+        [
+          "stinger",
+          "sting"
+        ],
+        [
+          "mandible",
+          "bite"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "anatomy",
+        "action"
+      ]
+    },
+    {
+      "id": "set-metamorphosis",
+      "relationshipLabel": "the start and end of a metamorphosis",
+      "explanation": "A caterpillar becomes a butterfly just as a nymph becomes an adult — early and final stages of two different insect life cycles.",
+      "pairs": [
+        [
+          "caterpillar",
+          "butterfly"
+        ],
+        [
+          "nymph",
+          "adult"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "life cycle",
+        "stages"
+      ]
+    },
+    {
+      "id": "set-nonpart",
+      "relationshipLabel": "a creature and the organ it can never have",
+      "explanation": "Insects breathe through spiracles, not lungs, and beetles sense sound without ears — both pairs name an organ the creature structurally lacks.",
+      "pairs": [
+        [
+          "insect",
+          "lungs"
+        ],
+        [
+          "beetle",
+          "ears"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "anatomy",
+        "absence",
+        "biology"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "lungs",
+      "definition": "the body parts animals use to breathe air in and out"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "ladybug",
+      "definition": "A small round beetle with a spotted shell, usually red or orange."
+    },
+    {
+      "word": "ladybird",
+      "definition": "A small round beetle with a spotted shell, usually red or orange."
+    },
+    {
+      "word": "firefly",
+      "definition": "A flying beetle that glows in the dark to signal other members of its kind."
+    },
+    {
+      "word": "lightning bug",
+      "definition": "A flying beetle that glows in the dark to signal other members of its kind."
+    },
+    {
+      "word": "stinger",
+      "definition": "A sharp body part some insects use to inject venom into a threat."
+    },
+    {
+      "word": "sting",
+      "definition": "The sharp jab an insect delivers with its venomous tail tip."
+    },
+    {
+      "word": "mandible",
+      "definition": "A hard jaw-like part insects use to grab, cut, or chew."
+    },
+    {
+      "word": "bite",
+      "definition": "A pinch or chomp delivered using a creature's jaws."
+    },
+    {
+      "word": "caterpillar",
+      "definition": "The wormlike larval stage of a moth or butterfly, built for eating and growing."
+    },
+    {
+      "word": "butterfly",
+      "definition": "The winged, flying adult insect that emerges after metamorphosis."
+    },
+    {
+      "word": "nymph",
+      "definition": "The young, wingless early stage of an insect like a dragonfly or grasshopper."
+    },
+    {
+      "word": "adult",
+      "definition": "The fully grown, final stage of an insect's life cycle, often with wings."
+    },
+    {
+      "word": "insect",
+      "definition": "A small creature with six legs and a body split into three main parts."
+    },
+    {
+      "word": "lungs",
+      "definition": "An organ animals use to breathe air in and out of their body."
+    },
+    {
+      "word": "beetle",
+      "definition": "A hard-shelled insect with tough front wings that cover its back."
+    },
+    {
+      "word": "ears",
+      "definition": "The organs animals typically use to hear sound."
+    }
+  ],
+  "date": "2027-01-15"
+}

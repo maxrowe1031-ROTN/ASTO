@@ -1,0 +1,158 @@
+{
+  "id": "asto-auto-2026-12-05t13-39-43-105z-morning-2026-12-05-2",
+  "title": "Marks, Makings, and Spans",
+  "sets": [
+    {
+      "id": "set-recipient-instrument",
+      "relationshipLabel": "a role and the object that marks it",
+      "explanation": "A scribe is known by the stylus in hand, just as a king is known by the scepter he carries — each object is the visible emblem of its role.",
+      "pairs": [
+        [
+          "scribe",
+          "stylus"
+        ],
+        [
+          "king",
+          "scepter"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "royalty",
+        "writing-tools"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw material transformed by a process into a finished product",
+      "explanation": "Wet clay becomes a baked tablet through firing, just as barley becomes beer through brewing — each pair is a raw material turned into its finished counterpart.",
+      "pairs": [
+        [
+          "wet clay",
+          "baked tablet"
+        ],
+        [
+          "barley",
+          "beer"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "clay-crafts",
+        "stylus"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "first and last moments of a span",
+      "explanation": "A greeting opens an encounter and a farewell closes it, just as drafting opens a document's life and filing closes it — each pair bookends an ordinary process.",
+      "pairs": [
+        [
+          "greeting",
+          "farewell"
+        ],
+        [
+          "drafting",
+          "filing"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "process-steps"
+      ]
+    },
+    {
+      "id": "set-sign-significant",
+      "relationshipLabel": "a mark and the fact it announces",
+      "explanation": "A colophon announces authorship and a seal impression announces ownership — each is a small mark standing in for a larger fact about the object it's on.",
+      "pairs": [
+        [
+          "colophon",
+          "authorship"
+        ],
+        [
+          "seal impression",
+          "ownership"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "scribe",
+        "legal-marks"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "colophon",
+      "definition": "a short note at the end of a book or document giving details about how it was made"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "scribe",
+      "definition": "Someone whose job is writing things down by hand, carefully and neatly."
+    },
+    {
+      "word": "stylus",
+      "definition": "A pointed tool for pressing marks into soft material like clay or wax."
+    },
+    {
+      "word": "king",
+      "definition": "A male ruler of a country, usually by birthright."
+    },
+    {
+      "word": "scepter",
+      "definition": "An ornamental rod a ruler holds to show their authority."
+    },
+    {
+      "word": "wet clay",
+      "definition": "Soft, damp earth that can be shaped before it hardens."
+    },
+    {
+      "word": "baked tablet",
+      "definition": "A clay slab hardened by fire so its writing stays permanent."
+    },
+    {
+      "word": "barley",
+      "definition": "A cereal grain grown for food, animal feed, and brewing."
+    },
+    {
+      "word": "beer",
+      "definition": "An alcoholic drink made by fermenting grain, usually barley."
+    },
+    {
+      "word": "greeting",
+      "definition": "A friendly word or gesture used when meeting someone."
+    },
+    {
+      "word": "farewell",
+      "definition": "A word or gesture used when parting from someone."
+    },
+    {
+      "word": "drafting",
+      "definition": "Writing out an early, unfinished version of something."
+    },
+    {
+      "word": "filing",
+      "definition": "Putting a finished document away in its proper place."
+    },
+    {
+      "word": "colophon",
+      "definition": "A note at the end of a document naming who made it."
+    },
+    {
+      "word": "authorship",
+      "definition": "The fact of being the person who created a piece of writing."
+    },
+    {
+      "word": "seal impression",
+      "definition": "A mark pressed into wax or clay to show whose seal it is."
+    },
+    {
+      "word": "ownership",
+      "definition": "The fact of something belonging to a particular person."
+    }
+  ],
+  "date": "2027-02-01"
+}

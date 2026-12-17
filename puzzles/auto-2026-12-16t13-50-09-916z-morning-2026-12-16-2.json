@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-16t13-50-09-916z-morning-2026-12-16-2",
+  "title": "Arms and Signals",
+  "sets": [
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a tool and the action it exists to perform",
+      "explanation": "A sword is built to cleave and an axe to hew — each weapon pairs with the strike it was forged for.",
+      "pairs": [
+        [
+          "sword",
+          "cleave"
+        ],
+        [
+          "axe",
+          "hew"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "weapon-list",
+        "melee-gear"
+      ]
+    },
+    {
+      "id": "set-sign",
+      "relationshipLabel": "a signal and the event it announces",
+      "explanation": "A horn sounds to call the charge and a banner rises to call the rally — each signal exists to trigger its event.",
+      "pairs": [
+        [
+          "horn",
+          "charge"
+        ],
+        [
+          "banner",
+          "rally"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "army-signals",
+        "battlefield-objects"
+      ]
+    },
+    {
+      "id": "set-enabling",
+      "relationshipLabel": "the thing that lets the other function",
+      "explanation": "A bowstring is what lets an arrow fly and a rivet is what lets mail hold its shape — each enabler is necessary for its partner's purpose to exist at all.",
+      "pairs": [
+        [
+          "bowstring",
+          "arrow"
+        ],
+        [
+          "rivet",
+          "mail"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "gear-mechanics",
+        "smithing-parts"
+      ]
+    },
+    {
+      "id": "set-marker",
+      "relationshipLabel": "a role and the object that marks it",
+      "explanation": "A valkyrie is known by her winged helm and a berserker by his bear-pelt — each object is the badge that declares the role.",
+      "pairs": [
+        [
+          "valkyrie",
+          "winged helm"
+        ],
+        [
+          "berserker",
+          "bear-pelt"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "mythic-warriors",
+        "iconic-gear"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "valkyrie",
+      "definition": "a legendary female figure from old Norse stories who chooses who lives or dies in battle"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "sword",
+      "definition": "A long bladed weapon for slicing and stabbing in close combat."
+    },
+    {
+      "word": "cleave",
+      "definition": "To split something apart with one hard, forceful blow."
+    },
+    {
+      "word": "axe",
+      "definition": "A tool with a heavy blade on a handle, used for chopping."
+    },
+    {
+      "word": "hew",
+      "definition": "To chop or cut something roughly with heavy strokes."
+    },
+    {
+      "word": "horn",
+      "definition": "A loud wind instrument blown to send a signal across a distance."
+    },
+    {
+      "word": "charge",
+      "definition": "A fast, forceful rush toward an enemy line."
+    },
+    {
+      "word": "banner",
+      "definition": "A large flag carried to show allegiance or mark a gathering point."
+    },
+    {
+      "word": "rally",
+      "definition": "A regrouping of scattered people back into one place or formation."
+    },
+    {
+      "word": "bowstring",
+      "definition": "The taut cord on a bow that launches the arrow when released."
+    },
+    {
+      "word": "arrow",
+      "definition": "A pointed shaft shot from a bow toward a target."
+    },
+    {
+      "word": "rivet",
+      "definition": "A small metal pin hammered flat to hold pieces of material together."
+    },
+    {
+      "word": "mail",
+      "definition": "Armor made of linked metal rings worn to protect the body."
+    },
+    {
+      "word": "valkyrie",
+      "definition": "A mythic warrior maiden who chooses who falls in battle."
+    },
+    {
+      "word": "winged helm",
+      "definition": "A helmet decorated with wing shapes on its sides."
+    },
+    {
+      "word": "berserker",
+      "definition": "A fierce warrior who fights in a wild, fearless rage."
+    },
+    {
+      "word": "bear-pelt",
+      "definition": "The skin and fur of a bear worn as a cloak or garment."
+    }
+  ],
+  "date": "2027-02-15"
+}

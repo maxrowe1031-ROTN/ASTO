@@ -1,0 +1,149 @@
+{
+  "id": "asto-auto-2026-08-05t23-46-11-740z-lord-of-the-rings",
+  "title": "Middle-earth Relations",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a kind of fighter and the weapon of their craft",
+      "explanation": "Each race is defined by the weapon it is famous for wielding in battle.",
+      "pairs": [
+        [
+          "Elf",
+          "bow"
+        ],
+        [
+          "Dwarf",
+          "axe"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "weapon-word overlap with Herugrim"
+      ]
+    },
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a class of role and the named figure who holds it",
+      "explanation": "Each pair names a title and the specific character in the story who occupies it.",
+      "pairs": [
+        [
+          "Wizard",
+          "Saruman"
+        ],
+        [
+          "Steward",
+          "Denethor"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "role words overlap with King of Rohan/Gondor"
+      ]
+    },
+    {
+      "id": "set-sequence-events",
+      "relationshipLabel": "the pivotal event that ushers in the venture or age that follows",
+      "explanation": "Each first event is the turning point that directly sets the following venture or era into motion.",
+      "pairs": [
+        [
+          "Council of Elrond",
+          "Fellowship of the Ring"
+        ],
+        [
+          "Downfall of Sauron",
+          "Fourth Age"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "sounds like a title pairing, easy to confuse with class-individual"
+      ]
+    },
+    {
+      "id": "set-recipient-instrument",
+      "relationshipLabel": "a ruling role and the specific object that marks it",
+      "explanation": "Each kingship is symbolized by its own named regalia, the object that marks the ruler's authority.",
+      "pairs": [
+        [
+          "King of Rohan",
+          "Herugrim"
+        ],
+        [
+          "King of Gondor",
+          "Winged Crown"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "Herugrim reads like a weapon, tempting confusion with the fighter-weapon set"
+      ]
+    }
+  ],
+  "date": "2026-12-24",
+  "definitions": [
+    {
+      "word": "Elf",
+      "definition": "A graceful, ancient immortal being, known for keen eyes and deep wisdom."
+    },
+    {
+      "word": "bow",
+      "definition": "A curved weapon that shoots arrows from a distance."
+    },
+    {
+      "word": "Dwarf",
+      "definition": "A sturdy, stout folk who love stone, craft, and deep mines."
+    },
+    {
+      "word": "axe",
+      "definition": "A heavy bladed tool swung for chopping or fighting up close."
+    },
+    {
+      "word": "Wizard",
+      "definition": "A powerful spellcaster sent to guide and influence the free peoples."
+    },
+    {
+      "word": "Saruman",
+      "definition": "A once-wise figure corrupted by ambition, head of a great order before his fall."
+    },
+    {
+      "word": "Steward",
+      "definition": "Someone who governs a realm in trust, holding power until the rightful ruler returns."
+    },
+    {
+      "word": "Denethor",
+      "definition": "A proud ruler of a great city, worn down by grief and despair."
+    },
+    {
+      "word": "Council of Elrond",
+      "definition": "A fateful meeting where leaders decide how to deal with a dangerous ring."
+    },
+    {
+      "word": "Fellowship of the Ring",
+      "definition": "A small band of companions bound together on a perilous quest."
+    },
+    {
+      "word": "Downfall of Sauron",
+      "definition": "The moment a great dark power is finally destroyed for good."
+    },
+    {
+      "word": "Fourth Age",
+      "definition": "A new era of peace that begins once the old evil is gone."
+    },
+    {
+      "word": "King of Rohan",
+      "definition": "The ruler of a horse-loving land, leader of its riders and people."
+    },
+    {
+      "word": "Herugrim",
+      "definition": "A legendary sword that marks its wielder as a true king."
+    },
+    {
+      "word": "King of Gondor",
+      "definition": "The rightful ruler of a great kingdom of men, long awaited."
+    },
+    {
+      "word": "Winged Crown",
+      "definition": "An ornate crown shaped with wings, worn only by the true king."
+    }
+  ]
+}

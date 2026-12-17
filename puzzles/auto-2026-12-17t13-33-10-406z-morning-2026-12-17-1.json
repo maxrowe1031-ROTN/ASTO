@@ -1,0 +1,161 @@
+{
+  "id": "asto-auto-2026-12-17t13-33-10-406z-morning-2026-12-17-1",
+  "title": "Mars Mission Control",
+  "sets": [
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a tool and the act it exists to perform",
+      "explanation": "An antenna exists to transmit and a camera exists to photograph — each tool is defined by the single action it was built for.",
+      "pairs": [
+        [
+          "antenna",
+          "transmit"
+        ],
+        [
+          "camera",
+          "photograph"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "instrument",
+        "device-function"
+      ]
+    },
+    {
+      "id": "set-cause-effect",
+      "relationshipLabel": "a hazardous condition that necessarily produces a system failure",
+      "explanation": "A dust storm chokes power the same way a cold night forces a thermal shutdown — each hazard guarantees its matching failure, not just risks it.",
+      "pairs": [
+        [
+          "dust storm",
+          "power loss"
+        ],
+        [
+          "cold night",
+          "thermal shutdown"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "hazard",
+        "mars-rover"
+      ]
+    },
+    {
+      "id": "set-concealment",
+      "relationshipLabel": "a cover that hides the true thing beneath it",
+      "explanation": "Frost masks what a lens actually sees just as static masks what a signal actually carries — both pairs hide a true reading under noise.",
+      "pairs": [
+        [
+          "frost",
+          "lens"
+        ],
+        [
+          "static",
+          "signal"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "lens",
+        "signal",
+        "camera-adjacent"
+      ]
+    },
+    {
+      "id": "set-component-tracking",
+      "relationshipLabel": "a spacecraft paired with the instrument central to its defining role",
+      "explanation": "A rover's odometer and an orbiter's transceiver are each the one instrument that makes that spacecraft's core job possible — distance-keeping or relay.",
+      "pairs": [
+        [
+          "rover",
+          "odometer"
+        ],
+        [
+          "orbiter",
+          "transceiver"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "transmit",
+        "signal",
+        "spacecraft-part"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "transceiver",
+      "definition": "a device that can both send and pick up radio signals"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "antenna",
+      "definition": "A device shaped to send and catch radio signals across space."
+    },
+    {
+      "word": "transmit",
+      "definition": "To send out a signal so it can be picked up somewhere else."
+    },
+    {
+      "word": "camera",
+      "definition": "A device that captures light to make an image of what it sees."
+    },
+    {
+      "word": "photograph",
+      "definition": "A picture made by capturing light in a single frozen moment."
+    },
+    {
+      "word": "dust storm",
+      "definition": "A thick cloud of blown dust that blocks sunlight for long stretches."
+    },
+    {
+      "word": "power loss",
+      "definition": "Running out of usable electricity to keep systems working."
+    },
+    {
+      "word": "cold night",
+      "definition": "A stretch of extreme low temperature after the sun goes down."
+    },
+    {
+      "word": "thermal shutdown",
+      "definition": "An automatic power-off triggered when something gets dangerously cold or hot."
+    },
+    {
+      "word": "frost",
+      "definition": "A thin layer of ice that forms on cold surfaces overnight."
+    },
+    {
+      "word": "lens",
+      "definition": "The curved glass piece that focuses light into a clear image."
+    },
+    {
+      "word": "static",
+      "definition": "Random crackly noise that interferes with a clean broadcast."
+    },
+    {
+      "word": "signal",
+      "definition": "Information carried as a wave or pulse from sender to receiver."
+    },
+    {
+      "word": "rover",
+      "definition": "A wheeled vehicle built to drive across and study another world's surface."
+    },
+    {
+      "word": "odometer",
+      "definition": "An instrument that keeps track of distance traveled."
+    },
+    {
+      "word": "orbiter",
+      "definition": "A spacecraft that circles a planet instead of landing on it."
+    },
+    {
+      "word": "transceiver",
+      "definition": "A device that both sends and receives radio signals."
+    }
+  ],
+  "date": "2027-02-16"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "asto-auto-2026-10-27t14-10-47-882z-morning-2026-10-27-2",
+  "title": "Behind the Curtain",
+  "sets": [
+    {
+      "id": "set-character-category",
+      "relationshipLabel": "category and the named character who embodies it",
+      "explanation": "Miss Piggy is the pig and Fozzie the bear — each pair names a category and the specific character who embodies it.",
+      "pairs": [
+        [
+          "pig",
+          "Miss Piggy"
+        ],
+        [
+          "bear",
+          "Fozzie"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "muppet-cluster"
+      ]
+    },
+    {
+      "id": "set-performance-enabler",
+      "relationshipLabel": "the thing that lets a performer do what they do",
+      "explanation": "A cue card feeds an actor their lines just as an earpiece feeds a performer the track they lip-sync to — each device is what makes the performance possible.",
+      "pairs": [
+        [
+          "cue card",
+          "lines"
+        ],
+        [
+          "earpiece",
+          "lip-sync"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "backstage-gear-cluster"
+      ]
+    },
+    {
+      "id": "set-crew-tool",
+      "relationshipLabel": "a worker and the tool of their trade",
+      "explanation": "A puppeteer works a hand rod and a director works a headset — each pairs a stage professional with the instrument of their craft.",
+      "pairs": [
+        [
+          "puppeteer",
+          "hand rod"
+        ],
+        [
+          "director",
+          "headset"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "muppet-cluster",
+        "backstage-gear-cluster"
+      ]
+    },
+    {
+      "id": "set-broadcast-sequence",
+      "relationshipLabel": "a stage that belongs to the larger event it precedes or closes",
+      "explanation": "A dress rehearsal is the stage that leads into the show, and a sign-off is the stage that closes the broadcast — each pair names a bookend tied to its larger event.",
+      "pairs": [
+        [
+          "dress rehearsal",
+          "show"
+        ],
+        [
+          "sign-off",
+          "broadcast"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": []
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hand rod",
+      "definition": "a thin stick used to move a puppet's arm or hand from below or behind"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "pig",
+      "definition": "A farm animal known for being pink, round, and surprisingly clever."
+    },
+    {
+      "word": "Miss Piggy",
+      "definition": "The glamorous, karate-chopping diva of the Muppets who loves Kermit and herself equally."
+    },
+    {
+      "word": "bear",
+      "definition": "A big furry animal, usually gentle-looking but strong, often found in forests or jokes."
+    },
+    {
+      "word": "Fozzie",
+      "definition": "The lovable, joke-cracking Muppet bear whose punchlines always land a little wrong."
+    },
+    {
+      "word": "cue card",
+      "definition": "A big handheld card with words on it to remind a performer what to say."
+    },
+    {
+      "word": "lines",
+      "definition": "The words an actor is supposed to say during a scene or show."
+    },
+    {
+      "word": "earpiece",
+      "definition": "A tiny speaker worn in the ear so a performer can hear music or instructions live."
+    },
+    {
+      "word": "lip-sync",
+      "definition": "Moving your mouth to match a song or recording instead of actually singing it."
+    },
+    {
+      "word": "puppeteer",
+      "definition": "The person who brings a puppet to life by controlling its movements from below or behind."
+    },
+    {
+      "word": "hand rod",
+      "definition": "A thin stick a puppeteer uses to move a puppet's arm or hand."
+    },
+    {
+      "word": "director",
+      "definition": "The person in charge of how a show looks and runs, guiding actors and crew."
+    },
+    {
+      "word": "headset",
+      "definition": "A microphone-and-earphones set crew members wear to talk to each other during a show."
+    },
+    {
+      "word": "dress rehearsal",
+      "definition": "A full run-through of a show, done exactly like the real performance, right before it happens."
+    },
+    {
+      "word": "show",
+      "definition": "A performance put on for an audience, whether live or recorded."
+    },
+    {
+      "word": "sign-off",
+      "definition": "The closing words or moment that end a broadcast."
+    },
+    {
+      "word": "broadcast",
+      "definition": "A program sent out over TV, radio, or streaming for people to watch or listen to."
+    }
+  ],
+  "date": "2027-01-12"
+}

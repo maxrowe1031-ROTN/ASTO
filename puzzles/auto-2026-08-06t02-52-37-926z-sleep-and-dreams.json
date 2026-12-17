@@ -1,0 +1,149 @@
+{
+  "id": "asto-auto-2026-08-06t02-52-37-926z-sleep-and-dreams",
+  "title": "Sleep & Bedtime",
+  "sets": [
+    {
+      "id": "set-bedside-holdings",
+      "relationshipLabel": "a sleeping-area place and the thing kept there",
+      "explanation": "A nightstand holds an alarm clock and a crib holds a mobile — each pair names a spot in the sleep space and the object that belongs on it.",
+      "pairs": [
+        [
+          "nightstand",
+          "alarm clock"
+        ],
+        [
+          "crib",
+          "mobile"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "alarm clock could suggest a time/ritual set instead of a location set"
+      ]
+    },
+    {
+      "id": "set-bed-axes",
+      "relationshipLabel": "opposite ends of one spatial axis of the sleeping furniture",
+      "explanation": "Headboard and footboard mark the two ends of a bed's length, just as top bunk and bottom bunk mark the two ends of a bunk's height.",
+      "pairs": [
+        [
+          "headboard",
+          "footboard"
+        ],
+        [
+          "top bunk",
+          "bottom bunk"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "furniture words could be mistaken for item-location pairing"
+      ]
+    },
+    {
+      "id": "set-drawn-symbols",
+      "relationshipLabel": "a thing and the drawn image that stands for it",
+      "explanation": "Slumber is shorthand-drawn as 'Zzz' the same way the moon is shorthand-drawn as a crescent icon — each pair links a referent to its iconographic stand-in.",
+      "pairs": [
+        [
+          "slumber",
+          "Zzz"
+        ],
+        [
+          "moon",
+          "crescent icon"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "moon could pull toward a nighttime-theme grouping rather than a representation grouping"
+      ]
+    },
+    {
+      "id": "set-sleep-workers",
+      "relationshipLabel": "a worker and the thing their work is about",
+      "explanation": "A sleep therapist treats insomnia and a dream analyst studies dreams — each professional is defined by the phenomenon they work on.",
+      "pairs": [
+        [
+          "sleep therapist",
+          "insomnia"
+        ],
+        [
+          "dream analyst",
+          "dream"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "dream could tempt a solver toward a dream/nightmare category pairing"
+      ]
+    }
+  ],
+  "date": "2026-12-25",
+  "definitions": [
+    {
+      "word": "nightstand",
+      "definition": "A little table right next to your bed for keeping stuff within arm's reach."
+    },
+    {
+      "word": "alarm clock",
+      "definition": "A device that beeps or rings to wake you up at the time you set."
+    },
+    {
+      "word": "crib",
+      "definition": "A small barred bed made for a baby to sleep safely in."
+    },
+    {
+      "word": "mobile",
+      "definition": "A dangling set of shapes that spins slowly above a baby to soothe or entertain them."
+    },
+    {
+      "word": "headboard",
+      "definition": "The upright panel at the top of a bed, behind where your head rests."
+    },
+    {
+      "word": "footboard",
+      "definition": "The upright panel at the bottom end of a bed, by your feet."
+    },
+    {
+      "word": "top bunk",
+      "definition": "The upper mattress level of a bunk bed, usually reached by a ladder."
+    },
+    {
+      "word": "bottom bunk",
+      "definition": "The lower mattress level of a bunk bed, closest to the floor."
+    },
+    {
+      "word": "slumber",
+      "definition": "A cozy, peaceful word for being fast asleep."
+    },
+    {
+      "word": "Zzz",
+      "definition": "The little buzzing letters people draw to show someone's snoozing away."
+    },
+    {
+      "word": "moon",
+      "definition": "The bright round rock that circles earth and lights up the night sky."
+    },
+    {
+      "word": "crescent icon",
+      "definition": "A thin curved sliver shape used as a quick symbol for nighttime."
+    },
+    {
+      "word": "sleep therapist",
+      "definition": "Someone trained to help people fix their messed-up sleep habits."
+    },
+    {
+      "word": "insomnia",
+      "definition": "The frustrating struggle of not being able to fall or stay asleep."
+    },
+    {
+      "word": "dream analyst",
+      "definition": "Someone who studies dreams to figure out what they might mean."
+    },
+    {
+      "word": "dream",
+      "definition": "The story-like images and feelings your mind plays while you're asleep."
+    }
+  ]
+}

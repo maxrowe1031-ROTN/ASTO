@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-04t13-44-36-016z-morning-2026-12-04-2",
+  "title": "Harbor Lights: A Nautical Analogy Set",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "A category and a specific kind within it",
+      "explanation": "A trawler is a kind of vessel just as a gale is a kind of storm — each pair moves from the general class to one of its named members.",
+      "pairs": [
+        [
+          "vessel",
+          "trawler"
+        ],
+        [
+          "storm",
+          "gale"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "weather",
+        "ships"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "A worker and the tool central to their trade",
+      "explanation": "A keeper trims the wick to keep the lamp burning the way a navigator reads the chart to keep the course true — each professional is defined by the one tool their job cannot do without.",
+      "pairs": [
+        [
+          "keeper",
+          "wick trimmer"
+        ],
+        [
+          "navigator",
+          "chart"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "lighthouse",
+        "navigation"
+      ]
+    },
+    {
+      "id": "set-cause-effect",
+      "relationshipLabel": "A condition or device and the effect it necessarily produces",
+      "explanation": "A Fresnel lens always concentrates light into a beam, just as fog always reduces visibility — each cause guarantees its effect, no exceptions.",
+      "pairs": [
+        [
+          "Fresnel lens",
+          "concentrated beam"
+        ],
+        [
+          "fog",
+          "reduced visibility"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "lighthouse optics",
+        "weather"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "Built first versus built last in construction order",
+      "explanation": "A lighthouse rises from its foundation to its gallery just as a ship rises from its hull to its superstructure — each pair names the part laid down before the other, so the order can only run one way.",
+      "pairs": [
+        [
+          "foundation",
+          "gallery"
+        ],
+        [
+          "hull",
+          "superstructure"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "construction",
+        "ship parts"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Fresnel lens",
+      "definition": "a special ringed glass lens made of thin stacked rings instead of one thick curve"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "vessel",
+      "definition": "Any boat or ship built to carry people or goods on water."
+    },
+    {
+      "word": "trawler",
+      "definition": "A fishing boat that drags a big net behind it to catch fish."
+    },
+    {
+      "word": "storm",
+      "definition": "A spell of rough, violent weather with strong wind and heavy rain."
+    },
+    {
+      "word": "gale",
+      "definition": "A very strong wind, rougher than a breeze but short of a hurricane."
+    },
+    {
+      "word": "keeper",
+      "definition": "The person who lives at and looks after a lighthouse."
+    },
+    {
+      "word": "wick trimmer",
+      "definition": "A small tool used to snip a lamp's wick so it burns clean and bright."
+    },
+    {
+      "word": "navigator",
+      "definition": "The person on a ship who works out where it is and where it's headed."
+    },
+    {
+      "word": "chart",
+      "definition": "A map made for sailors, showing coastlines, depths, and hazards."
+    },
+    {
+      "word": "Fresnel lens",
+      "definition": "A specially ridged lighthouse lens that bends scattered light into one strong beam."
+    },
+    {
+      "word": "concentrated beam",
+      "definition": "A tight, powerful shaft of light aimed in one direction."
+    },
+    {
+      "word": "fog",
+      "definition": "A thick cloud of moisture sitting low to the ground or sea."
+    },
+    {
+      "word": "reduced visibility",
+      "definition": "A state where you can't see very far ahead, often because of weather."
+    },
+    {
+      "word": "foundation",
+      "definition": "The solid base a building or structure is anchored to before anything else is built."
+    },
+    {
+      "word": "gallery",
+      "definition": "The walkway circling the top of a lighthouse, just below the light itself."
+    },
+    {
+      "word": "hull",
+      "definition": "The main body of a ship that sits in the water and keeps it afloat."
+    },
+    {
+      "word": "superstructure",
+      "definition": "The part of a ship built up above the main deck, like cabins and bridge."
+    }
+  ],
+  "date": "2027-01-30"
+}

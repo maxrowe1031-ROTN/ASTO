@@ -146,10 +146,12 @@ Headless **PuzzleEngine** → read-only **views** → one thin **GameController*
 
 ## 6. The Studio
 
-**Private morning automation:** read `studio/MORNING-REVIEW.md` before any morning
-candidate generation, resume, or email. Max’s October 18 skip-missed rule supersedes
-older prompts: no automatic work or email at or after 09:00 America/Denver or outside
-the scheduled date. Preserve expired artifacts; never backfill missed days.
+**Automatic daily publishing:** read `studio/MORNING-REVIEW.md` before morning
+work. Max authorized backlog publication and future automatic approval/publication
+on December 17, 2026. Preserve validation and the two-candidate cap. Morning work
+and emails stop at 07:30 America/Denver on the scheduled date; never backfill missed
+generation. `tools/auto-publish.js` queues saved eligible boards without human approval.
+Commit/push only checked public content, then verify the live deployment.
 
 Every substantial project gives Max a local, web-based surface where he can see what's
 going on and functionally change things — through the project's real public seams, which

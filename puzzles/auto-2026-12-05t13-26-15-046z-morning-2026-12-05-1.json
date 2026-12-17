@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-05t13-26-15-046z-morning-2026-12-05-1",
+  "title": "Newsroom Logic",
+  "sets": [
+    {
+      "id": "set-places-of-production",
+      "relationshipLabel": "place and the product it exists to produce",
+      "explanation": "A pressroom exists to turn out newspapers just as a darkroom exists to turn out prints — each room is defined by its output.",
+      "pairs": [
+        [
+          "pressroom",
+          "newspapers"
+        ],
+        [
+          "darkroom",
+          "prints"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "production",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "set-newsroom-roles",
+      "relationshipLabel": "broad newsroom role and a specific kind of it",
+      "explanation": "A stringer is a particular kind of journalist, just as an extra is a particular kind of edition — each pair narrows a general role or product to one special case.",
+      "pairs": [
+        [
+          "journalist",
+          "stringer"
+        ],
+        [
+          "edition",
+          "extra"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "inclusion",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "set-undo-answer",
+      "relationshipLabel": "action and the action that undoes or answers it",
+      "explanation": "To retract is to take back what was published, and to kill a story is to cancel an assignment outright — each second act directly undoes the first.",
+      "pairs": [
+        [
+          "publish",
+          "retract"
+        ],
+        [
+          "assign",
+          "kill"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "reversal",
+        "both"
+      ]
+    },
+    {
+      "id": "set-partial-actions",
+      "relationshipLabel": "flawed partial form of the full action",
+      "explanation": "A skim never becomes a full read, and a glance never becomes a true proofread — each pair names a shortcut that falls short of the complete act it resembles.",
+      "pairs": [
+        [
+          "skim",
+          "read"
+        ],
+        [
+          "glance",
+          "proofread"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "absence",
+        "arrangement"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "stringer",
+      "definition": "A freelance writer or reporter who gets paid per story instead of drawing a regular salary."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "pressroom",
+      "definition": "The room with the big printing machines that churn out copies of the paper."
+    },
+    {
+      "word": "newspapers",
+      "definition": "Printed sheets of news, stories, and ads that come out daily or weekly."
+    },
+    {
+      "word": "darkroom",
+      "definition": "A lightproof room where film gets developed into photos."
+    },
+    {
+      "word": "prints",
+      "definition": "Finished photographs made from developed film."
+    },
+    {
+      "word": "journalist",
+      "definition": "Someone who gathers and writes up news for a living."
+    },
+    {
+      "word": "stringer",
+      "definition": "A freelance reporter who's paid per story, often from a far-off place."
+    },
+    {
+      "word": "edition",
+      "definition": "One version of a paper, like the morning or Sunday release."
+    },
+    {
+      "word": "extra",
+      "definition": "A special one-off edition rushed out for big breaking news."
+    },
+    {
+      "word": "publish",
+      "definition": "To release a story or paper out into the world for people to read."
+    },
+    {
+      "word": "retract",
+      "definition": "To officially take back something you published because it was wrong."
+    },
+    {
+      "word": "assign",
+      "definition": "To hand a reporter a story to go cover."
+    },
+    {
+      "word": "kill",
+      "definition": "To cancel a story so it never runs."
+    },
+    {
+      "word": "skim",
+      "definition": "To read quickly, catching only the gist and missing details."
+    },
+    {
+      "word": "read",
+      "definition": "To go through a text fully, taking in everything it says."
+    },
+    {
+      "word": "glance",
+      "definition": "A quick look at something, over almost as soon as it starts."
+    },
+    {
+      "word": "proofread",
+      "definition": "To carefully check a text for errors before it goes out."
+    }
+  ],
+  "date": "2027-01-31"
+}

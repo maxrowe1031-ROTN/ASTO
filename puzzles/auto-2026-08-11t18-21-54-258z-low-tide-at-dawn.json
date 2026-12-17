@@ -1,0 +1,153 @@
+{
+  "id": "asto-auto-2026-08-11t18-21-54-258z-low-tide-at-dawn",
+  "title": "By the Shore",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "broad category and a specific kind within it",
+      "explanation": "Bird and shellfish are broad categories, while gull and mussel are the specific kinds that live inside them.",
+      "pairs": [
+        [
+          "bird",
+          "gull"
+        ],
+        [
+          "shellfish",
+          "mussel"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "category",
+        "animal"
+      ]
+    },
+    {
+      "id": "set-item-location",
+      "relationshipLabel": "a place and the creature typically found there",
+      "explanation": "A tide pool and a mudflat are shoreline habitats, each reliably home to the creature named beside it.",
+      "pairs": [
+        [
+          "tide pool",
+          "anemone"
+        ],
+        [
+          "mudflat",
+          "lugworm"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "coastal",
+        "habitat"
+      ]
+    },
+    {
+      "id": "set-reverse",
+      "relationshipLabel": "a moored state and the specific action that undoes it",
+      "explanation": "Weighing anchor is the exact act that undoes being anchored, just as casting off is the exact act that undoes being docked.",
+      "pairs": [
+        [
+          "anchor",
+          "weigh anchor"
+        ],
+        [
+          "dock",
+          "cast off"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "boat",
+        "coastal"
+      ]
+    },
+    {
+      "id": "set-cause-effect",
+      "relationshipLabel": "an event that necessarily produces its physical trace",
+      "explanation": "A storm always leaves a wrack line behind, just as wind always raises a ripple on the water.",
+      "pairs": [
+        [
+          "storm",
+          "wrack line"
+        ],
+        [
+          "wind",
+          "ripple"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "weather",
+        "coastal"
+      ]
+    }
+  ],
+  "date": "2026-12-29",
+  "definitions": [
+    {
+      "word": "bird",
+      "definition": "A feathered animal that can usually fly and often sings or calls."
+    },
+    {
+      "word": "gull",
+      "definition": "A noisy white and grey seabird that loves to steal chips and snacks."
+    },
+    {
+      "word": "shellfish",
+      "definition": "A sea creature with a hard outer shell, often found clinging to rocks."
+    },
+    {
+      "word": "mussel",
+      "definition": "A small dark-shelled sea creature that clumps together on rocks and ropes."
+    },
+    {
+      "word": "tide pool",
+      "definition": "A little pocket of seawater left in the rocks when the tide goes out."
+    },
+    {
+      "word": "anemone",
+      "definition": "A soft, flower-like sea creature with stinging tentacles that wave in the water."
+    },
+    {
+      "word": "mudflat",
+      "definition": "A flat stretch of squishy wet mud exposed when the sea pulls back."
+    },
+    {
+      "word": "lugworm",
+      "definition": "A soft worm that burrows in wet sand and leaves curly casts behind."
+    },
+    {
+      "word": "anchor",
+      "definition": "A heavy metal hook that drops to the seabed to hold a boat still."
+    },
+    {
+      "word": "weigh anchor",
+      "definition": "The act of pulling the anchor up so a boat is free to move again."
+    },
+    {
+      "word": "dock",
+      "definition": "A platform or structure where a boat ties up and stays put."
+    },
+    {
+      "word": "cast off",
+      "definition": "The act of untying a boat's ropes so it can head out to sea."
+    },
+    {
+      "word": "storm",
+      "definition": "A burst of wild weather with strong wind, rain, and crashing waves."
+    },
+    {
+      "word": "wrack line",
+      "definition": "The messy line of seaweed and debris left on the beach after rough water."
+    },
+    {
+      "word": "wind",
+      "definition": "Moving air that you feel on your skin and that pushes sails and hair alike."
+    },
+    {
+      "word": "ripple",
+      "definition": "A small gentle wave that spreads across water's surface."
+    }
+  ]
+}

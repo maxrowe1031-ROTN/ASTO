@@ -1,0 +1,154 @@
+{
+  "id": "asto-auto-2026-08-03t04-11-05-778z-weather",
+  "title": "Weather's Cause and Effect",
+  "sets": [
+    {
+      "id": "set-intensification",
+      "relationshipLabel": "mild instance of a phenomenon intensifies into its severe counterpart",
+      "explanation": "A gentle breeze can escalate into a gale, just as a light drizzle can build into a downpour.",
+      "pairs": [
+        [
+          "Breeze",
+          "Gale"
+        ],
+        [
+          "Drizzle",
+          "Downpour"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "weather-severity",
+        "escalation"
+      ]
+    },
+    {
+      "id": "set-violent-aftermath",
+      "relationshipLabel": "violent weather event leaves scattered physical destruction",
+      "explanation": "A storm leaves wreckage behind just as a tornado scatters debris in its wake.",
+      "pairs": [
+        [
+          "Storm",
+          "Wreckage"
+        ],
+        [
+          "Tornado",
+          "Debris"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "destruction",
+        "aftermath"
+      ]
+    },
+    {
+      "id": "set-accumulation-destruction",
+      "relationshipLabel": "gradual accumulation causes sudden destructive event",
+      "explanation": "Rain accumulates into a flood, and snow accumulates into an avalanche, both tipping over into sudden disaster.",
+      "pairs": [
+        [
+          "Rain",
+          "Flood"
+        ],
+        [
+          "Snow",
+          "Avalanche"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "accumulation",
+        "disaster-trigger"
+      ]
+    },
+    {
+      "id": "set-fueling-formation",
+      "relationshipLabel": "an underlying condition supplies the fuel that lets a larger phenomenon form",
+      "explanation": "Humidity is the hidden fuel behind fog, just as warm ocean water is the hidden fuel behind a hurricane.",
+      "pairs": [
+        [
+          "Humidity",
+          "Fog"
+        ],
+        [
+          "Warm Ocean Water",
+          "Hurricane"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "fuel",
+        "formation",
+        "scale-shift"
+      ]
+    }
+  ],
+  "date": "2026-12-18",
+  "definitions": [
+    {
+      "word": "Breeze",
+      "definition": "A light, gentle wind that feels nice on your skin."
+    },
+    {
+      "word": "Gale",
+      "definition": "A very strong, forceful wind that can knock things over."
+    },
+    {
+      "word": "Drizzle",
+      "definition": "A light, misty rain that barely wets the ground."
+    },
+    {
+      "word": "Downpour",
+      "definition": "A heavy, soaking rain that comes down hard and fast."
+    },
+    {
+      "word": "Storm",
+      "definition": "A burst of wild weather with wind, rain, or thunder."
+    },
+    {
+      "word": "Wreckage",
+      "definition": "The broken remains of something that got smashed up."
+    },
+    {
+      "word": "Tornado",
+      "definition": "A spinning column of air that can tear through everything in its path."
+    },
+    {
+      "word": "Debris",
+      "definition": "Bits and pieces of scattered stuff left after something breaks apart."
+    },
+    {
+      "word": "Rain",
+      "definition": "Water falling from the sky in drops."
+    },
+    {
+      "word": "Flood",
+      "definition": "Water rising up and spilling over land that's usually dry."
+    },
+    {
+      "word": "Snow",
+      "definition": "Soft, cold flakes that fall from the sky in winter."
+    },
+    {
+      "word": "Avalanche",
+      "definition": "A huge mass of snow suddenly sliding down a mountain."
+    },
+    {
+      "word": "Humidity",
+      "definition": "The amount of moisture hanging in the air, making it feel damp."
+    },
+    {
+      "word": "Fog",
+      "definition": "A low cloud of mist that makes it hard to see far."
+    },
+    {
+      "word": "Warm Ocean Water",
+      "definition": "Heated sea water that stores up energy for big storms."
+    },
+    {
+      "word": "Hurricane",
+      "definition": "A huge, swirling storm with powerful winds and heavy rain."
+    }
+  ]
+}

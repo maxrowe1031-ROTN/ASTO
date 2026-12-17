@@ -1,0 +1,157 @@
+{
+  "id": "asto-auto-2026-12-09t13-32-03-573z-morning-2026-12-09-1",
+  "title": "Den Life",
+  "sets": [
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "the body part and the action it exists to perform",
+      "explanation": "A paw is built for digging and teeth are built for gnawing — each body part names the action it was made to do.",
+      "pairs": [
+        [
+          "Paw",
+          "Dig"
+        ],
+        [
+          "Teeth",
+          "Gnaw"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "animal body parts",
+        "could look like enabling-agent set"
+      ]
+    },
+    {
+      "id": "set-cause-effect",
+      "relationshipLabel": "a bodily state drives an instinctive response",
+      "explanation": "Cold makes a body shiver and hunger makes it hunt — each state forces the matching instinctive reaction.",
+      "pairs": [
+        [
+          "Cold",
+          "Shiver"
+        ],
+        [
+          "Hunger",
+          "Hunt"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "could be mistaken for enabling-agent survival set"
+      ]
+    },
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "a burrow's defining structural feature",
+      "explanation": "A den has its spoil heap and a burrow has its bolt-hole — each is the telltale structural feature of that kind of hideout.",
+      "pairs": [
+        [
+          "Den",
+          "Spoil heap"
+        ],
+        [
+          "Burrow",
+          "Bolt-hole"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "could be mistaken for representation set via Fox/Track imagery"
+      ]
+    },
+    {
+      "id": "set-representation",
+      "relationshipLabel": "a hidden creature and the visible trace it leaves",
+      "explanation": "A vole leaves a trail and breath leaves a plume — each pair links a hidden presence to the visible sign it leaves behind.",
+      "pairs": [
+        [
+          "Vole",
+          "Trail"
+        ],
+        [
+          "Breath",
+          "Plume"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "Vole's burrow-dwelling habit could pull toward set-object-component",
+        "Vole as prey could pull toward Hunger/Hunt in set-cause-effect"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Spoil heap",
+      "definition": "A mound of loose dirt piled up outside an animal's dug-out entrance"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Paw",
+      "definition": "An animal's foot, used for walking, scratching, and scooping out earth."
+    },
+    {
+      "word": "Dig",
+      "definition": "To scoop out earth or make a hole, usually with claws, paws, or hands."
+    },
+    {
+      "word": "Teeth",
+      "definition": "The hard parts in an animal's mouth used for biting and chewing."
+    },
+    {
+      "word": "Gnaw",
+      "definition": "To bite at something repeatedly, wearing it down bit by bit."
+    },
+    {
+      "word": "Cold",
+      "definition": "A chilly feeling in the body caused by low temperature."
+    },
+    {
+      "word": "Shiver",
+      "definition": "A quick trembling of the body, usually from feeling chilled."
+    },
+    {
+      "word": "Hunger",
+      "definition": "The uncomfortable feeling of needing food."
+    },
+    {
+      "word": "Hunt",
+      "definition": "To chase down and catch prey for food."
+    },
+    {
+      "word": "Den",
+      "definition": "A wild animal's hidden home, often dug into a slope or hillside."
+    },
+    {
+      "word": "Spoil heap",
+      "definition": "The pile of loose dirt scraped out and left at a burrow's entrance."
+    },
+    {
+      "word": "Burrow",
+      "definition": "A tunnel or hole an animal digs underground to live in."
+    },
+    {
+      "word": "Bolt-hole",
+      "definition": "A hidden side exit in a burrow used for a quick escape."
+    },
+    {
+      "word": "Vole",
+      "definition": "A small, mouse-like rodent that lives in grassy fields and tunnels."
+    },
+    {
+      "word": "Trail",
+      "definition": "A faint path of flattened grass or scent left by a passing creature."
+    },
+    {
+      "word": "Breath",
+      "definition": "The air a body takes in and lets out while alive."
+    },
+    {
+      "word": "Plume",
+      "definition": "A visible puff or cloud, like the mist you see on a cold exhale."
+    }
+  ],
+  "date": "2027-02-06"
+}

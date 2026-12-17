@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-10t13-37-49-245z-morning-2026-12-10-2",
+  "title": "Steelband Life",
+  "sets": [
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "the instrument simply has this feature as part of its build",
+      "explanation": "A pan has a skirt and a drum has a rim — each is just a structural part of the instrument, nothing more.",
+      "pairs": [
+        [
+          "pan",
+          "skirt"
+        ],
+        [
+          "drum",
+          "rim"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "instrument-parts",
+        "steelpan-vocabulary"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "the worker and the tool of their trade",
+      "explanation": "A tuner works with a hammer and a panist works with a mallet — each craftsperson paired with the tool that defines their trade.",
+      "pairs": [
+        [
+          "tuner",
+          "hammer"
+        ],
+        [
+          "panist",
+          "mallet"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "worker-tool",
+        "panist-vocabulary"
+      ]
+    },
+    {
+      "id": "set-distinctive-nonpart",
+      "relationshipLabel": "the one thing this can never have",
+      "explanation": "A steelpan can never have strings and Panorama can never have lyrics — each defined by an essential absence.",
+      "pairs": [
+        [
+          "steelpan",
+          "strings"
+        ],
+        [
+          "Panorama",
+          "lyrics"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "absence",
+        "Panorama-vocabulary"
+      ]
+    },
+    {
+      "id": "set-time-activity",
+      "relationshipLabel": "the fixed yard hour and the craft task that actually happens then",
+      "explanation": "Tuning happens in the daylight of morning and practice happens under the lights at night — each task locked to its real yard hour, not a generic earlier/later slot.",
+      "pairs": [
+        [
+          "morning",
+          "tuning"
+        ],
+        [
+          "night",
+          "practice"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "yard-schedule",
+        "fixed-hour"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Panorama",
+      "definition": "a big annual Trinidadian competition where bands perform for judges and crowds"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "pan",
+      "definition": "A steel drum played by hitting dented notes with mallets."
+    },
+    {
+      "word": "skirt",
+      "definition": "The hanging metal sides below a pan's playing surface."
+    },
+    {
+      "word": "drum",
+      "definition": "The metal barrel shape a steelpan is made from."
+    },
+    {
+      "word": "rim",
+      "definition": "The top edge of a drum, where the barrel meets the playing surface."
+    },
+    {
+      "word": "tuner",
+      "definition": "Someone who shapes and adjusts a pan so each note rings true."
+    },
+    {
+      "word": "hammer",
+      "definition": "A tool used to shape and fine-tune the metal of a pan."
+    },
+    {
+      "word": "panist",
+      "definition": "Someone who plays the steelpan."
+    },
+    {
+      "word": "mallet",
+      "definition": "A soft-tipped stick used to strike the pan and make a note sound."
+    },
+    {
+      "word": "steelpan",
+      "definition": "A melodic instrument made from a hammered steel drum."
+    },
+    {
+      "word": "strings",
+      "definition": "Thin stretched wires that vibrate to make sound on many instruments."
+    },
+    {
+      "word": "Panorama",
+      "definition": "A big steelband competition where bands compete with original arrangements."
+    },
+    {
+      "word": "lyrics",
+      "definition": "The words sung in a song."
+    },
+    {
+      "word": "morning",
+      "definition": "The early part of the day, right after sunrise."
+    },
+    {
+      "word": "tuning",
+      "definition": "Carefully adjusting an instrument so its notes sound right."
+    },
+    {
+      "word": "night",
+      "definition": "The dark hours after the sun goes down."
+    },
+    {
+      "word": "practice",
+      "definition": "Rehearsing a skill or piece of music to get better at it."
+    }
+  ],
+  "date": "2027-02-09"
+}

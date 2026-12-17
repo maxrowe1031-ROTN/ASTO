@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-17t13-38-15-442z-morning-2026-12-17-2",
+  "title": "Tilt & Score",
+  "sets": [
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a category and a specific named instance of it",
+      "explanation": "A song and a movie are categories, and 'Pinball Wizard' and 'Tommy' are the famous pinball-themed works that fill them.",
+      "pairs": [
+        [
+          "song",
+          "Pinball Wizard"
+        ],
+        [
+          "movie",
+          "Tommy"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "pinball culture",
+        "named works"
+      ]
+    },
+    {
+      "id": "set-item-location",
+      "relationshipLabel": "the place and what it holds",
+      "explanation": "A trough collects the balls and a cash box collects the tokens — each a container built to hold a specific payoff.",
+      "pairs": [
+        [
+          "trough",
+          "balls"
+        ],
+        [
+          "cash box",
+          "tokens"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "arcade hardware",
+        "money vs. balls"
+      ]
+    },
+    {
+      "id": "set-span-bounds",
+      "relationshipLabel": "the start and end of one bounded span",
+      "explanation": "Launch and drain bookend a single ball's life, just as coin and game over bookend a single play session.",
+      "pairs": [
+        [
+          "launch",
+          "drain"
+        ],
+        [
+          "coin",
+          "game over"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "tokens vs coin overlap",
+        "game lifecycle"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a worker and the tool that marks or performs their role",
+      "explanation": "An operator is defined by the key that lets them access the machine, just as a technician is defined by the multimeter that lets them diagnose it.",
+      "pairs": [
+        [
+          "operator",
+          "key"
+        ],
+        [
+          "technician",
+          "multimeter"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "worker roles",
+        "tool mismatch near-miss"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "multimeter",
+      "definition": "a handheld device that measures electrical properties like voltage and current"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "song",
+      "definition": "A piece of music with lyrics, usually a few minutes long, meant to be sung or played."
+    },
+    {
+      "word": "Pinball Wizard",
+      "definition": "The famous Who song about a pinball-playing kid who's deaf, dumb, and blind but amazing at the game."
+    },
+    {
+      "word": "movie",
+      "definition": "A film you watch, telling a story through moving pictures and sound."
+    },
+    {
+      "word": "Tommy",
+      "definition": "The rock opera film based on The Who's album, about that same pinball wizard kid."
+    },
+    {
+      "word": "trough",
+      "definition": "The channel at the bottom of a pinball machine that catches balls when they drain."
+    },
+    {
+      "word": "balls",
+      "definition": "The little metal spheres you launch and knock around the table to score points."
+    },
+    {
+      "word": "cash box",
+      "definition": "The locked box inside a machine where the money or tokens it's collected get stored."
+    },
+    {
+      "word": "tokens",
+      "definition": "Coin-like pieces you feed into a machine instead of real money to pay for a play."
+    },
+    {
+      "word": "launch",
+      "definition": "The act of shooting the ball up onto the playfield to start it moving."
+    },
+    {
+      "word": "drain",
+      "definition": "The moment the ball slips past your flippers and disappears down the bottom, ending its run."
+    },
+    {
+      "word": "coin",
+      "definition": "A piece of metal currency you drop into a slot to pay for something."
+    },
+    {
+      "word": "game over",
+      "definition": "The message that shows up when your last ball is gone and your turn is finished."
+    },
+    {
+      "word": "operator",
+      "definition": "The person who owns or runs the machines, collecting money and keeping them stocked."
+    },
+    {
+      "word": "key",
+      "definition": "A small metal tool that unlocks a machine's coin door or cabinet."
+    },
+    {
+      "word": "technician",
+      "definition": "The person who fixes machines when something inside breaks or stops working right."
+    },
+    {
+      "word": "multimeter",
+      "definition": "A handheld device that measures electrical voltage, current, and resistance to find faults."
+    }
+  ],
+  "date": "2027-02-17"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-14t13-30-12-356z-morning-2026-12-14-1",
+  "title": "Winter Garden Analogies",
+  "sets": [
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a garden tool and the action it exists to perform",
+      "explanation": "Secateurs are made for pruning just as a spade is made for digging — each tool defined by the single job it does.",
+      "pairs": [
+        [
+          "secateurs",
+          "prune"
+        ],
+        [
+          "spade",
+          "dig"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "garden tools",
+        "everyday actions"
+      ]
+    },
+    {
+      "id": "set-concealment",
+      "relationshipLabel": "a covering that erases a surface from view",
+      "explanation": "Snow erases the path beneath it just as frost erases the view through a window — concealment with no protective purpose.",
+      "pairs": [
+        [
+          "snow",
+          "path"
+        ],
+        [
+          "frost",
+          "window"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "winter imagery",
+        "visual cover"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the start and end of a cold span, long or short",
+      "explanation": "First frost opens the cold season and spring thaw closes it, just as leaf fall opens autumn's decline and bud burst closes it — both pairs mark a seasonal start and end.",
+      "pairs": [
+        [
+          "first frost",
+          "spring thaw"
+        ],
+        [
+          "leaf fall",
+          "bud burst"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "seasonal markers",
+        "frost repetition"
+      ]
+    },
+    {
+      "id": "set-enabling-agent",
+      "relationshipLabel": "the thing whose specific function is survival, not mere covering",
+      "explanation": "A greenhouse heater keeps a seedling alive through its warmth, and fleece keeps a dahlia tuber alive through insulation — each one's job is survival, not just sitting on top.",
+      "pairs": [
+        [
+          "greenhouse heater",
+          "seedling"
+        ],
+        [
+          "fleece",
+          "dahlia tuber"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "gardening protection",
+        "plant survival"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bud burst",
+      "definition": "the moment a plant's buds split open and new leaves or flowers start to show"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "secateurs",
+      "definition": "Sharp hand shears for snipping stems and small branches cleanly."
+    },
+    {
+      "word": "prune",
+      "definition": "To cut back a plant's stems or branches to shape it or help it grow."
+    },
+    {
+      "word": "spade",
+      "definition": "A flat-bladed tool for turning soil or cutting into the ground."
+    },
+    {
+      "word": "dig",
+      "definition": "To break into and turn over the ground, usually to plant or lift something."
+    },
+    {
+      "word": "snow",
+      "definition": "Soft white flakes that fall in cold weather and settle over everything outside."
+    },
+    {
+      "word": "path",
+      "definition": "A walkway through a garden or outdoor space."
+    },
+    {
+      "word": "frost",
+      "definition": "A thin icy coating that forms on cold surfaces overnight."
+    },
+    {
+      "word": "window",
+      "definition": "A glass opening in a wall that lets you see outside."
+    },
+    {
+      "word": "first frost",
+      "definition": "The first cold snap of the season that marks winter's arrival."
+    },
+    {
+      "word": "spring thaw",
+      "definition": "The warming stretch when ice and frozen ground soften and melt away."
+    },
+    {
+      "word": "leaf fall",
+      "definition": "The time when trees shed their leaves as the season turns colder."
+    },
+    {
+      "word": "bud burst",
+      "definition": "The moment in spring when buds open and new growth appears."
+    },
+    {
+      "word": "greenhouse heater",
+      "definition": "A small heater used to keep a greenhouse warm enough for plants to survive."
+    },
+    {
+      "word": "seedling",
+      "definition": "A young plant just grown from seed, still tender and delicate."
+    },
+    {
+      "word": "fleece",
+      "definition": "A light fabric cover used to wrap or blanket plants against the cold."
+    },
+    {
+      "word": "dahlia tuber",
+      "definition": "The underground root bulb of a dahlia plant, stored over winter."
+    }
+  ],
+  "date": "2027-02-10"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-08-19t17-08-35-118z-brass-band-parade",
+  "title": "March Order",
+  "sets": [
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "instrument and the component it simply has",
+      "explanation": "A trumpet has a valve and a clarinet has a reed — each pair names an instrument and the part built into it.",
+      "pairs": [
+        [
+          "trumpet",
+          "valve"
+        ],
+        [
+          "clarinet",
+          "reed"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "instrument",
+        "part"
+      ]
+    },
+    {
+      "id": "set-representation",
+      "relationshipLabel": "a thing and its drawn/diagrammed image",
+      "explanation": "A formation is captured on a drill chart just as a route is captured on a map — each pair links a real thing to its diagram.",
+      "pairs": [
+        [
+          "formation",
+          "drill chart"
+        ],
+        [
+          "route",
+          "map"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "diagram",
+        "spatial"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the start and end of one span",
+      "explanation": "Step-off begins a performance and disband ends it, just as warm-up opens a session and finale closes it — each pair bookends the same stretch of time.",
+      "pairs": [
+        [
+          "step-off",
+          "disband"
+        ],
+        [
+          "warm-up",
+          "finale"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "performance",
+        "sequence"
+      ]
+    },
+    {
+      "id": "set-enabling-agent",
+      "relationshipLabel": "the cue that lets a group begin its action",
+      "explanation": "A whistle triggers the cadence and a downbeat triggers the entrance — each pair is a signal necessarily followed by the action it authorizes.",
+      "pairs": [
+        [
+          "whistle",
+          "cadence"
+        ],
+        [
+          "downbeat",
+          "entrance"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "cue",
+        "signal"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "drill chart",
+      "definition": "a diagram showing where each performer stands and moves on a field"
+    }
+  ],
+  "date": "2027-01-03",
+  "definitions": [
+    {
+      "word": "trumpet",
+      "definition": "a bright brass instrument you buzz your lips into, played by pressing down little buttons."
+    },
+    {
+      "word": "valve",
+      "definition": "a button on a brass instrument that changes the pitch when you press it."
+    },
+    {
+      "word": "clarinet",
+      "definition": "a slender woodwind instrument you blow into, with a single thin strip that vibrates to make sound."
+    },
+    {
+      "word": "reed",
+      "definition": "a thin strip on a woodwind mouthpiece that vibrates to create the instrument's sound."
+    },
+    {
+      "word": "formation",
+      "definition": "the shape or pattern a group of performers makes as they stand or move together."
+    },
+    {
+      "word": "drill chart",
+      "definition": "a diagram showing where each performer stands and moves on a field."
+    },
+    {
+      "word": "route",
+      "definition": "the path someone travels to get from one place to another."
+    },
+    {
+      "word": "map",
+      "definition": "a drawing that shows places and how to get between them."
+    },
+    {
+      "word": "step-off",
+      "definition": "the moment a parade or performance officially begins moving."
+    },
+    {
+      "word": "disband",
+      "definition": "to break up a group once its event or performance is finished."
+    },
+    {
+      "word": "warm-up",
+      "definition": "the practice or stretching you do to get ready right before the main event."
+    },
+    {
+      "word": "finale",
+      "definition": "the big closing part that wraps up a show or performance."
+    },
+    {
+      "word": "whistle",
+      "definition": "a small device you blow into to make a sharp sound, often used to signal something."
+    },
+    {
+      "word": "cadence",
+      "definition": "a steady rhythmic pattern, especially the beat marching feet fall into."
+    },
+    {
+      "word": "downbeat",
+      "definition": "the strong first beat of a musical measure, often used to mark when to start."
+    },
+    {
+      "word": "entrance",
+      "definition": "the moment a performer or group starts playing or appears in a performance."
+    }
+  ]
+}

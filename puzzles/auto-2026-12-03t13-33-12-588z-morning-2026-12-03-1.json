@@ -1,0 +1,163 @@
+{
+  "id": "asto-auto-2026-12-03t13-33-12-588z-morning-2026-12-03-1",
+  "title": "Desert Crossings",
+  "sets": [
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "start and end of a desert journey",
+      "explanation": "Departure and arrival bookend a journey the way nightfall and daybreak bookend a night — each pair marks the same kind of beginning and close.",
+      "pairs": [
+        [
+          "departure",
+          "arrival"
+        ],
+        [
+          "nightfall",
+          "daybreak"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "desert",
+        "time",
+        "journey"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw oasis material processed into a trade good",
+      "explanation": "Dates are pressed into syrup just as henna leaves are ground into dye — both pairs turn a raw oasis crop into the good that gets traded.",
+      "pairs": [
+        [
+          "dates",
+          "syrup"
+        ],
+        [
+          "henna",
+          "dye"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "oasis",
+        "production",
+        "trade"
+      ]
+    },
+    {
+      "id": "set-object-instrument",
+      "relationshipLabel": "an animal and the instrument made to control or work it",
+      "explanation": "A nose-peg steers a dromedary just as a hood calms a falcon — each device is built to manage that specific animal.",
+      "pairs": [
+        [
+          "dromedary",
+          "nose-peg"
+        ],
+        [
+          "falcon",
+          "hood"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "animal",
+        "tool",
+        "desert creatures"
+      ]
+    },
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "a creature and a feature it has for the desert",
+      "explanation": "A Bactrian's eyelashes and a scorpion's stinger are both built-in equipment each creature carries to survive the desert.",
+      "pairs": [
+        [
+          "Bactrian",
+          "eyelashes"
+        ],
+        [
+          "scorpion",
+          "stinger"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "desert creatures",
+        "anatomy",
+        "survival"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "nose-peg",
+      "definition": "a small ring or pin fitted through an animal's nose, with a rope attached to guide it"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "departure",
+      "definition": "The moment you set off and leave a place behind."
+    },
+    {
+      "word": "arrival",
+      "definition": "The moment you finally reach where you're going."
+    },
+    {
+      "word": "nightfall",
+      "definition": "The time when daylight fades and darkness settles in."
+    },
+    {
+      "word": "daybreak",
+      "definition": "The time when light first appears and night ends."
+    },
+    {
+      "word": "dates",
+      "definition": "A sweet, sticky fruit that grows on palm trees in oases."
+    },
+    {
+      "word": "syrup",
+      "definition": "A thick, sweet liquid made by cooking down fruit or sap."
+    },
+    {
+      "word": "henna",
+      "definition": "A plant whose leaves are ground up to make a reddish stain."
+    },
+    {
+      "word": "dye",
+      "definition": "A substance used to color fabric, hair, or skin."
+    },
+    {
+      "word": "dromedary",
+      "definition": "A one-humped camel built for long treks across hot sand."
+    },
+    {
+      "word": "nose-peg",
+      "definition": "A small ring or pin through the nose used to guide a camel."
+    },
+    {
+      "word": "falcon",
+      "definition": "A fast, sharp-eyed bird of prey often trained for hunting."
+    },
+    {
+      "word": "hood",
+      "definition": "A small cover placed over a bird's head to keep it calm."
+    },
+    {
+      "word": "Bactrian",
+      "definition": "A two-humped camel adapted to harsh, cold desert conditions."
+    },
+    {
+      "word": "eyelashes",
+      "definition": "Long hairs around the eyes that help keep out blowing sand."
+    },
+    {
+      "word": "scorpion",
+      "definition": "A small desert arachnid with pincers and a curled tail."
+    },
+    {
+      "word": "stinger",
+      "definition": "The sharp tip at the tail's end used to inject venom."
+    }
+  ],
+  "date": "2027-01-27"
+}

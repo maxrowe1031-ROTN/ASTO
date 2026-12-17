@@ -1,0 +1,159 @@
+{
+  "id": "asto-wagons-west",
+  "title": "Wagons West",
+  "sets": [
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a tool and the action it exists to perform",
+      "explanation": "An axe is built to chop and a shovel is built to dig — each tool defined by the single action it was made for.",
+      "pairs": [
+        [
+          "axe",
+          "chop"
+        ],
+        [
+          "shovel",
+          "dig"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "tool",
+        "frontier-gear"
+      ]
+    },
+    {
+      "id": "set-plan",
+      "relationshipLabel": "a written record and the real thing it describes or accounts for",
+      "explanation": "A guidebook stands for the route it charts, and a manifest stands for the cargo it lists — paper that represents a physical reality.",
+      "pairs": [
+        [
+          "guidebook",
+          "route"
+        ],
+        [
+          "manifest",
+          "cargo"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "cargo",
+        "route"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the act that opens a day's travel and the act that closes it",
+      "explanation": "Harnessing opens a day's travel and unhitching closes it, just as loading opens it and unloading closes it — the same day-scale bookends, twice over.",
+      "pairs": [
+        [
+          "harness",
+          "unhitch"
+        ],
+        [
+          "load",
+          "unload"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "harness",
+        "load"
+      ]
+    },
+    {
+      "id": "set-enabling-agent",
+      "relationshipLabel": "the thing that lets a wagon overcome a specific obstacle",
+      "explanation": "A ferry is what makes a river crossing possible, and a brake is what makes a steep descent survivable — each pair is an obstacle paired with its necessary solution.",
+      "pairs": [
+        [
+          "ferry",
+          "crossing"
+        ],
+        [
+          "brake",
+          "steep descent"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "brake",
+        "crossing"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "manifest",
+      "definition": "a written list of items being carried or shipped"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "axe",
+      "definition": "A heavy bladed tool for chopping wood or clearing brush."
+    },
+    {
+      "word": "chop",
+      "definition": "To cut something with sharp, swinging blows."
+    },
+    {
+      "word": "shovel",
+      "definition": "A tool with a flat blade for digging or moving dirt."
+    },
+    {
+      "word": "dig",
+      "definition": "To break up and move earth, usually to make a hole."
+    },
+    {
+      "word": "guidebook",
+      "definition": "A book that describes a route and tells travelers what to expect along it."
+    },
+    {
+      "word": "route",
+      "definition": "The path you take to get from one place to another."
+    },
+    {
+      "word": "manifest",
+      "definition": "A written list of everything a wagon or ship is carrying."
+    },
+    {
+      "word": "cargo",
+      "definition": "The goods being hauled along on a journey."
+    },
+    {
+      "word": "harness",
+      "definition": "The straps and gear that hitch an animal up to pull a wagon."
+    },
+    {
+      "word": "unhitch",
+      "definition": "To unhook an animal from the wagon it was pulling."
+    },
+    {
+      "word": "load",
+      "definition": "To pack goods or supplies onto a wagon before setting off."
+    },
+    {
+      "word": "unload",
+      "definition": "To take goods or supplies off a wagon once you've stopped."
+    },
+    {
+      "word": "ferry",
+      "definition": "A boat or raft that carries wagons and people across water."
+    },
+    {
+      "word": "crossing",
+      "definition": "A place or moment where you pass over a river or other barrier."
+    },
+    {
+      "word": "brake",
+      "definition": "A device that slows or stops a wagon's wheels from turning."
+    },
+    {
+      "word": "steep descent",
+      "definition": "A sharp, dangerous drop in the trail heading downhill."
+    }
+  ],
+  "date": "2026-11-29"
+}

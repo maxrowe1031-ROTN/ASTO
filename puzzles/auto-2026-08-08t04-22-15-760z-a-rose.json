@@ -1,0 +1,149 @@
+{
+  "id": "asto-auto-2026-08-08t04-22-15-760z-a-rose",
+  "title": "A Rose By Any Relationship",
+  "sets": [
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "a thing and the feature it bears",
+      "explanation": "Every cane bears its thorn and every bloom its petal — the whole always carries that part.",
+      "pairs": [
+        [
+          "cane",
+          "thorn"
+        ],
+        [
+          "bloom",
+          "petal"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "botanical-part"
+      ]
+    },
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a rose class and its famous named cultivar",
+      "explanation": "Peace is the hybrid tea everyone names, and Iceberg is the floribunda everyone names — a class giving rise to its signature member.",
+      "pairs": [
+        [
+          "hybrid tea",
+          "Peace"
+        ],
+        [
+          "floribunda",
+          "Iceberg"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "cultivar-name"
+      ]
+    },
+    {
+      "id": "set-agent-object",
+      "relationshipLabel": "a worker and the thing their work is about",
+      "explanation": "A florist's work is the bouquet, a breeder's work is the cultivar — each worker defined by the object their labor produces.",
+      "pairs": [
+        [
+          "florist",
+          "bouquet"
+        ],
+        [
+          "breeder",
+          "cultivar"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "cultivar-name"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "two moments facing each other across a span",
+      "explanation": "Planting and uprooting are the opening and closing acts of a rose's life, just as budding and wilting bracket its bloom — start and end of the same arc, not simple opposites.",
+      "pairs": [
+        [
+          "planting",
+          "uprooting"
+        ],
+        [
+          "budding",
+          "wilting"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "life-cycle"
+      ]
+    }
+  ],
+  "date": "2026-12-27",
+  "definitions": [
+    {
+      "word": "cane",
+      "definition": "A woody stem of a rose bush, the long green-brown stalk it grows from."
+    },
+    {
+      "word": "thorn",
+      "definition": "A sharp little spike sticking out of a stem, there to poke anything that gets too close."
+    },
+    {
+      "word": "bloom",
+      "definition": "A flower in full, open display, the whole showy blossom at its peak."
+    },
+    {
+      "word": "petal",
+      "definition": "One soft colored leaf-like piece that makes up a flower's showy part."
+    },
+    {
+      "word": "hybrid tea",
+      "definition": "A popular rose type known for one big elegant bloom on a long stem."
+    },
+    {
+      "word": "Peace",
+      "definition": "A famous rose variety with creamy yellow petals blushed pink at the edges."
+    },
+    {
+      "word": "floribunda",
+      "definition": "A rose type bred to burst out in big clusters of blooms all at once."
+    },
+    {
+      "word": "Iceberg",
+      "definition": "A well-loved rose variety known for its pure white, cloud-like clusters."
+    },
+    {
+      "word": "florist",
+      "definition": "Someone who arranges and sells flowers for a living."
+    },
+    {
+      "word": "bouquet",
+      "definition": "A gathered bunch of flowers arranged to be given or displayed."
+    },
+    {
+      "word": "breeder",
+      "definition": "Someone who crosses plants on purpose to create new varieties."
+    },
+    {
+      "word": "cultivar",
+      "definition": "A specific variety of plant that's been deliberately developed and given its own name."
+    },
+    {
+      "word": "planting",
+      "definition": "Putting a young plant or seed into the ground to start its life growing."
+    },
+    {
+      "word": "uprooting",
+      "definition": "Pulling a plant out of the ground, roots and all, ending its time there."
+    },
+    {
+      "word": "budding",
+      "definition": "The early stage when a flower is just starting to form, still closed up tight."
+    },
+    {
+      "word": "wilting",
+      "definition": "The drooping, fading look a flower gets when it's losing its freshness."
+    }
+  ]
+}

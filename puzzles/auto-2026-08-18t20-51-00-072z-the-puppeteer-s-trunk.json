@@ -1,0 +1,157 @@
+{
+  "id": "asto-auto-2026-08-18t20-51-00-072z-the-puppeteer-s-trunk",
+  "title": "Strings Attached",
+  "sets": [
+    {
+      "id": "set-object-feature",
+      "relationshipLabel": "a thing and a feature it simply has",
+      "explanation": "A puppet has a mouth and a stage has a curtain — each is just a part its whole always possesses.",
+      "pairs": [
+        [
+          "puppet",
+          "mouth"
+        ],
+        [
+          "stage",
+          "curtain"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "puppet-generic"
+      ]
+    },
+    {
+      "id": "set-puppet-type",
+      "relationshipLabel": "a kind of puppet and a famous individual example of it",
+      "explanation": "Pinocchio is the famous marionette and Lamb Chop the famous sock puppet — each pair names a puppet style and its best-known star.",
+      "pairs": [
+        [
+          "marionette",
+          "Pinocchio"
+        ],
+        [
+          "sock puppet",
+          "Lamb Chop"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "puppet-generic",
+        "character-name"
+      ]
+    },
+    {
+      "id": "set-craft-tool",
+      "relationshipLabel": "a worker and the tool of their craft",
+      "explanation": "A puppeteer works a rod and a ventriloquist works a dummy — each is the instrument that defines their act.",
+      "pairs": [
+        [
+          "puppeteer",
+          "rod"
+        ],
+        [
+          "ventriloquist",
+          "dummy"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "puppetry-terms"
+      ]
+    },
+    {
+      "id": "set-creature-form",
+      "relationshipLabel": "a creature and the puppet-form made to depict it",
+      "explanation": "Dragons are conventionally staged as shadow puppets and witches as hand puppets — a fixed convention, not a necessity, which is what makes it the hardest link on the board.",
+      "pairs": [
+        [
+          "dragon",
+          "shadow puppet"
+        ],
+        [
+          "witch",
+          "hand puppet"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "puppet-generic",
+        "fairy-tale-creature"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Lamb Chop",
+      "definition": "A white sock shaped like a little lamb, with a face drawn near the toe, worn on a hand."
+    }
+  ],
+  "date": "2026-12-31",
+  "definitions": [
+    {
+      "word": "puppet",
+      "definition": "A figure brought to life by someone else's hands, moving and talking only when worked."
+    },
+    {
+      "word": "mouth",
+      "definition": "The part that opens to speak, eat, or smile — always there on a face."
+    },
+    {
+      "word": "stage",
+      "definition": "The raised platform where performers do their show for everyone watching."
+    },
+    {
+      "word": "curtain",
+      "definition": "The big cloth that hides or reveals what's happening on a platform."
+    },
+    {
+      "word": "marionette",
+      "definition": "A puppet controlled from above by strings tied to its limbs and head."
+    },
+    {
+      "word": "Pinocchio",
+      "definition": "The wooden boy whose nose grows when he lies, and who dreams of being real."
+    },
+    {
+      "word": "sock puppet",
+      "definition": "A simple puppet made from a sock slipped over a hand, mouth opening at the toe."
+    },
+    {
+      "word": "Lamb Chop",
+      "definition": "A white sock shaped like a little lamb, with a face drawn near the toe, worn on a hand."
+    },
+    {
+      "word": "puppeteer",
+      "definition": "The performer who brings a puppet to life by moving it from behind or above."
+    },
+    {
+      "word": "rod",
+      "definition": "A stiff stick used to lift and guide a puppet's arms or body."
+    },
+    {
+      "word": "ventriloquist",
+      "definition": "A performer who throws their voice so it seems to come from a figure beside them."
+    },
+    {
+      "word": "dummy",
+      "definition": "A lifelike figure that sits on a performer's knee and seems to talk on its own."
+    },
+    {
+      "word": "dragon",
+      "definition": "A huge mythical beast that breathes fire and guards treasure in old tales."
+    },
+    {
+      "word": "shadow puppet",
+      "definition": "A flat cutout held behind a lit screen, casting a moving silhouette for the audience."
+    },
+    {
+      "word": "witch",
+      "definition": "A spellcasting figure from fairy tales, often with a broom, cauldron, and pointy hat."
+    },
+    {
+      "word": "hand puppet",
+      "definition": "A puppet worn right over the hand, with fingers working its mouth and arms."
+    }
+  ]
+}

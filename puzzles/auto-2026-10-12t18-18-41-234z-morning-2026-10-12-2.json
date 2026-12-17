@@ -1,0 +1,156 @@
+{
+  "id": "asto-auto-2026-10-12t18-18-41-234z-morning-2026-10-12-2",
+  "title": "Winter Infrastructure",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a worker and the tool of their trade",
+      "explanation": "A lineman reaches for a bucket truck the way an arborist reaches for a chainsaw — each worker is defined by the tool that lets them do the job.",
+      "pairs": [
+        [
+          "lineman",
+          "bucket truck"
+        ],
+        [
+          "arborist",
+          "chainsaw"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "truck appears again in the coordinates set as a near-miss"
+      ]
+    },
+    {
+      "id": "set-concealment",
+      "relationshipLabel": "a frozen cover concealing the surface beneath it",
+      "explanation": "Frost hides the windshield and a snowdrift hides the curb — both pairs show winter laying an unbroken layer over something that's still there underneath.",
+      "pairs": [
+        [
+          "frost",
+          "windshield"
+        ],
+        [
+          "snowdrift",
+          "curb"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "frost/snowdrift read like weather terms that could belong with freezing rain/sleet"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "one form of winter precipitation becomes another through a process",
+      "explanation": "Freezing rain hardens into glaze and sleet packs down into slush — each pair tracks the same precipitation changing state rather than just falling.",
+      "pairs": [
+        [
+          "freezing rain",
+          "glaze"
+        ],
+        [
+          "sleet",
+          "slush"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "glaze and slush sound like simple weather vocabulary but hide a cause-effect twist"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "the source end and the delivery end of one storm-response axis",
+      "explanation": "Power runs from substation to outlet the same way shelter runs from canopy to sidewalk — each pair names a fixed point of origin and the fixed point it serves, so the order can't be swapped.",
+      "pairs": [
+        [
+          "substation",
+          "outlet"
+        ],
+        [
+          "canopy",
+          "sidewalk"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "substation/outlet echoes power infrastructure, tempting a false pairing with lineman/bucket truck",
+        "canopy reads like a tree-care word, tempting a false pairing with arborist/chainsaw"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "substation",
+      "definition": "a small facility with equipment that takes in electricity and sends it onward through the grid"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "lineman",
+      "definition": "A worker who climbs or lifts up to fix power lines, especially after storms knock them out."
+    },
+    {
+      "word": "bucket truck",
+      "definition": "A truck with a lifting arm and basket that raises a worker up to high wires or branches."
+    },
+    {
+      "word": "arborist",
+      "definition": "Someone trained to care for trees, trimming or removing them safely."
+    },
+    {
+      "word": "chainsaw",
+      "definition": "A powered saw with a toothed chain, used to cut through branches and trunks fast."
+    },
+    {
+      "word": "frost",
+      "definition": "A thin, icy coating that forms on cold surfaces overnight."
+    },
+    {
+      "word": "windshield",
+      "definition": "The front window of a car that keeps wind and weather off the driver."
+    },
+    {
+      "word": "snowdrift",
+      "definition": "A mound of snow piled up by the wind against something in its path."
+    },
+    {
+      "word": "curb",
+      "definition": "The raised edge of a sidewalk where it meets the street."
+    },
+    {
+      "word": "freezing rain",
+      "definition": "Rain that falls as liquid but freezes the instant it hits something cold."
+    },
+    {
+      "word": "glaze",
+      "definition": "A smooth, hard coating of ice left behind on roads or branches."
+    },
+    {
+      "word": "sleet",
+      "definition": "Small ice pellets that fall when rain freezes partway down before landing."
+    },
+    {
+      "word": "slush",
+      "definition": "Wet, half-melted snow that's turned soft and mushy underfoot."
+    },
+    {
+      "word": "substation",
+      "definition": "A facility that steps down electricity from the grid before it reaches homes."
+    },
+    {
+      "word": "outlet",
+      "definition": "The plug socket in a wall where you draw power for your devices."
+    },
+    {
+      "word": "canopy",
+      "definition": "An overhead cover, like an awning or roof, that shields the area below it from rain or snow."
+    },
+    {
+      "word": "sidewalk",
+      "definition": "The paved path along a street where people walk."
+    }
+  ],
+  "date": "2027-01-05"
+}

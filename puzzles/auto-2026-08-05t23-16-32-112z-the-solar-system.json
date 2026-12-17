@@ -1,0 +1,151 @@
+{
+  "id": "asto-auto-2026-08-05t23-16-32-112z-the-solar-system",
+  "title": "Celestial Bodies and Cycles",
+  "sets": [
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a category of planet and its named member",
+      "explanation": "Jupiter is the archetypal gas giant, and Pluto the most famous dwarf planet — each pair links a planetary class to its best-known example.",
+      "pairs": [
+        [
+          "gas giant",
+          "Jupiter"
+        ],
+        [
+          "dwarf planet",
+          "Pluto"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "planet-vocab"
+      ]
+    },
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "a tool built to perform this exact action",
+      "explanation": "A heat shield exists to survive reentry and a parachute exists to enable landing — each device is purpose-built for one specific event.",
+      "pairs": [
+        [
+          "heat shield",
+          "reentry"
+        ],
+        [
+          "parachute",
+          "landing"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "spaceflight-hardware"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw diffuse material becoming a formed body",
+      "explanation": "A nebula collapses into a star and a protoplanetary disk coalesces into a planet — both pairs trace diffuse matter condensing into a discrete body.",
+      "pairs": [
+        [
+          "nebula",
+          "star"
+        ],
+        [
+          "protoplanetary disk",
+          "planet"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "planet-vocab",
+        "formation"
+      ]
+    },
+    {
+      "id": "set-sequence",
+      "relationshipLabel": "a single stage and the whole cycle it belongs to",
+      "explanation": "Perihelion is one moment within an orbit, and a solstice is one moment within a year — each names a stage nested inside its larger cycle.",
+      "pairs": [
+        [
+          "perihelion",
+          "orbit"
+        ],
+        [
+          "solstice",
+          "year"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "time-vocab",
+        "cycle-terms"
+      ]
+    }
+  ],
+  "date": "2026-12-22",
+  "definitions": [
+    {
+      "word": "gas giant",
+      "definition": "A huge planet made mostly of thick gas and swirling clouds, with no solid surface to stand on."
+    },
+    {
+      "word": "Jupiter",
+      "definition": "The biggest planet in our solar system, a swirling ball of gas with a giant red storm."
+    },
+    {
+      "word": "dwarf planet",
+      "definition": "A small round world that orbits the sun but hasn't cleared its neighborhood of other stuff."
+    },
+    {
+      "word": "Pluto",
+      "definition": "A tiny icy world way out past Neptune, once called the ninth planet."
+    },
+    {
+      "word": "heat shield",
+      "definition": "A tough covering on a spacecraft that soaks up intense heat so everything inside stays safe."
+    },
+    {
+      "word": "reentry",
+      "definition": "The fiery moment a spacecraft plunges back into a planet's atmosphere from space."
+    },
+    {
+      "word": "parachute",
+      "definition": "A big fabric canopy that opens up to slow a fall through the air."
+    },
+    {
+      "word": "landing",
+      "definition": "The moment something touches down safely after a flight or fall."
+    },
+    {
+      "word": "nebula",
+      "definition": "A giant cloud of gas and dust floating in space, often where new stars get their start."
+    },
+    {
+      "word": "star",
+      "definition": "A massive glowing ball of gas that makes its own light and heat through nuclear fusion."
+    },
+    {
+      "word": "protoplanetary disk",
+      "definition": "A spinning disk of dust and gas around a young star that slowly clumps together into planets."
+    },
+    {
+      "word": "planet",
+      "definition": "A large round world that orbits a star and has cleared its path of other debris."
+    },
+    {
+      "word": "perihelion",
+      "definition": "The point in an orbit where an object is closest to the sun."
+    },
+    {
+      "word": "orbit",
+      "definition": "The curved path something follows as it circles around another object in space."
+    },
+    {
+      "word": "solstice",
+      "definition": "The day when the sun reaches its highest or lowest point in the sky, marking the longest or shortest day."
+    },
+    {
+      "word": "year",
+      "definition": "The time it takes a planet to make one full trip around its sun."
+    }
+  ]
+}

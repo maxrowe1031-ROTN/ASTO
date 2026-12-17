@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-10-31t13-56-14-109z-morning-2026-10-31-1",
+  "title": "Ranch Life",
+  "sets": [
+    {
+      "id": "set-category",
+      "relationshipLabel": "category and a specific kind of it",
+      "explanation": "A tumbleweed is a kind of weed and a coyote is a kind of predator—each pair names a broad category and one example of it.",
+      "pairs": [
+        [
+          "weed",
+          "tumbleweed"
+        ],
+        [
+          "predator",
+          "coyote"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "taxonomy",
+        "animals"
+      ]
+    },
+    {
+      "id": "set-worker",
+      "relationshipLabel": "a worker and the thing their work is about",
+      "explanation": "A farrier works on hooves and a shearer works on fleece—each worker is defined by the material their trade handles.",
+      "pairs": [
+        [
+          "farrier",
+          "hoof"
+        ],
+        [
+          "shearer",
+          "fleece"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "occupations",
+        "ranch work"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw or young form transformed into a named product by a process",
+      "explanation": "Grass is processed into hay and wool is processed into yarn—both pairs show a raw material turned into its finished product through processing.",
+      "pairs": [
+        [
+          "grass",
+          "hay"
+        ],
+        [
+          "wool",
+          "yarn"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "growth",
+        "processing"
+      ]
+    },
+    {
+      "id": "set-span",
+      "relationshipLabel": "moment opening a span and the moment or state that closes it",
+      "explanation": "Dust gives way to mud and birth gives way to weaning—each pair marks the opening and closing of a span, one meteorological and one biological.",
+      "pairs": [
+        [
+          "dust",
+          "mud"
+        ],
+        [
+          "birth",
+          "weaning"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "time",
+        "life cycle"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "farrier",
+      "definition": "someone who trims and shoes horses' feet for a living"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "weed",
+      "definition": "A plant growing where nobody wants it, crowding out the crops or grass."
+    },
+    {
+      "word": "tumbleweed",
+      "definition": "A dried-out bush that breaks off its roots and rolls across the ground in the wind."
+    },
+    {
+      "word": "predator",
+      "definition": "An animal that hunts and eats other animals to survive."
+    },
+    {
+      "word": "coyote",
+      "definition": "A wild, dog-like animal known for sneaking around livestock at night."
+    },
+    {
+      "word": "farrier",
+      "definition": "Someone who trims and shoes horses' feet for a living."
+    },
+    {
+      "word": "hoof",
+      "definition": "The hard covering on the foot of a horse, cow, or similar animal."
+    },
+    {
+      "word": "shearer",
+      "definition": "Someone skilled at clipping the wool off sheep."
+    },
+    {
+      "word": "fleece",
+      "definition": "The woolly coat sheared off a sheep in one piece."
+    },
+    {
+      "word": "grass",
+      "definition": "The green stuff growing in fields that livestock graze on."
+    },
+    {
+      "word": "hay",
+      "definition": "Dried grass bundled up to feed animals when pastures are bare."
+    },
+    {
+      "word": "wool",
+      "definition": "The soft, curly fiber that grows on sheep."
+    },
+    {
+      "word": "yarn",
+      "definition": "Fiber spun into long strands for knitting or weaving."
+    },
+    {
+      "word": "dust",
+      "definition": "Fine dry dirt that kicks up into the air when things are parched."
+    },
+    {
+      "word": "mud",
+      "definition": "Wet, sticky dirt left behind after rain soaks the ground."
+    },
+    {
+      "word": "birth",
+      "definition": "The moment a baby animal comes into the world."
+    },
+    {
+      "word": "weaning",
+      "definition": "The point when a young animal stops nursing and starts eating on its own."
+    }
+  ],
+  "date": "2027-01-13"
+}

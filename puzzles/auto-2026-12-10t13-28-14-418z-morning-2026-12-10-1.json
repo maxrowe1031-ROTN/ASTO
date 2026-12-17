@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-10t13-28-14-418z-morning-2026-12-10-1",
+  "title": "Garden & Table",
+  "sets": [
+    {
+      "id": "set-coordinates",
+      "relationshipLabel": "unordered condiment and utensil duos that always appear together",
+      "explanation": "Salt and pepper, fork and knife — each is an inseparable table duo with no fixed first item, so either order is correct.",
+      "pairs": [
+        [
+          "salt",
+          "pepper"
+        ],
+        [
+          "fork",
+          "knife"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "table-setting",
+        "familiar-pairs"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "raw produce transformed by a process into a new product",
+      "explanation": "A pumpkin becomes pie and apples become cider — each raw ingredient is turned into a distinct finished food.",
+      "pairs": [
+        [
+          "pumpkin",
+          "pie"
+        ],
+        [
+          "apples",
+          "cider"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "harvest",
+        "cooking"
+      ]
+    },
+    {
+      "id": "set-attachment",
+      "relationshipLabel": "thing fastens to the support that holds it",
+      "explanation": "A bean climbs its trellis and a scarecrow stands on its pole — each object depends on a fixed support to hold its place.",
+      "pairs": [
+        [
+          "bean",
+          "trellis"
+        ],
+        [
+          "scarecrow",
+          "pole"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "garden-structure",
+        "support"
+      ]
+    },
+    {
+      "id": "set-directional",
+      "relationshipLabel": "two ends of one vertical axis, order not fixed",
+      "explanation": "Root and shoot, cellar and attic — each pair names the two ends of a single vertical axis, with no required direction between the pair.",
+      "pairs": [
+        [
+          "root",
+          "shoot"
+        ],
+        [
+          "cellar",
+          "attic"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "vertical-axis",
+        "plant-to-house-shift"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "trellis",
+      "definition": "a frame of crossed strips, usually wood or metal, used in a garden for climbing plants"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "salt",
+      "definition": "A white mineral that makes food taste more like itself."
+    },
+    {
+      "word": "pepper",
+      "definition": "A ground spice that adds a little bite to food."
+    },
+    {
+      "word": "fork",
+      "definition": "A utensil with prongs for spearing and lifting food."
+    },
+    {
+      "word": "knife",
+      "definition": "A bladed utensil for cutting food on your plate."
+    },
+    {
+      "word": "pumpkin",
+      "definition": "A big round orange squash often grown for fall."
+    },
+    {
+      "word": "pie",
+      "definition": "A baked dessert with a crust and a sweet filling."
+    },
+    {
+      "word": "apples",
+      "definition": "Crisp, round fruit that grows on orchard trees."
+    },
+    {
+      "word": "cider",
+      "definition": "A drink pressed from fruit, often sipped warm in fall."
+    },
+    {
+      "word": "bean",
+      "definition": "A climbing plant that produces pods of edible seeds."
+    },
+    {
+      "word": "trellis",
+      "definition": "A lattice frame that supports climbing plants."
+    },
+    {
+      "word": "scarecrow",
+      "definition": "A stuffed figure set up in a field to scare off birds."
+    },
+    {
+      "word": "pole",
+      "definition": "A long sturdy rod used to hold something upright."
+    },
+    {
+      "word": "root",
+      "definition": "The part of a plant that grows underground and anchors it."
+    },
+    {
+      "word": "shoot",
+      "definition": "A new stem or growth reaching up toward the light."
+    },
+    {
+      "word": "cellar",
+      "definition": "A room below ground level, often used for storage."
+    },
+    {
+      "word": "attic",
+      "definition": "A space under the roof, often used for storage."
+    }
+  ],
+  "date": "2027-02-08"
+}

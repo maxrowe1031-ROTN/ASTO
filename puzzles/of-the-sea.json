@@ -1,0 +1,159 @@
+{
+  "id": "asto-of-the-sea",
+  "title": "Of the Sea",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "A worker and the tool of their trade",
+      "explanation": "A fishmonger wields a cleaver just as an auctioneer wields a gavel — each tool is the signature instrument of its trade.",
+      "pairs": [
+        [
+          "fishmonger",
+          "cleaver"
+        ],
+        [
+          "auctioneer",
+          "gavel"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "tool",
+        "trade"
+      ]
+    },
+    {
+      "id": "set-conversion-cuts",
+      "relationshipLabel": "Whole fish becomes a cut product through processing",
+      "explanation": "A whole mackerel is processed into a fillet, just as a whole tuna is processed into a steak — mackerel is never cut into a steak, so the pairing only runs one way.",
+      "pairs": [
+        [
+          "mackerel",
+          "fillet"
+        ],
+        [
+          "tuna",
+          "steak"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "cutting",
+        "cleaver"
+      ]
+    },
+    {
+      "id": "set-synonymity-catch",
+      "relationshipLabel": "An everyday word and its formal market term",
+      "explanation": "On the market floor a box is called a crate, and a catch is called a landing — the plain word always gives way to the trade's formal one, never the reverse.",
+      "pairs": [
+        [
+          "box",
+          "crate"
+        ],
+        [
+          "catch",
+          "landing"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "container",
+        "fishing"
+      ]
+    },
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "A creature and the thing that belongs to it",
+      "explanation": "An oyster holds a pearl it made, and a hermit crab holds a shell it took — both are things the creature now possesses, however differently acquired.",
+      "pairs": [
+        [
+          "oyster",
+          "pearl"
+        ],
+        [
+          "hermit crab",
+          "shell"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "shell",
+        "container"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "auctioneer",
+      "definition": "A person who runs a sale by calling out prices and taking bids from a crowd"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "fishmonger",
+      "definition": "The person who sells fresh fish and seafood at a market or shop."
+    },
+    {
+      "word": "cleaver",
+      "definition": "A heavy, broad-bladed knife used for chopping through meat, bone, or fish."
+    },
+    {
+      "word": "auctioneer",
+      "definition": "The person who runs an auction, calling out bids until something sells."
+    },
+    {
+      "word": "gavel",
+      "definition": "The small wooden hammer an auctioneer bangs to mark a sale or call order."
+    },
+    {
+      "word": "mackerel",
+      "definition": "A small, oily, silver-striped fish often sold whole and cooked fast."
+    },
+    {
+      "word": "fillet",
+      "definition": "A boneless strip of meat or fish cut away from the bone."
+    },
+    {
+      "word": "tuna",
+      "definition": "A large, meaty ocean fish prized for its firm, steak-like flesh."
+    },
+    {
+      "word": "steak",
+      "definition": "A thick slice of meat or fish cut for grilling or pan-searing."
+    },
+    {
+      "word": "box",
+      "definition": "A plain container used to hold or carry things."
+    },
+    {
+      "word": "crate",
+      "definition": "A sturdy slatted box used for stacking and shipping goods, especially produce or fish."
+    },
+    {
+      "word": "catch",
+      "definition": "The amount of fish a boat or angler brings in from a trip."
+    },
+    {
+      "word": "landing",
+      "definition": "The official unloading and recording of a fishing boat's catch at port."
+    },
+    {
+      "word": "oyster",
+      "definition": "A shelled sea creature that can form a smooth, round gem inside itself."
+    },
+    {
+      "word": "pearl",
+      "definition": "A smooth, shiny gem formed inside certain shelled sea creatures."
+    },
+    {
+      "word": "hermit crab",
+      "definition": "A small crab that lives in and carries around a shell it didn't grow itself."
+    },
+    {
+      "word": "shell",
+      "definition": "A hard outer casing that protects a soft-bodied creature."
+    }
+  ],
+  "date": "2026-12-01"
+}

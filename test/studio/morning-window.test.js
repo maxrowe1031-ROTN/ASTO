@@ -5,27 +5,28 @@ import { morningWindow, morningDateFromSlug, guardMorningTransport } from '../..
 
 const eligible = (date, now) => morningWindow(date, new Date(now)).allowed;
 test('missed morning and several missed days skip; next morning still runs', () => {
-  assert.equal(eligible('2026-10-16', '2026-10-16T18:00:00Z'), false);
+  assert.equal(eligible('2026-10-16', '2026-10-16T16:30:00Z'), false);
   for (const date of ['2026-10-16', '2026-10-17', '2026-10-18']) {
-    assert.equal(eligible(date, '2026-10-19T14:00:00Z'), false);
+    assert.equal(eligible(date, '2026-10-19T12:30:00Z'), false);
   }
-  assert.equal(eligible('2026-10-19', '2026-10-19T14:00:00Z'), true);
+  assert.equal(eligible('2026-10-19', '2026-10-19T12:30:00Z'), true);
 });
-test('exclusive 09:00 cutoff allows the scheduler’s early dispatch jitter', () => {
+test('exclusive 07:30 cutoff allows the scheduler’s early dispatch jitter', () => {
   for (const [now, expected] of [
-    ['2026-10-18T13:59:59Z', true], ['2026-10-18T14:00:00Z', true],
-    ['2026-10-18T14:59:59.999Z', true], ['2026-10-18T15:00:00Z', false],
+    ['2026-10-18T12:29:59Z', true], ['2026-10-18T12:30:00Z', true],
+    ['2026-10-18T13:29:59.999Z', true], ['2026-10-18T13:30:00Z', false],
   ]) assert.equal(eligible('2026-10-18', now), expected);
 });
 test('Denver date, DST, year rollover and malformed dates fail closed', () => {
-  assert.equal(eligible('2026-10-18', '2026-10-18T02:00:00Z'), false);
-  assert.equal(eligible('2026-11-01', '2026-11-01T15:00:00Z'), true);
-  assert.equal(eligible('2026-11-01', '2026-11-01T16:00:00Z'), false);
-  assert.equal(eligible('2027-03-14', '2027-03-14T14:00:00Z'), true);
-  assert.equal(eligible('2027-03-14', '2027-03-14T15:00:00Z'), false);
-  assert.equal(eligible('2026-12-31', '2027-01-01T15:00:00Z'), false);
-  assert.equal(eligible('2027-01-01', '2027-01-01T15:00:00Z'), true);
-  for (const date of [undefined, '', '2026-10-99']) assert.equal(eligible(date, '2026-10-18T14:00:00Z'), false);
+  assert.equal(eligible('2026-10-18', '2026-10-18T00:30:00Z'), false);
+  assert.equal(eligible('2026-11-01', '2026-11-01T13:30:00Z'), true);
+  assert.equal(eligible('2026-11-01', '2026-11-01T14:29:59.999Z'), true);
+  assert.equal(eligible('2026-11-01', '2026-11-01T14:30:00Z'), false);
+  assert.equal(eligible('2027-03-14', '2027-03-14T12:30:00Z'), true);
+  assert.equal(eligible('2027-03-14', '2027-03-14T13:30:00Z'), false);
+  assert.equal(eligible('2026-12-31', '2027-01-01T13:30:00Z'), false);
+  assert.equal(eligible('2027-01-01', '2027-01-01T13:30:00Z'), true);
+  for (const date of [undefined, '', '2026-10-99']) assert.equal(eligible(date, '2026-10-18T12:30:00Z'), false);
 });
 test('only reserved morning slots are guarded', () => {
   assert.equal(morningDateFromSlug('morning-2026-10-18-1'), '2026-10-18');
@@ -33,16 +34,16 @@ test('only reserved morning slots are guarded', () => {
   assert.equal(morningDateFromSlug('handmade-board'), null);
 });
 test('in-flight response survives deadline; no further request after overrun or sleep', async () => {
-  let now = new Date('2026-10-18T14:59:59Z');
+  let now = new Date('2026-10-18T13:29:59Z');
   let calls = 0;
   const transport = guardMorningTransport(async () => {
     calls++;
-    now = new Date('2026-10-18T15:02:00Z');
+    now = new Date('2026-10-18T13:32:00Z');
     return { text: 'saved result' };
   }, '2026-10-18', () => now);
   assert.deepEqual(await transport({}), { text: 'saved result' });
   await assert.rejects(transport({}), /skip:/);
-  now = new Date('2026-10-19T14:15:00Z');
+  now = new Date('2026-10-19T12:45:00Z');
   await assert.rejects(transport({}), /skip:/);
   assert.equal(calls, 1);
 });

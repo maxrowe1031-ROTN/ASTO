@@ -1,0 +1,153 @@
+{
+  "id": "asto-auto-2026-08-05t23-39-52-904z-flowers",
+  "title": "Bloom Logic",
+  "sets": [
+    {
+      "id": "set-symbolism",
+      "relationshipLabel": "flower as conventional sign of a meaning",
+      "explanation": "Poppies and lilies each carry a fixed cultural meaning — remembrance and purity — recognized instantly once named.",
+      "pairs": [
+        [
+          "poppy",
+          "remembrance"
+        ],
+        [
+          "lily",
+          "purity"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "cultural-symbol",
+        "flower-word"
+      ]
+    },
+    {
+      "id": "set-products",
+      "relationshipLabel": "flower processed into a product",
+      "explanation": "Hops become beer and lavender becomes lavender oil — each flower is the raw input for a familiar processed good.",
+      "pairs": [
+        [
+          "hops",
+          "beer"
+        ],
+        [
+          "lavender",
+          "lavender oil"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "conversion",
+        "compound-word-repeat"
+      ]
+    },
+    {
+      "id": "set-tools",
+      "relationshipLabel": "worker and the tool of their trade",
+      "explanation": "A gardener plants with a dibber and a florist trims with shears — each worker's signature tool.",
+      "pairs": [
+        [
+          "gardener",
+          "dibber"
+        ],
+        [
+          "florist",
+          "shears"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "agent-instrument",
+        "obscure-tool"
+      ]
+    },
+    {
+      "id": "set-cultivars",
+      "relationshipLabel": "flower and a named cultivar of it",
+      "explanation": "Peace and Queen of Night aren't generic flowers — they're specific named cultivars of rose and tulip.",
+      "pairs": [
+        [
+          "rose",
+          "Peace"
+        ],
+        [
+          "tulip",
+          "Queen of Night"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "cultivar-name",
+        "capitalized-trap"
+      ]
+    }
+  ],
+  "date": "2026-12-23",
+  "definitions": [
+    {
+      "word": "poppy",
+      "definition": "A papery, bright red flower that grows wild in fields and is often worn as a small paper pin."
+    },
+    {
+      "word": "remembrance",
+      "definition": "The act of holding someone or something in your mind so it isn't forgotten."
+    },
+    {
+      "word": "lily",
+      "definition": "A tall, elegant flower with big trumpet-like blooms, often white and fragrant."
+    },
+    {
+      "word": "purity",
+      "definition": "The state of being clean, untainted, or free from anything mixed in."
+    },
+    {
+      "word": "hops",
+      "definition": "Green, cone-shaped flowers used to give a bitter flavor and aroma to drinks."
+    },
+    {
+      "word": "beer",
+      "definition": "A fizzy, fermented drink made from grain and often flavored with bitter flowers."
+    },
+    {
+      "word": "lavender",
+      "definition": "A fragrant purple-flowered plant known for its calming, sweet smell."
+    },
+    {
+      "word": "lavender oil",
+      "definition": "A soothing scented oil pressed or distilled from purple flower spikes."
+    },
+    {
+      "word": "gardener",
+      "definition": "Someone who tends plants, digs soil, and keeps a garden growing well."
+    },
+    {
+      "word": "dibber",
+      "definition": "A pointed hand tool used to poke small holes in soil for planting seeds or bulbs."
+    },
+    {
+      "word": "florist",
+      "definition": "Someone who arranges and sells cut flowers for bouquets and displays."
+    },
+    {
+      "word": "shears",
+      "definition": "A pair of large scissors used for cutting stems, hedges, or branches."
+    },
+    {
+      "word": "rose",
+      "definition": "A classic flower with layered petals and thorny stems, often linked to romance."
+    },
+    {
+      "word": "Peace",
+      "definition": "A specific pale yellow-and-pink rose variety bred and named after World War II."
+    },
+    {
+      "word": "tulip",
+      "definition": "A cup-shaped spring flower that grows from a bulb in bright single colors."
+    },
+    {
+      "word": "Queen of Night",
+      "definition": "A deep, almost black-purple tulip variety prized for its dramatic color."
+    }
+  ]
+}

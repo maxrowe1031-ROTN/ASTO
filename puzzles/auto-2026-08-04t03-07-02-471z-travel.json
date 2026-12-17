@@ -1,0 +1,154 @@
+{
+  "id": "asto-auto-2026-08-04t03-07-02-471z-travel",
+  "title": "Travel & Transport Analogies",
+  "sets": [
+    {
+      "id": "set-vehicle-key-part",
+      "relationshipLabel": "whole travel vehicle necessarily contains this key structural/functional part",
+      "explanation": "An airplane always has a cockpit and a ship always has a hull — each vehicle necessarily includes this defining structural component.",
+      "pairs": [
+        [
+          "Airplane",
+          "Cockpit"
+        ],
+        [
+          "Ship",
+          "Hull"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "vehicle",
+        "part-whole"
+      ]
+    },
+    {
+      "id": "set-material-structural",
+      "relationshipLabel": "raw material becomes a structural travel-vehicle component",
+      "explanation": "Rubber is shaped into a tire and steel is rolled into rail — each raw material becomes a load-bearing part of a transport system.",
+      "pairs": [
+        [
+          "Rubber",
+          "Tire"
+        ],
+        [
+          "Steel",
+          "Rail"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "material",
+        "vehicle-part"
+      ]
+    },
+    {
+      "id": "set-noun-synonym-role",
+      "relationshipLabel": "travel-sense noun maps to its synonym meaning a role or agreement",
+      "explanation": "A charter is also a contract and a berth is also a position — each travel term hides a synonym describing an agreement or role.",
+      "pairs": [
+        [
+          "Charter",
+          "Contract"
+        ],
+        [
+          "Berth",
+          "Position"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "double-meaning",
+        "travel-term"
+      ]
+    },
+    {
+      "id": "set-compound-phrase",
+      "relationshipLabel": "travel-sense word becomes the modifying word in a familiar compound phrase",
+      "explanation": "Flight becomes 'flight of stairs' and terminal becomes 'terminal illness' — each travel word slides into a completely different familiar phrase.",
+      "pairs": [
+        [
+          "Flight",
+          "Staircase"
+        ],
+        [
+          "Terminal",
+          "Illness"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "double-meaning",
+        "travel-term",
+        "compound-phrase"
+      ]
+    }
+  ],
+  "date": "2026-12-20",
+  "definitions": [
+    {
+      "word": "Airplane",
+      "definition": "A flying vehicle with wings and engines that carries people or cargo through the sky."
+    },
+    {
+      "word": "Cockpit",
+      "definition": "The front compartment where the pilot sits and controls the aircraft."
+    },
+    {
+      "word": "Ship",
+      "definition": "A large vessel built to carry people or goods across water."
+    },
+    {
+      "word": "Hull",
+      "definition": "The main body of a ship that sits in the water and keeps everything afloat."
+    },
+    {
+      "word": "Rubber",
+      "definition": "A stretchy, bouncy material made from latex or synthetics, used for grip and cushioning."
+    },
+    {
+      "word": "Tire",
+      "definition": "The round rubber covering on a wheel that grips the road and absorbs bumps."
+    },
+    {
+      "word": "Steel",
+      "definition": "A strong metal made mostly of iron, used to build sturdy things."
+    },
+    {
+      "word": "Rail",
+      "definition": "A long metal bar that trains run along to stay on track."
+    },
+    {
+      "word": "Charter",
+      "definition": "An arrangement to rent a whole plane, boat, or bus just for your own group."
+    },
+    {
+      "word": "Contract",
+      "definition": "A written agreement that spells out what each side promises to do."
+    },
+    {
+      "word": "Berth",
+      "definition": "A sleeping spot on a ship or train, or a space where a ship docks."
+    },
+    {
+      "word": "Position",
+      "definition": "A job, role, or place someone holds or stands in."
+    },
+    {
+      "word": "Flight",
+      "definition": "A trip through the air in an aircraft."
+    },
+    {
+      "word": "Staircase",
+      "definition": "A set of steps that lets you walk between different levels of a building."
+    },
+    {
+      "word": "Terminal",
+      "definition": "A building where travelers arrive, wait, or depart, like at an airport or station."
+    },
+    {
+      "word": "Illness",
+      "definition": "A sickness that makes the body or mind not work the way it should."
+    }
+  ]
+}

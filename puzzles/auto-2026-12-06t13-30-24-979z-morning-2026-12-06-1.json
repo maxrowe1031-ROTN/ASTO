@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-06t13-30-24-979z-morning-2026-12-06-1",
+  "title": "Taste of the Market",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "worker and the tool of their trade",
+      "explanation": "A vendor works with tongs just as a cook works with a ladle — each tool is the signature instrument of its worker's task.",
+      "pairs": [
+        [
+          "vendor",
+          "tongs"
+        ],
+        [
+          "cook",
+          "ladle"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "kitchen",
+        "market work"
+      ]
+    },
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "class of market and a named example of it",
+      "explanation": "Gwangjang is a famous night market and Namdaemun a famous traditional market — each proper noun names a specific instance of its market type.",
+      "pairs": [
+        [
+          "night market",
+          "Gwangjang"
+        ],
+        [
+          "traditional market",
+          "Namdaemun"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "market",
+        "proper noun"
+      ]
+    },
+    {
+      "id": "set-sequence",
+      "relationshipLabel": "closing stage and the whole span it ends",
+      "explanation": "Last order closes out an evening and a finale closes out a festival — both name the terminal stage of a larger span, just at different scales.",
+      "pairs": [
+        [
+          "last order",
+          "evening"
+        ],
+        [
+          "finale",
+          "festival"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "ending",
+        "time span"
+      ]
+    },
+    {
+      "id": "set-representation",
+      "relationshipLabel": "real food item and the made image that stands for it",
+      "explanation": "A display replica stands in for bungeoppang and a menu photo stands in for odeng — each is a crafted image substituting for the real dish.",
+      "pairs": [
+        [
+          "bungeoppang",
+          "display replica"
+        ],
+        [
+          "odeng",
+          "menu photo"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "food",
+        "image"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bungeoppang",
+      "definition": "a warm, fish-shaped pastry snack with a sweet filling inside"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "vendor",
+      "definition": "Someone selling food or goods right at a market stall."
+    },
+    {
+      "word": "tongs",
+      "definition": "A gripping tool for flipping and grabbing hot food without burning your fingers."
+    },
+    {
+      "word": "cook",
+      "definition": "Someone who prepares food, often behind the counter at a stall or kitchen."
+    },
+    {
+      "word": "ladle",
+      "definition": "A long-handled spoon for scooping soup, stew, or broth."
+    },
+    {
+      "word": "night market",
+      "definition": "A type of outdoor market that comes alive after dark, full of food stalls and lights."
+    },
+    {
+      "word": "Gwangjang",
+      "definition": "A famous Seoul market known for its street food, especially at night."
+    },
+    {
+      "word": "traditional market",
+      "definition": "An old-style open market with small vendor stalls selling fresh goods and food."
+    },
+    {
+      "word": "Namdaemun",
+      "definition": "A historic, well-known traditional market in Seoul."
+    },
+    {
+      "word": "last order",
+      "definition": "The final call for food or drinks before a place stops serving for the night."
+    },
+    {
+      "word": "evening",
+      "definition": "The part of the day between afternoon and night."
+    },
+    {
+      "word": "finale",
+      "definition": "The last, big closing part of a show or event."
+    },
+    {
+      "word": "festival",
+      "definition": "A planned celebration with food, music, or events over a set stretch of time."
+    },
+    {
+      "word": "bungeoppang",
+      "definition": "A fish-shaped pastry filled with sweet red bean paste."
+    },
+    {
+      "word": "display replica",
+      "definition": "A fake food model used to show customers what a dish looks like."
+    },
+    {
+      "word": "odeng",
+      "definition": "Skewered fish cake simmered in warm broth, a popular street food."
+    },
+    {
+      "word": "menu photo",
+      "definition": "A picture on a menu showing what a dish looks like before you order it."
+    }
+  ],
+  "date": "2027-02-02"
+}

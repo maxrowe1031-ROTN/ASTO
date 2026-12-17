@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-08t13-32-07-606z-morning-2026-12-08-1",
+  "title": "Categories, Crews, Covers, and Courses",
+  "sets": [
+    {
+      "id": "set-category-instance",
+      "relationshipLabel": "a category and a specific named instance of it",
+      "explanation": "A river is a category and the Thames one example; a monarch is a role and Charles II one who held it.",
+      "pairs": [
+        [
+          "river",
+          "Thames"
+        ],
+        [
+          "monarch",
+          "Charles II"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "royalty",
+        "geography"
+      ]
+    },
+    {
+      "id": "set-trade-tool",
+      "relationshipLabel": "a worker and the tool their trade depends on",
+      "explanation": "A printer cannot work without a press, just as an ice-cutter cannot work without a saw.",
+      "pairs": [
+        [
+          "printer",
+          "press"
+        ],
+        [
+          "ice-cutter",
+          "saw"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "winter trades",
+        "tools"
+      ]
+    },
+    {
+      "id": "set-hardened-cover",
+      "relationshipLabel": "a hardened cover and the true thing it conceals beneath",
+      "explanation": "Ice is the frozen face hiding water beneath it, just as crust hides slush underneath.",
+      "pairs": [
+        [
+          "ice",
+          "water"
+        ],
+        [
+          "crust",
+          "slush"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "winter imagery",
+        "ice"
+      ]
+    },
+    {
+      "id": "set-opening-stage",
+      "relationshipLabel": "the opening stage of a larger whole",
+      "explanation": "Grace opens a feast the way a freeze opens the winter it belongs to.",
+      "pairs": [
+        [
+          "grace",
+          "feast"
+        ],
+        [
+          "freeze",
+          "winter"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "winter imagery",
+        "ceremony"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ice-cutter",
+      "definition": "someone whose job was cutting big frozen blocks from lakes for storage before fridges existed"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "river",
+      "definition": "A large natural flow of fresh water running across land toward a sea or lake."
+    },
+    {
+      "word": "Thames",
+      "definition": "The famous river that runs through London."
+    },
+    {
+      "word": "monarch",
+      "definition": "A king or queen who rules a country, often by birthright."
+    },
+    {
+      "word": "Charles II",
+      "definition": "The English king restored to the throne in 1660 after years of exile."
+    },
+    {
+      "word": "printer",
+      "definition": "Someone whose job is producing printed pages, books, or documents."
+    },
+    {
+      "word": "press",
+      "definition": "A heavy machine that stamps ink onto paper to print it."
+    },
+    {
+      "word": "ice-cutter",
+      "definition": "Someone whose job is cutting blocks of ice from frozen lakes or rivers."
+    },
+    {
+      "word": "saw",
+      "definition": "A toothed tool used for cutting through hard material like wood or ice."
+    },
+    {
+      "word": "ice",
+      "definition": "Water frozen solid, forming a hard surface on top of liquid water."
+    },
+    {
+      "word": "water",
+      "definition": "The clear liquid that fills rivers, lakes, and oceans."
+    },
+    {
+      "word": "crust",
+      "definition": "A hard outer layer that forms on top of something softer underneath."
+    },
+    {
+      "word": "slush",
+      "definition": "Partly melted, watery snow or ice, soft and wet underneath a firmer top."
+    },
+    {
+      "word": "grace",
+      "definition": "A short prayer of thanks said before eating a meal."
+    },
+    {
+      "word": "feast",
+      "definition": "A large, special meal shared to celebrate something."
+    },
+    {
+      "word": "freeze",
+      "definition": "A spell of very cold weather that turns water to ice."
+    },
+    {
+      "word": "winter",
+      "definition": "The coldest season of the year, between autumn and spring."
+    }
+  ],
+  "date": "2027-02-04"
+}

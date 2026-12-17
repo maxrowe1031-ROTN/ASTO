@@ -1,3 +1,19 @@
+## 2026-12-17 — Automatic daily publication
+
+Max explicitly authorized releasing the saved backlog and publishing future daily
+candidates without a human approval step. The publisher uses existing validation
+and Studio publication paths, keeps edited boards/glossary/definitions, assigns
+consecutive future dates and skips published/rejected/incomplete/mock runs.
+A failed revision can use its last complete valid attempt without changing artifacts.
+The existing 06:30/07:30 Denver morning window and two-candidate cap remain.
+
+Backlog: 63 candidates queued from December 17 through February 17. Nine older
+boards remain blocked by recorded unapplied editorial requests, not by an approval
+requirement. Existing local public puzzle files are included in this release.
+Older boards missing Learning Mode definitions were repaired using the existing
+bounded definitions backfill; board arrangements and release dates remain unchanged.
+Automated checks and live deployment evidence are recorded after validation below.
+
 # ASTO — Dev Log
 
 Append-only build history. Newest first. Written by `/wrapup`, read by `/warmup`.

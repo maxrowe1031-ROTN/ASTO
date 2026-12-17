@@ -1,0 +1,150 @@
+{
+  "id": "asto-auto-2026-08-08t03-10-38-621z-the-seasons",
+  "title": "Harvest and Habit",
+  "sets": [
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "creature and the thing belonging to it",
+      "explanation": "A groundhog's burrow and a squirrel's cache are both possessions tied to the creature that made them.",
+      "pairs": [
+        [
+          "groundhog",
+          "burrow"
+        ],
+        [
+          "squirrel",
+          "cache"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "animal-object"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "worker and the tool of their trade",
+      "explanation": "A shearer wields shears just as a vintner relies on a press — each worker paired with the instrument that defines their craft.",
+      "pairs": [
+        [
+          "shearer",
+          "shears"
+        ],
+        [
+          "vintner",
+          "press"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "tool-domain"
+      ]
+    },
+    {
+      "id": "set-plan",
+      "relationshipLabel": "written plan and the thing it produces",
+      "explanation": "A pattern yields a sweater and a recipe yields preserves — each a set of instructions realized as a finished product.",
+      "pairs": [
+        [
+          "pattern",
+          "sweater"
+        ],
+        [
+          "recipe",
+          "preserves"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "instrument-overlap",
+        "food-domain"
+      ]
+    },
+    {
+      "id": "set-enabling-agent",
+      "relationshipLabel": "condition that lets a natural process occur",
+      "explanation": "A thaw allows germination and a frost triggers dormancy — each weather condition is the necessary cause of a specific biological state.",
+      "pairs": [
+        [
+          "thaw",
+          "germination"
+        ],
+        [
+          "frost",
+          "dormancy"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "weather-opposite"
+      ]
+    }
+  ],
+  "date": "2026-12-26",
+  "definitions": [
+    {
+      "word": "groundhog",
+      "definition": "A chunky, digging animal that spends a lot of time underground and naps through winter."
+    },
+    {
+      "word": "burrow",
+      "definition": "A tunnel or den dug into the ground for shelter."
+    },
+    {
+      "word": "squirrel",
+      "definition": "A bushy-tailed critter known for scurrying around and stashing food for later."
+    },
+    {
+      "word": "cache",
+      "definition": "A hidden stash of stuff saved up for future use."
+    },
+    {
+      "word": "shearer",
+      "definition": "Someone whose job is clipping wool off sheep."
+    },
+    {
+      "word": "shears",
+      "definition": "Big sharp scissors used for cutting things like wool or hedges."
+    },
+    {
+      "word": "vintner",
+      "definition": "A person who makes wine for a living."
+    },
+    {
+      "word": "press",
+      "definition": "A machine that squeezes something, like fruit, to get juice or liquid out."
+    },
+    {
+      "word": "pattern",
+      "definition": "A set of instructions showing how to cut and sew fabric into something."
+    },
+    {
+      "word": "sweater",
+      "definition": "A warm knitted top you pull on over your head."
+    },
+    {
+      "word": "recipe",
+      "definition": "A set of instructions for cooking or making a particular dish."
+    },
+    {
+      "word": "preserves",
+      "definition": "Fruit cooked with sugar and sealed up so it keeps for a long time."
+    },
+    {
+      "word": "thaw",
+      "definition": "When ice or frozen ground softens and melts as it warms up."
+    },
+    {
+      "word": "germination",
+      "definition": "The moment a seed sprouts and starts to grow."
+    },
+    {
+      "word": "frost",
+      "definition": "A thin icy coating that forms on cold surfaces overnight."
+    },
+    {
+      "word": "dormancy",
+      "definition": "A resting state where growth pauses until conditions improve."
+    }
+  ]
+}

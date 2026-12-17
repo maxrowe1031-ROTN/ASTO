@@ -1,0 +1,156 @@
+{
+  "id": "asto-auto-2026-12-03t13-40-22-607z-morning-2026-12-03-2",
+  "title": "Thread & Loom",
+  "sets": [
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "a craftsperson and the tool central to their trade",
+      "explanation": "A knitter works the needle just as a spinner works the spindle — each trade paired with its signature tool.",
+      "pairs": [
+        [
+          "knitter",
+          "needle"
+        ],
+        [
+          "spinner",
+          "spindle"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "craft-vocabulary"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "a raw material transformed by process into a thread or fiber",
+      "explanation": "Fleece becomes yarn and a cocoon becomes silk — each pair is a raw material spun into usable fiber.",
+      "pairs": [
+        [
+          "fleece",
+          "yarn"
+        ],
+        [
+          "cocoon",
+          "silk"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "textile-process"
+      ]
+    },
+    {
+      "id": "set-plan",
+      "relationshipLabel": "a charted or drawn design and the woven piece it produces",
+      "explanation": "A pattern guides the rug and a design guides the tapestry — the plan on paper becoming the piece on the loom.",
+      "pairs": [
+        [
+          "pattern",
+          "rug"
+        ],
+        [
+          "design",
+          "tapestry"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "near-synonym-trap"
+      ]
+    },
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a general craft category and a specific named form of it",
+      "explanation": "A jacquard is a particular kind of loom, just as a twill is a particular kind of weave — the general craft naming its specific form.",
+      "pairs": [
+        [
+          "loom",
+          "jacquard"
+        ],
+        [
+          "weave",
+          "twill"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "specialized-vocabulary",
+        "inclusion"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "jacquard",
+      "definition": "a special mechanism that lets fabric be made with intricate, complex patterns woven right into it"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "knitter",
+      "definition": "Someone who loops yarn together by hand to make fabric, like a scarf or sweater."
+    },
+    {
+      "word": "needle",
+      "definition": "A slim pointed tool used to loop or pull thread through fabric or yarn."
+    },
+    {
+      "word": "spinner",
+      "definition": "Someone who twists raw fibers together into usable thread."
+    },
+    {
+      "word": "spindle",
+      "definition": "A rod used to twist and wind fiber into thread by hand."
+    },
+    {
+      "word": "fleece",
+      "definition": "The soft coat of wool shorn from a sheep, before it's spun."
+    },
+    {
+      "word": "yarn",
+      "definition": "Spun fiber twisted into a long strand, ready for knitting or weaving."
+    },
+    {
+      "word": "cocoon",
+      "definition": "The silky casing a caterpillar spins around itself before becoming a moth."
+    },
+    {
+      "word": "silk",
+      "definition": "A smooth, shiny fiber made from unwound cocoon threads."
+    },
+    {
+      "word": "pattern",
+      "definition": "A set of instructions or shapes used as a guide for making something."
+    },
+    {
+      "word": "rug",
+      "definition": "A thick woven floor covering, often made to a pattern."
+    },
+    {
+      "word": "design",
+      "definition": "A planned arrangement of shapes, colors, or images meant to be made real."
+    },
+    {
+      "word": "tapestry",
+      "definition": "A heavy woven picture or scene, often hung on a wall."
+    },
+    {
+      "word": "loom",
+      "definition": "A frame or machine used to weave threads into cloth."
+    },
+    {
+      "word": "jacquard",
+      "definition": "A loom (or the fabric it makes) that weaves complex patterns automatically."
+    },
+    {
+      "word": "weave",
+      "definition": "To interlace threads over and under each other to make fabric."
+    },
+    {
+      "word": "twill",
+      "definition": "A sturdy weave that makes a diagonal ribbed pattern in the cloth."
+    }
+  ],
+  "date": "2027-01-28"
+}

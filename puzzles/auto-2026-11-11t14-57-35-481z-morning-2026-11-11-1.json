@@ -1,0 +1,158 @@
+{
+  "id": "asto-auto-2026-11-11t14-57-35-481z-morning-2026-11-11-1",
+  "title": "Of Monsters and the Sea",
+  "sets": [
+    {
+      "id": "set-category",
+      "relationshipLabel": "broad category and a specific kind within it",
+      "explanation": "A kraken is a kind of monster just as a galleon is a kind of ship — each pair names the category, then one specific member of it.",
+      "pairs": [
+        [
+          "monster",
+          "kraken"
+        ],
+        [
+          "ship",
+          "galleon"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "sea-monster",
+        "vessel"
+      ]
+    },
+    {
+      "id": "set-tool-action",
+      "relationshipLabel": "a tool and the action it exists to perform",
+      "explanation": "A beak exists to crush and a tentacle exists to grasp — each body part is defined by the single action it was built for.",
+      "pairs": [
+        [
+          "beak",
+          "crush"
+        ],
+        [
+          "tentacle",
+          "grasp"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "body-part",
+        "sea-creature"
+      ]
+    },
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "a creature and the thing that belongs to it",
+      "explanation": "A leviathan has its lair and a siren has its song — each creature owns the thing most associated with it, not something it merely uses.",
+      "pairs": [
+        [
+          "leviathan",
+          "lair"
+        ],
+        [
+          "siren",
+          "song"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "mythic-creature",
+        "monster"
+      ]
+    },
+    {
+      "id": "set-axis-ends",
+      "relationshipLabel": "two ends of one spatial axis",
+      "explanation": "Surface and seafloor mark the top and bottom of depth, while shore and horizon mark the near and far of distance — different axes, same two-ends structure.",
+      "pairs": [
+        [
+          "surface",
+          "seafloor"
+        ],
+        [
+          "shore",
+          "horizon"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "sea-geography"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "galleon",
+      "definition": "a large old sailing vessel with tall masts and multiple decks, once used for trade and war"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "monster",
+      "definition": "A scary, often huge creature, usually dangerous and strange looking."
+    },
+    {
+      "word": "kraken",
+      "definition": "A giant legendary sea beast said to drag ships underwater."
+    },
+    {
+      "word": "ship",
+      "definition": "A large vessel built to carry people or cargo across water."
+    },
+    {
+      "word": "galleon",
+      "definition": "A big old sailing ship with tall masts, once used for trade and war."
+    },
+    {
+      "word": "beak",
+      "definition": "The hard, pointed mouthpart some creatures use to bite into things."
+    },
+    {
+      "word": "crush",
+      "definition": "To squeeze or press something hard until it breaks or flattens."
+    },
+    {
+      "word": "tentacle",
+      "definition": "A long, flexible limb some sea creatures use to reach and hold things."
+    },
+    {
+      "word": "grasp",
+      "definition": "To take hold of something firmly."
+    },
+    {
+      "word": "leviathan",
+      "definition": "A massive legendary sea monster, often seen as nearly unbeatable."
+    },
+    {
+      "word": "lair",
+      "definition": "A hidden den where a creature lives and rests."
+    },
+    {
+      "word": "siren",
+      "definition": "A mythical sea creature whose voice lures sailors toward danger."
+    },
+    {
+      "word": "song",
+      "definition": "A tune made of musical sounds, often sung or hummed."
+    },
+    {
+      "word": "surface",
+      "definition": "The top layer of the water, where it meets the air."
+    },
+    {
+      "word": "seafloor",
+      "definition": "The ground at the very bottom of the ocean."
+    },
+    {
+      "word": "shore",
+      "definition": "The land right along the edge of the water."
+    },
+    {
+      "word": "horizon",
+      "definition": "The far line where the sky seems to meet the sea."
+    }
+  ],
+  "date": "2027-01-21"
+}

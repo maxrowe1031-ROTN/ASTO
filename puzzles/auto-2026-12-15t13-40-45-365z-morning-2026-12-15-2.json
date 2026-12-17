@@ -1,0 +1,160 @@
+{
+  "id": "asto-auto-2026-12-15t13-40-45-365z-morning-2026-12-15-2",
+  "title": "At the Barbershop",
+  "sets": [
+    {
+      "id": "set-worker-trade",
+      "relationshipLabel": "worker and the thing their trade is about",
+      "explanation": "A barber works on hair and a shoeshiner works on shoes — each tradesperson is defined by the object of their craft.",
+      "pairs": [
+        [
+          "Barber",
+          "Hair"
+        ],
+        [
+          "Shoeshiner",
+          "Shoes"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "hair",
+        "barber-theme"
+      ]
+    },
+    {
+      "id": "set-taxonomic-styles",
+      "relationshipLabel": "category and a named style within it",
+      "explanation": "A pompadour is a kind of hairstyle and a taper is a kind of beard style — each pair names a distinct grooming category alongside one named style that belongs only to it.",
+      "pairs": [
+        [
+          "Hairstyle",
+          "Pompadour"
+        ],
+        [
+          "Beard style",
+          "Taper"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "hair",
+        "style-vocabulary",
+        "beard"
+      ]
+    },
+    {
+      "id": "set-place-item",
+      "relationshipLabel": "place and the item necessarily kept there",
+      "explanation": "A barbicide jar belongs at the workstation and a strop belongs at the shaving stand — each item is the fixture that defines its station.",
+      "pairs": [
+        [
+          "Workstation",
+          "Barbicide jar"
+        ],
+        [
+          "Shaving stand",
+          "Strop"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "barbershop-equipment"
+      ]
+    },
+    {
+      "id": "set-axis-ends",
+      "relationshipLabel": "two points that together span one physical axis of an object",
+      "explanation": "Crown and nape mark the two ends of the head's vertical line, while spine and edge mark the two long sides of a blade — each pair spans one axis of its own object without either end matching the other object's polarity.",
+      "pairs": [
+        [
+          "Crown",
+          "Nape"
+        ],
+        [
+          "Spine",
+          "Edge"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "head-parts",
+        "blade-parts",
+        "axis-misdirect"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Strop",
+      "definition": "A long strip of leather used to smooth and sharpen a blade by dragging it back and forth"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Barber",
+      "definition": "A pro who cuts and shapes hair for a living."
+    },
+    {
+      "word": "Hair",
+      "definition": "The strands that grow on your head, styled or trimmed at a barbershop."
+    },
+    {
+      "word": "Shoeshiner",
+      "definition": "Someone who cleans and polishes shoes until they shine."
+    },
+    {
+      "word": "Shoes",
+      "definition": "What you wear on your feet — the thing a shoeshiner works to make gleam."
+    },
+    {
+      "word": "Hairstyle",
+      "definition": "A general way of cutting or arranging hair."
+    },
+    {
+      "word": "Pompadour",
+      "definition": "A hairstyle with hair swept up high and back off the forehead."
+    },
+    {
+      "word": "Beard style",
+      "definition": "A general way of shaping and trimming facial hair."
+    },
+    {
+      "word": "Taper",
+      "definition": "A beard style that gradually shortens the hair toward the edges."
+    },
+    {
+      "word": "Workstation",
+      "definition": "The barber's personal setup with chair, mirror, and tools."
+    },
+    {
+      "word": "Barbicide jar",
+      "definition": "The jar of blue disinfectant liquid that keeps combs and clippers clean at the station."
+    },
+    {
+      "word": "Shaving stand",
+      "definition": "The little stand holding the tools for a straight-razor shave."
+    },
+    {
+      "word": "Strop",
+      "definition": "A leather strip used to smooth and sharpen a straight razor's edge."
+    },
+    {
+      "word": "Crown",
+      "definition": "The highest point on top of the head."
+    },
+    {
+      "word": "Nape",
+      "definition": "The back of the neck, right below the hairline."
+    },
+    {
+      "word": "Spine",
+      "definition": "The thick, blunt back ridge of a blade, opposite the sharp side."
+    },
+    {
+      "word": "Edge",
+      "definition": "The sharp cutting side of a blade."
+    }
+  ],
+  "date": "2027-02-13"
+}

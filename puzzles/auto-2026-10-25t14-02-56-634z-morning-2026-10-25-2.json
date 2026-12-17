@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-10-25t14-02-56-634z-morning-2026-10-25-2",
+  "title": "Farmyards, Fables, and Hidden Things",
+  "sets": [
+    {
+      "id": "set-place-produces",
+      "relationshipLabel": "a place and the thing it exists to produce",
+      "explanation": "An orchard exists to yield apples just as a dairy exists to yield milk — each place is defined by its output.",
+      "pairs": [
+        [
+          "Orchard",
+          "apples"
+        ],
+        [
+          "Dairy",
+          "milk"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "farm",
+        "production"
+      ]
+    },
+    {
+      "id": "set-giant-by-name",
+      "relationshipLabel": "a kind of fearsome being and one of them by name",
+      "explanation": "Cormoran is a giant and Blunderbore is an ogre — each pair names a specific monster beneath its general class.",
+      "pairs": [
+        [
+          "Giant",
+          "Cormoran"
+        ],
+        [
+          "Ogre",
+          "Blunderbore"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "fairy tale",
+        "monster"
+      ]
+    },
+    {
+      "id": "set-hidden-treasure",
+      "relationshipLabel": "a cover and the true thing concealed beneath it",
+      "explanation": "In the old tales a plain sack hid gold coins and a humble basket hid a singing harp — the container is never the point.",
+      "pairs": [
+        [
+          "Sack",
+          "gold coins"
+        ],
+        [
+          "Basket",
+          "harp"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "fairy tale",
+        "concealment"
+      ]
+    },
+    {
+      "id": "set-vertical-axis",
+      "relationshipLabel": "the base and the topmost point of a vertical thing",
+      "explanation": "A root sits at the bottom of a tree and its treetop at the top, just as a toe sits at the bottom of a body and the head at the top — always read low to high.",
+      "pairs": [
+        [
+          "Root",
+          "treetop"
+        ],
+        [
+          "Toe",
+          "head"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "vertical",
+        "scale"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Blunderbore",
+      "definition": "A legendary monstrous figure from an old English fairy tale, known for being huge and villainous"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Orchard",
+      "definition": "A patch of land planted with fruit trees, grown so you can pick the fruit later."
+    },
+    {
+      "word": "apples",
+      "definition": "Round, crisp fruit that grows on trees and gets picked come harvest time."
+    },
+    {
+      "word": "Dairy",
+      "definition": "A farm or business set up to get milk from cows and turn it into other foods."
+    },
+    {
+      "word": "milk",
+      "definition": "The white liquid cows (or goats) give, drunk on its own or turned into cheese and butter."
+    },
+    {
+      "word": "Giant",
+      "definition": "A huge, towering being from old stories, usually much bigger and stronger than any person."
+    },
+    {
+      "word": "Cormoran",
+      "definition": "The famous giant from 'Jack the Giant Killer,' a massive brute eventually outwitted by Jack."
+    },
+    {
+      "word": "Ogre",
+      "definition": "A big, brutish, often man-eating creature from fairy tales, usually not too bright."
+    },
+    {
+      "word": "Blunderbore",
+      "definition": "A notorious ogre from English fairy tales, known for capturing and threatening knights."
+    },
+    {
+      "word": "Sack",
+      "definition": "A simple cloth or burlap bag, used for carrying or hiding things."
+    },
+    {
+      "word": "gold coins",
+      "definition": "Shiny round money, the classic treasure stashed away or stolen in old tales."
+    },
+    {
+      "word": "Basket",
+      "definition": "A woven container, handy for carrying things — or, in stories, for sneaking something past someone."
+    },
+    {
+      "word": "harp",
+      "definition": "A stringed instrument plucked by hand, prized in legend for its beautiful, sometimes magical music."
+    },
+    {
+      "word": "Root",
+      "definition": "The part of a plant underground, anchoring it and pulling up water and nutrients."
+    },
+    {
+      "word": "treetop",
+      "definition": "The very top of a tree, where the highest branches and leaves reach toward the sky."
+    },
+    {
+      "word": "Toe",
+      "definition": "One of the small digits at the end of your foot, down at the very bottom of your body."
+    },
+    {
+      "word": "head",
+      "definition": "The topmost part of your body, holding your brain, eyes, and face."
+    }
+  ],
+  "date": "2027-01-11"
+}

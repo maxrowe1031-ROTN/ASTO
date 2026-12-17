@@ -1,0 +1,155 @@
+{
+  "id": "asto-auto-2026-08-04t00-42-06-386z-history",
+  "title": "From Old to New: Chains of Transformation",
+  "sets": [
+    {
+      "id": "set-tech-evolution",
+      "relationshipLabel": "early technology evolves into a refined modern successor",
+      "explanation": "Each pair shows an early tool or medium being refined into its modern, more capable form.",
+      "pairs": [
+        [
+          "Musket",
+          "Rifle"
+        ],
+        [
+          "Telegraph",
+          "Internet"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "technology",
+        "progression"
+      ]
+    },
+    {
+      "id": "set-political-transformation",
+      "relationshipLabel": "old form of rule or status transforms into a new political form",
+      "explanation": "A colony becomes a nation and a monarchy becomes a republic — each pair marks a shift from an old political condition to a new one.",
+      "pairs": [
+        [
+          "Colony",
+          "Nation"
+        ],
+        [
+          "Monarchy",
+          "Republic"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "politics",
+        "governance"
+      ]
+    },
+    {
+      "id": "set-invention-enables-movement",
+      "relationshipLabel": "a new technology enables the rise of a large-scale societal force",
+      "explanation": "The printing press fueled the Reformation and gunpowder fueled imperial expansion — each invention unlocked a sweeping historical movement.",
+      "pairs": [
+        [
+          "Printing Press",
+          "Reformation"
+        ],
+        [
+          "Gunpowder",
+          "Empire"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "invention",
+        "causation",
+        "history"
+      ]
+    },
+    {
+      "id": "set-precursor-to-modern-system",
+      "relationshipLabel": "an early economic system or network gives way to its modern equivalent",
+      "explanation": "Feudalism gave rise to capitalism and the Silk Road gave rise to globalization — each pair traces an early economic structure into its contemporary descendant.",
+      "pairs": [
+        [
+          "Feudalism",
+          "Capitalism"
+        ],
+        [
+          "Silk Road",
+          "Globalization"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "economics",
+        "systems",
+        "history"
+      ]
+    }
+  ],
+  "date": "2026-12-19",
+  "definitions": [
+    {
+      "word": "Musket",
+      "definition": "An old-style long gun you load from the front, slow to fire and not very accurate."
+    },
+    {
+      "word": "Rifle",
+      "definition": "A gun with a grooved barrel that spins the bullet, making it fly straighter and farther."
+    },
+    {
+      "word": "Telegraph",
+      "definition": "A device that sent short coded messages over wires, letting people talk across long distances fast."
+    },
+    {
+      "word": "Internet",
+      "definition": "The global network that links computers so people can share info instantly, anywhere."
+    },
+    {
+      "word": "Colony",
+      "definition": "A territory settled and controlled by people from another, usually more powerful, country."
+    },
+    {
+      "word": "Nation",
+      "definition": "A group of people with their own land, government, and shared identity."
+    },
+    {
+      "word": "Monarchy",
+      "definition": "A system where a king or queen rules, usually passing power down through family."
+    },
+    {
+      "word": "Republic",
+      "definition": "A system where people elect leaders instead of being ruled by a king or queen."
+    },
+    {
+      "word": "Printing Press",
+      "definition": "A machine that stamps out many copies of text, making books and pamphlets cheap and fast to produce."
+    },
+    {
+      "word": "Reformation",
+      "definition": "A big religious upheaval that split the church and spread new ideas about faith."
+    },
+    {
+      "word": "Gunpowder",
+      "definition": "An explosive powder that powers guns and cannons, changing how wars are fought."
+    },
+    {
+      "word": "Empire",
+      "definition": "A huge territory made of many lands and peoples ruled by one powerful authority."
+    },
+    {
+      "word": "Feudalism",
+      "definition": "An old system where land was traded for loyalty and labor between lords and peasants."
+    },
+    {
+      "word": "Capitalism",
+      "definition": "An economic system where private people and businesses own things and compete for profit."
+    },
+    {
+      "word": "Silk Road",
+      "definition": "An ancient network of trade routes connecting distant lands for goods and ideas."
+    },
+    {
+      "word": "Globalization",
+      "definition": "The way the whole world's economies and cultures have become connected and interdependent."
+    }
+  ]
+}

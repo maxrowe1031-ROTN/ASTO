@@ -1,0 +1,155 @@
+{
+  "id": "asto-auto-2026-11-13t15-15-28-356z-morning-2026-11-13-2",
+  "title": "Beaver Wetlands",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "category and a specific kind within it",
+      "explanation": "A beaver is a kind of rodent just as a river is a kind of waterway — each pair names a broad category and one concrete member of it.",
+      "pairs": [
+        [
+          "rodent",
+          "beaver"
+        ],
+        [
+          "waterway",
+          "river"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "beaver appears again in the cause set's hidden agent"
+      ]
+    },
+    {
+      "id": "set-creature-possession",
+      "relationshipLabel": "creature and the home that belongs to it",
+      "explanation": "A muskrat has its burrow and a heron has its nest — each creature simply possesses its home, no process required.",
+      "pairs": [
+        [
+          "muskrat",
+          "burrow"
+        ],
+        [
+          "heron",
+          "nest"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "burrow and nest could be mistaken for the object-component set's 'feature' pairs"
+      ]
+    },
+    {
+      "id": "set-location-activity",
+      "relationshipLabel": "place and the activity it exists for",
+      "explanation": "A lodge exists for denning and a spillway exists for drainage — each place is defined by the single activity it's built to serve.",
+      "pairs": [
+        [
+          "lodge",
+          "denning"
+        ],
+        [
+          "spillway",
+          "drainage"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "lodge and spillway read like beaver-built objects, tempting a link to the conversion set"
+      ]
+    },
+    {
+      "id": "set-conversion",
+      "relationshipLabel": "origin form becomes result through a beaver's work",
+      "explanation": "A stream becomes a pond and a forest becomes a clearing once a beaver dams and fells its way through — each pair hides the same unstated cause.",
+      "pairs": [
+        [
+          "stream",
+          "pond"
+        ],
+        [
+          "forest",
+          "clearing"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "stream and pond look like a simple before/after pair, masking the causal agent"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "spillway",
+      "definition": "A channel or passage built into a dam that lets extra water flow through safely"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "rodent",
+      "definition": "A gnawing mammal with sharp front teeth that never stop growing, like a mouse or squirrel."
+    },
+    {
+      "word": "beaver",
+      "definition": "A big-toothed, flat-tailed animal famous for chewing down trees and building dams."
+    },
+    {
+      "word": "waterway",
+      "definition": "Any channel of water that boats or currents can travel along."
+    },
+    {
+      "word": "river",
+      "definition": "A large natural stream of water flowing toward a lake, sea, or another river."
+    },
+    {
+      "word": "muskrat",
+      "definition": "A small furry swimmer that lives near marshes and digs tunnels along the banks."
+    },
+    {
+      "word": "burrow",
+      "definition": "A dug-out tunnel or hole an animal uses as its den."
+    },
+    {
+      "word": "heron",
+      "definition": "A tall, long-legged wading bird that stands still in water to spear fish."
+    },
+    {
+      "word": "nest",
+      "definition": "A built-up structure a bird makes to hold its eggs and chicks."
+    },
+    {
+      "word": "lodge",
+      "definition": "A dome-shaped home a beaver builds from sticks and mud to sleep and raise young in."
+    },
+    {
+      "word": "denning",
+      "definition": "The act of settling into a den to rest, hide, or raise young."
+    },
+    {
+      "word": "spillway",
+      "definition": "A channel built into a dam to let extra water flow out safely."
+    },
+    {
+      "word": "drainage",
+      "definition": "The process of water flowing or being carried away from an area."
+    },
+    {
+      "word": "stream",
+      "definition": "A small, naturally flowing body of water, smaller than a river."
+    },
+    {
+      "word": "pond",
+      "definition": "A small, still body of water, often shallow enough to see the bottom."
+    },
+    {
+      "word": "forest",
+      "definition": "A large area thickly covered with trees and undergrowth."
+    },
+    {
+      "word": "clearing",
+      "definition": "An open patch of land within a forest where the trees have been removed."
+    }
+  ],
+  "date": "2027-01-24"
+}

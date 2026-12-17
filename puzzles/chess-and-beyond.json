@@ -1,0 +1,159 @@
+{
+  "id": "asto-chess-and-beyond",
+  "title": "Chess and Beyond",
+  "sets": [
+    {
+      "id": "set-forced-outcomes",
+      "relationshipLabel": "An event and the result it necessarily produces",
+      "explanation": "Checkmate can only end a game in a win, just as stalemate can only end it in a draw — the outcome is forced, not likely.",
+      "pairs": [
+        [
+          "checkmate",
+          "win"
+        ],
+        [
+          "stalemate",
+          "draw"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "checkmate-exit-mixup",
+        "draw-diagram-mixup"
+      ]
+    },
+    {
+      "id": "set-chess-pieces-openings",
+      "relationshipLabel": "A category and a kind of thing within it",
+      "explanation": "A knight is one kind of piece, and a gambit is one kind of opening — each pair names a category and a specific member of it.",
+      "pairs": [
+        [
+          "piece",
+          "knight"
+        ],
+        [
+          "opening",
+          "gambit"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "opening-entrance-mixup",
+        "piece-game-mixup"
+      ]
+    },
+    {
+      "id": "set-thing-and-image",
+      "relationshipLabel": "A thing and its made image",
+      "explanation": "A diagram is a drawn stand-in for a position, just as a scoresheet is a written stand-in for a game.",
+      "pairs": [
+        [
+          "position",
+          "diagram"
+        ],
+        [
+          "game",
+          "scoresheet"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "piece-game-mixup",
+        "draw-diagram-mixup"
+      ]
+    },
+    {
+      "id": "set-spatial-axis",
+      "relationshipLabel": "Nearer the entrance and farther into the room, along the same path",
+      "explanation": "Players sign in near the door before reaching the chessboards set up deeper in the club, just as they hang their coats near the entrance well before passing the trophy case displayed further inside — each pair tracks the same walk from arrival to the back of the room.",
+      "pairs": [
+        [
+          "sign-in table",
+          "chessboard"
+        ],
+        [
+          "coat rack",
+          "trophy case"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "chessboard-piece-mixup",
+        "trophy-case-diagram-mixup"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "gambit",
+      "definition": "A move where you give up something small, like a pawn, hoping to gain an advantage later."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "checkmate",
+      "definition": "The move that traps the king for good and ends the game right there."
+    },
+    {
+      "word": "win",
+      "definition": "Coming out on top when the game is over."
+    },
+    {
+      "word": "stalemate",
+      "definition": "A spot where the player to move has no legal moves but isn't in check, ending the game evenly."
+    },
+    {
+      "word": "draw",
+      "definition": "A finished game where nobody wins or loses."
+    },
+    {
+      "word": "piece",
+      "definition": "Any of the items you move around the board, like pawns, bishops, or rooks."
+    },
+    {
+      "word": "knight",
+      "definition": "The piece shaped like a horse that jumps in an L-shape over other pieces."
+    },
+    {
+      "word": "opening",
+      "definition": "The early stretch of a game where players set up their pieces for the fight ahead."
+    },
+    {
+      "word": "gambit",
+      "definition": "An opening where a player offers up a pawn or piece early to gain an edge later."
+    },
+    {
+      "word": "position",
+      "definition": "The exact arrangement of all the pieces on the board at a given moment."
+    },
+    {
+      "word": "diagram",
+      "definition": "A drawn picture showing where every piece sits in a particular position."
+    },
+    {
+      "word": "game",
+      "definition": "A full match of chess from the first move to the last."
+    },
+    {
+      "word": "scoresheet",
+      "definition": "The paper where players jot down every move as the game happens."
+    },
+    {
+      "word": "sign-in table",
+      "definition": "The spot right by the door where players check in when they arrive at the club."
+    },
+    {
+      "word": "chessboard",
+      "definition": "The checkered board set up deeper in the room where the actual games are played."
+    },
+    {
+      "word": "coat rack",
+      "definition": "The place near the entrance where players hang up their coats on the way in."
+    },
+    {
+      "word": "trophy case",
+      "definition": "The display further inside the club showing off the awards the club has won."
+    }
+  ],
+  "date": "2026-12-04"
+}

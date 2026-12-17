@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-08-18t20-07-54-049z-the-spice-bazaar",
+  "title": "The Spice Market",
+  "sets": [
+    {
+      "id": "set-taxonomic-flavor",
+      "relationshipLabel": "a category and a kind within it",
+      "explanation": "Cinnamon is a spice and pistachio is a nut — each pair names a broad category and one member of it.",
+      "pairs": [
+        [
+          "spice",
+          "cinnamon"
+        ],
+        [
+          "nut",
+          "pistachio"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "flavor-words",
+        "kitchen-category"
+      ]
+    },
+    {
+      "id": "set-conversion-spice",
+      "relationshipLabel": "raw source processed into the traded spice",
+      "explanation": "Each pair moves from the raw plant part to the processed product sold as spice or flavoring.",
+      "pairs": [
+        [
+          "saffron flower",
+          "saffron thread"
+        ],
+        [
+          "vanilla pod",
+          "vanilla extract"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "shared-word-source",
+        "processing"
+      ]
+    },
+    {
+      "id": "set-creature-possession-cargo",
+      "relationshipLabel": "a creature and the carrying gear that belongs to it",
+      "explanation": "A saddlebag belongs on a camel and a pannier on a donkey — each animal paired with the gear built to ride it.",
+      "pairs": [
+        [
+          "camel",
+          "saddlebag"
+        ],
+        [
+          "donkey",
+          "pannier"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "carrying-gear",
+        "pack-animals"
+      ]
+    },
+    {
+      "id": "set-before-after-span",
+      "relationshipLabel": "the start and end of one span",
+      "explanation": "Planting begins what harvest ends, and opening begins what closing ends — each pair marks the two edges of a single stretch of time.",
+      "pairs": [
+        [
+          "planting",
+          "harvest"
+        ],
+        [
+          "opening",
+          "closing"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "time-words",
+        "season-cycle"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pannier",
+      "definition": "a basket or bag, often one of a pair, slung over an animal's back to carry loads"
+    }
+  ],
+  "date": "2026-12-30",
+  "definitions": [
+    {
+      "word": "spice",
+      "definition": "a dried plant part used to add flavor or warmth to food"
+    },
+    {
+      "word": "cinnamon",
+      "definition": "a warm, sweet-smelling bark used to flavor food and drinks"
+    },
+    {
+      "word": "nut",
+      "definition": "a hard-shelled seed you crack open to eat the tasty bit inside"
+    },
+    {
+      "word": "pistachio",
+      "definition": "a small green seed with a thin shell, snacked on or used in sweets"
+    },
+    {
+      "word": "saffron flower",
+      "definition": "a purple blossom whose thin red threads inside are picked by hand"
+    },
+    {
+      "word": "saffron thread",
+      "definition": "the dried red strand that gives food a golden color and earthy taste"
+    },
+    {
+      "word": "vanilla pod",
+      "definition": "a long thin bean from an orchid vine, full of tiny fragrant seeds"
+    },
+    {
+      "word": "vanilla extract",
+      "definition": "a liquid flavoring made by soaking vanilla beans, used in baking"
+    },
+    {
+      "word": "camel",
+      "definition": "a big desert animal with humps that can carry loads over sand"
+    },
+    {
+      "word": "saddlebag",
+      "definition": "a sturdy pouch strapped across an animal's back to haul goods"
+    },
+    {
+      "word": "donkey",
+      "definition": "a small sturdy animal used for riding or carrying heavy loads"
+    },
+    {
+      "word": "pannier",
+      "definition": "a basket or bag, often one of a pair, slung over an animal's back to carry loads"
+    },
+    {
+      "word": "planting",
+      "definition": "putting seeds in the ground to start them growing"
+    },
+    {
+      "word": "harvest",
+      "definition": "gathering up the crops once they're finally ripe and ready"
+    },
+    {
+      "word": "opening",
+      "definition": "the moment something starts up, like a shop unlocking its doors"
+    },
+    {
+      "word": "closing",
+      "definition": "the moment something wraps up, like a shop shutting for the day"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-12-08t13-39-36-286z-morning-2026-12-08-2",
+  "title": "The Working Harbor",
+  "sets": [
+    {
+      "id": "set-tool",
+      "relationshipLabel": "worker and the tool of the trade",
+      "explanation": "A fisherman relies on his net the same way a biologist relies on a microscope — each tool is inseparable from the work it performs.",
+      "pairs": [
+        [
+          "Fisherman",
+          "Net"
+        ],
+        [
+          "Biologist",
+          "Microscope"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "nautical",
+        "agent-instrument"
+      ]
+    },
+    {
+      "id": "set-span",
+      "relationshipLabel": "two ends of one time span",
+      "explanation": "Low tide and high tide, like sunrise and sunset, mark the opposite poles of a single natural cycle.",
+      "pairs": [
+        [
+          "Low tide",
+          "High tide"
+        ],
+        [
+          "Sunrise",
+          "Sunset"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "cycle",
+        "nature"
+      ]
+    },
+    {
+      "id": "set-record",
+      "relationshipLabel": "the written form and the thing it describes",
+      "explanation": "A logbook records a voyage and a label records a can — each written form exists only to point back at the thing it names, with no shared process linking the two pairs.",
+      "pairs": [
+        [
+          "Logbook",
+          "Voyage"
+        ],
+        [
+          "Label",
+          "Can"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "fishing",
+        "cannery"
+      ]
+    },
+    {
+      "id": "set-named",
+      "relationshipLabel": "a category and a named member of it",
+      "explanation": "Steinbeck is a specific author just as the Western Flyer is a specific research vessel — each pair names one instance of its class.",
+      "pairs": [
+        [
+          "Author",
+          "Steinbeck"
+        ],
+        [
+          "Research vessel",
+          "Western Flyer"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "literature",
+        "vessel"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Western Flyer",
+      "definition": "An old wooden fishing boat used for a famous scientific sea expedition along the coast"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Fisherman",
+      "definition": "Someone who catches fish for a living, usually out on a boat."
+    },
+    {
+      "word": "Net",
+      "definition": "A woven mesh used to scoop up or trap fish."
+    },
+    {
+      "word": "Biologist",
+      "definition": "A scientist who studies living things and how they work."
+    },
+    {
+      "word": "Microscope",
+      "definition": "A tool that magnifies tiny things so you can see details invisible to the naked eye."
+    },
+    {
+      "word": "Low tide",
+      "definition": "The point when the sea pulls back furthest from shore."
+    },
+    {
+      "word": "High tide",
+      "definition": "The point when the sea rises highest onto the shore."
+    },
+    {
+      "word": "Sunrise",
+      "definition": "The moment the sun first appears over the horizon in the morning."
+    },
+    {
+      "word": "Sunset",
+      "definition": "The moment the sun dips below the horizon in the evening."
+    },
+    {
+      "word": "Logbook",
+      "definition": "A written record kept during a trip, noting what happened and when."
+    },
+    {
+      "word": "Voyage",
+      "definition": "A journey, usually a long one made by sea."
+    },
+    {
+      "word": "Label",
+      "definition": "A printed tag stuck on something to say what it is."
+    },
+    {
+      "word": "Can",
+      "definition": "A sealed metal container used to store food."
+    },
+    {
+      "word": "Author",
+      "definition": "A person who writes books."
+    },
+    {
+      "word": "Steinbeck",
+      "definition": "An American novelist known for stories about working people and hard times."
+    },
+    {
+      "word": "Research vessel",
+      "definition": "A ship outfitted for scientific study, often of the sea."
+    },
+    {
+      "word": "Western Flyer",
+      "definition": "The boat used on a famous scientific collecting trip along the California coast."
+    }
+  ],
+  "date": "2027-02-05"
+}

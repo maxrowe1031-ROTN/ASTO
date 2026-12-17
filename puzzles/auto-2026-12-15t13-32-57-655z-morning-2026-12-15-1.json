@@ -1,0 +1,155 @@
+{
+  "id": "asto-auto-2026-12-15t13-32-57-655z-morning-2026-12-15-1",
+  "title": "Crypts and Castles",
+  "sets": [
+    {
+      "id": "set-item-location",
+      "relationshipLabel": "a place and the thing it is built to hold",
+      "explanation": "A crypt exists to hold a coffin and an armoury exists to hold swords — each place is defined by what it stores.",
+      "pairs": [
+        [
+          "Crypt",
+          "coffin"
+        ],
+        [
+          "Armoury",
+          "swords"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "burial-imagery-overlaps-with-ossuary-and-catacomb"
+      ]
+    },
+    {
+      "id": "set-collection-member",
+      "relationshipLabel": "a collection and the kind of thing that fills it",
+      "explanation": "An ossuary is a collection of skulls and a catacomb is a collection of tombs — the word names the hoard, not a single item.",
+      "pairs": [
+        [
+          "Ossuary",
+          "skulls"
+        ],
+        [
+          "Catacomb",
+          "tombs"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "reads-like-another-crypt-pair"
+      ]
+    },
+    {
+      "id": "set-location-product",
+      "relationshipLabel": "a place and the product it exists to make",
+      "explanation": "A forge exists to produce ironwork and a scriptorium exists to produce manuscripts — each workplace is named for its output.",
+      "pairs": [
+        [
+          "Forge",
+          "ironwork"
+        ],
+        [
+          "Scriptorium",
+          "manuscripts"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "forge-and-armoury-both-feel-metal-themed"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "the start and end of one span",
+      "explanation": "Nightfall gives way to sunrise just as extinguished gives way to lit, with the second pair quietly running start-to-end in reverse order.",
+      "pairs": [
+        [
+          "Nightfall",
+          "sunrise"
+        ],
+        [
+          "Extinguished",
+          "lit"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "order-reversal-trap"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Scriptorium",
+      "definition": "a room in an old monastery where monks sat and wrote or copied books by hand"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Crypt",
+      "definition": "An underground room beneath a church or building, built to hold the dead."
+    },
+    {
+      "word": "coffin",
+      "definition": "The box a body is laid in for burial."
+    },
+    {
+      "word": "Armoury",
+      "definition": "A storeroom built to keep weapons and armour safe and ready."
+    },
+    {
+      "word": "swords",
+      "definition": "Long bladed weapons used for cutting and thrusting in close combat."
+    },
+    {
+      "word": "Ossuary",
+      "definition": "A space built to hold the bones of the dead, often stacked skulls and all."
+    },
+    {
+      "word": "skulls",
+      "definition": "The bony framework of the head, all that's left once flesh is gone."
+    },
+    {
+      "word": "Catacomb",
+      "definition": "A network of underground tunnels lined with tombs."
+    },
+    {
+      "word": "tombs",
+      "definition": "Structures or chambers built to hold a body after death."
+    },
+    {
+      "word": "Forge",
+      "definition": "A workshop with a hot fire, built for shaping metal into tools or weapons."
+    },
+    {
+      "word": "ironwork",
+      "definition": "Metal pieces shaped and worked by a blacksmith's hammer and fire."
+    },
+    {
+      "word": "Scriptorium",
+      "definition": "A room in a monastery set up for copying and writing out texts by hand."
+    },
+    {
+      "word": "manuscripts",
+      "definition": "Handwritten documents or books, often old and carefully copied."
+    },
+    {
+      "word": "Nightfall",
+      "definition": "The moment evening darkens into full night."
+    },
+    {
+      "word": "sunrise",
+      "definition": "The moment the sun comes up and day begins."
+    },
+    {
+      "word": "Extinguished",
+      "definition": "Put out, no longer burning or glowing."
+    },
+    {
+      "word": "lit",
+      "definition": "Set burning or glowing, giving off light."
+    }
+  ],
+  "date": "2027-02-12"
+}

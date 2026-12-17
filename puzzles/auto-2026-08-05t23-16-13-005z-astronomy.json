@@ -1,0 +1,153 @@
+{
+  "id": "asto-auto-2026-08-05t23-16-13-005z-astronomy",
+  "title": "Celestial Connections",
+  "sets": [
+    {
+      "id": "set-class-individual",
+      "relationshipLabel": "a category of celestial object and one named instance of it",
+      "explanation": "Cassiopeia is a specific constellation and Andromeda is a specific galaxy, so each pair moves from the general class to a named example of it.",
+      "pairs": [
+        [
+          "constellation",
+          "Cassiopeia"
+        ],
+        [
+          "galaxy",
+          "Andromeda"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "astronomy-vocabulary",
+        "Andromeda-double-meaning"
+      ]
+    },
+    {
+      "id": "set-representation",
+      "relationshipLabel": "a thing and its made image",
+      "explanation": "A star chart maps the sky and an orrery models the solar system, so each pair links a real thing to a crafted representation of it.",
+      "pairs": [
+        [
+          "sky",
+          "star chart"
+        ],
+        [
+          "solar system",
+          "orrery"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "orrery-obscurity",
+        "instrument-confusion"
+      ]
+    },
+    {
+      "id": "set-agent-instrument",
+      "relationshipLabel": "an observer and the instrument of their trade",
+      "explanation": "An astronomer relies on a telescope and an astrophysicist relies on a spectrometer, pairing each specialist with their defining tool.",
+      "pairs": [
+        [
+          "astronomer",
+          "telescope"
+        ],
+        [
+          "astrophysicist",
+          "spectrometer"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "astronomer-astrophysicist-synonymy",
+        "telescope-generic-use"
+      ]
+    },
+    {
+      "id": "set-prevention",
+      "relationshipLabel": "an instrument and the thing it blocks",
+      "explanation": "A coronagraph exists to block glare and an occulter exists to block starlight, so each device is defined by what it necessarily prevents.",
+      "pairs": [
+        [
+          "coronagraph",
+          "glare"
+        ],
+        [
+          "occulter",
+          "starlight"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "specialized-instrument-vocabulary",
+        "telescope-lookalike"
+      ]
+    }
+  ],
+  "date": "2026-12-21",
+  "definitions": [
+    {
+      "word": "constellation",
+      "definition": "A pattern of stars that people grouped together and gave a shape and name to."
+    },
+    {
+      "word": "Cassiopeia",
+      "definition": "A W-shaped group of stars in the northern sky, named after a queen in myth."
+    },
+    {
+      "word": "galaxy",
+      "definition": "A huge cluster of stars, dust, and gas all held together by gravity."
+    },
+    {
+      "word": "Andromeda",
+      "definition": "A huge spiral collection of stars, the closest big one to our own, visible as a faint smudge in the sky."
+    },
+    {
+      "word": "sky",
+      "definition": "The open space above us where clouds, stars, and planets all appear."
+    },
+    {
+      "word": "star chart",
+      "definition": "A map showing where stars and constellations sit so you can find them at night."
+    },
+    {
+      "word": "solar system",
+      "definition": "The sun and everything that circles around it, including all the planets and moons."
+    },
+    {
+      "word": "orrery",
+      "definition": "A mechanical model with moving parts that shows how planets orbit the sun."
+    },
+    {
+      "word": "astronomer",
+      "definition": "Someone who studies stars, planets, and space by watching the sky."
+    },
+    {
+      "word": "telescope",
+      "definition": "A tool that gathers light to make faraway things in the sky look bigger and closer."
+    },
+    {
+      "word": "astrophysicist",
+      "definition": "A scientist who studies the physics behind stars, galaxies, and the universe."
+    },
+    {
+      "word": "spectrometer",
+      "definition": "A device that splits light apart to reveal what something is made of."
+    },
+    {
+      "word": "coronagraph",
+      "definition": "An instrument that blocks out a star's bright light so faint things near it can be seen."
+    },
+    {
+      "word": "glare",
+      "definition": "Bright, overwhelming light that makes it hard to see anything nearby."
+    },
+    {
+      "word": "occulter",
+      "definition": "A device that blocks light from a star so instruments can study what's hidden beside it."
+    },
+    {
+      "word": "starlight",
+      "definition": "The light that travels from stars across space to reach our eyes."
+    }
+  ]
+}

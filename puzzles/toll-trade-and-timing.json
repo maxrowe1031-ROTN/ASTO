@@ -1,0 +1,156 @@
+{
+  "id": "asto-toll-trade-and-timing",
+  "title": "Toll, Trade, and Timing",
+  "sets": [
+    {
+      "id": "set-category-crossing",
+      "relationshipLabel": "a category and a kind of thing within it",
+      "explanation": "A tollgate is simply a kind of gate, just as a detour-sign is a kind of sign — each a plain category-to-instance step within the tollbooth world.",
+      "pairs": [
+        [
+          "Gate",
+          "tollgate"
+        ],
+        [
+          "Sign",
+          "detour-sign"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "toll-theme"
+      ]
+    },
+    {
+      "id": "set-worker-tool",
+      "relationshipLabel": "a worker and the tool of their trade",
+      "explanation": "A watchman carries a lantern the way a ferryman carries a pole — each tool is the signature instrument of a roadside or riverside trade.",
+      "pairs": [
+        [
+          "Watchman",
+          "lantern"
+        ],
+        [
+          "Ferryman",
+          "pole"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "folklore"
+      ]
+    },
+    {
+      "id": "set-moment-span",
+      "relationshipLabel": "earlier moment and later moment across one span",
+      "explanation": "Stop precedes cross, and question precedes answer — each pair marks the before and after of a single exchange.",
+      "pairs": [
+        [
+          "Stop",
+          "cross"
+        ],
+        [
+          "Question",
+          "answer"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "set-structure-feature",
+      "relationshipLabel": "a thing and a feature it simply has",
+      "explanation": "A goat has a hoof and a cart has a wheel — each the plain 'foot' a mover simply has, whatever kind of mover it is.",
+      "pairs": [
+        [
+          "Goat",
+          "hoof"
+        ],
+        [
+          "Cart",
+          "wheel"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "toll-theme",
+        "unexpected-pairing"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "Ferryman",
+      "definition": "Someone who carries people or goods across a river on a small boat"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "Gate",
+      "definition": "A hinged barrier that swings open or shut to let things through or keep them out."
+    },
+    {
+      "word": "tollgate",
+      "definition": "A barrier across a road that opens once you've paid to pass."
+    },
+    {
+      "word": "Sign",
+      "definition": "A board or marker that shows you information at a glance."
+    },
+    {
+      "word": "detour-sign",
+      "definition": "A marker telling drivers to take a different route around a blocked road."
+    },
+    {
+      "word": "Watchman",
+      "definition": "Someone who keeps guard, especially at night, watching for trouble."
+    },
+    {
+      "word": "lantern",
+      "definition": "A portable light with a case around the flame, carried to see in the dark."
+    },
+    {
+      "word": "Ferryman",
+      "definition": "Someone who rows or steers a boat to carry people across water."
+    },
+    {
+      "word": "pole",
+      "definition": "A long sturdy stick used to push a boat along or steady yourself."
+    },
+    {
+      "word": "Stop",
+      "definition": "To halt your movement, coming to a standstill before going on."
+    },
+    {
+      "word": "cross",
+      "definition": "To go from one side of something to the other."
+    },
+    {
+      "word": "Question",
+      "definition": "Something asked in order to get information or a decision."
+    },
+    {
+      "word": "answer",
+      "definition": "The response given to a question, settling what was asked."
+    },
+    {
+      "word": "Goat",
+      "definition": "A horned farm animal known for climbing and grazing almost anywhere."
+    },
+    {
+      "word": "hoof",
+      "definition": "The hard covering on the foot of an animal like a goat or horse."
+    },
+    {
+      "word": "Cart",
+      "definition": "A simple wheeled vehicle pulled or pushed to carry loads."
+    },
+    {
+      "word": "wheel",
+      "definition": "A round frame that turns to let something roll along the ground."
+    }
+  ],
+  "date": "2026-12-06"
+}

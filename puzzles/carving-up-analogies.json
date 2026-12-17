@@ -1,0 +1,160 @@
+{
+  "id": "asto-carving-up-analogies",
+  "title": "Carving Up Analogies",
+  "sets": [
+    {
+      "id": "set-taxonomic",
+      "relationshipLabel": "category and a specific kind within it",
+      "explanation": "Horseradish is a specific condiment and a parsnip is a specific root vegetable — each pair names the broad category then its familiar member.",
+      "pairs": [
+        [
+          "condiment",
+          "horseradish"
+        ],
+        [
+          "root vegetable",
+          "parsnip"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "food-category",
+        "roast-dinner"
+      ]
+    },
+    {
+      "id": "set-object-component",
+      "relationshipLabel": "whole and an inherent feature it has",
+      "explanation": "A turkey always carries a wishbone and a joint of meat always carries its fat cap — each whole possesses a structural feature it cannot be without.",
+      "pairs": [
+        [
+          "turkey",
+          "wishbone"
+        ],
+        [
+          "joint",
+          "fat cap"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "anatomy",
+        "butchery"
+      ]
+    },
+    {
+      "id": "set-before-after",
+      "relationshipLabel": "early and late moments across an independent span",
+      "explanation": "Seasoning opens the cooking process and resting closes it, just as carving opens the serving stage and plating closes it — each pair marks the first and last beat of its own separate arc, not points on one shared timeline.",
+      "pairs": [
+        [
+          "seasoning",
+          "resting"
+        ],
+        [
+          "carving",
+          "plating"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "sequence",
+        "meal-ritual"
+      ]
+    },
+    {
+      "id": "set-distinctive-nonpart",
+      "relationshipLabel": "thing and the one feature its composition can never allow",
+      "explanation": "A Yorkshire pudding is pure batter so it can never contain a bone, and bread sauce is a smooth sauce by definition so it can never have lumps — each pair names a feature ruled out by what the thing is made of, with no overlap between the two excluded features.",
+      "pairs": [
+        [
+          "Yorkshire pudding",
+          "bone"
+        ],
+        [
+          "bread sauce",
+          "lumps"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "texture",
+        "composition",
+        "false-possession"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "fat cap",
+      "definition": "the layer of fat sitting on top of a cut of meat"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "condiment",
+      "definition": "Something tangy or spicy you add to food to boost its flavor, like a sauce or relish."
+    },
+    {
+      "word": "horseradish",
+      "definition": "A sharp, spicy root that's grated into a fiery white sauce for roast beef."
+    },
+    {
+      "word": "root vegetable",
+      "definition": "Any vegetable that grows underground, like a potato or carrot."
+    },
+    {
+      "word": "parsnip",
+      "definition": "A pale, sweet root vegetable often roasted alongside a Sunday dinner."
+    },
+    {
+      "word": "turkey",
+      "definition": "A large bird roasted whole for big holiday meals."
+    },
+    {
+      "word": "wishbone",
+      "definition": "The forked bone from a bird's chest that two people snap for good luck."
+    },
+    {
+      "word": "joint",
+      "definition": "A big cut of meat, like beef or lamb, cooked whole for a roast dinner."
+    },
+    {
+      "word": "fat cap",
+      "definition": "The layer of fat sitting on top of a cut of meat, helping keep it juicy as it cooks."
+    },
+    {
+      "word": "seasoning",
+      "definition": "Salt, pepper, or herbs added to food before cooking to bring out its flavor."
+    },
+    {
+      "word": "resting",
+      "definition": "Letting cooked meat sit for a while before cutting it, so the juices settle."
+    },
+    {
+      "word": "carving",
+      "definition": "Slicing a cooked joint or bird into neat servings."
+    },
+    {
+      "word": "plating",
+      "definition": "Arranging the finished food nicely on a plate before it's served."
+    },
+    {
+      "word": "Yorkshire pudding",
+      "definition": "A puffy baked batter side dish, crisp outside and soft inside, served with roast dinners."
+    },
+    {
+      "word": "bone",
+      "definition": "The hard, rigid part inside meat that's left over once you've eaten the flesh."
+    },
+    {
+      "word": "bread sauce",
+      "definition": "A smooth, creamy sauce made from milk and breadcrumbs, often served with turkey."
+    },
+    {
+      "word": "lumps",
+      "definition": "Little clumps or bits that break up what should be a smooth texture."
+    }
+  ],
+  "date": "2026-12-08"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "asto-auto-2026-10-13t14-12-23-811z-morning-2026-10-13-2",
+  "title": "The Pickling Shed",
+  "sets": [
+    {
+      "id": "set-vessel-contents",
+      "relationshipLabel": "a vessel and the kind of thing it is filled with",
+      "explanation": "A crock is the vessel built to hold cucumbers, just as a barrel is the vessel built to hold herring.",
+      "pairs": [
+        [
+          "crock",
+          "cucumber"
+        ],
+        [
+          "barrel",
+          "herring"
+        ]
+      ],
+      "difficulty": 1,
+      "baitTags": [
+        "kitchen-objects",
+        "containers"
+      ]
+    },
+    {
+      "id": "set-instrument-action",
+      "relationshipLabel": "tool and the action it exists to perform",
+      "explanation": "A weight stone exists to submerge, just as cheesecloth exists to strain — each tool is defined by the single task it performs.",
+      "pairs": [
+        [
+          "weight stone",
+          "submerge"
+        ],
+        [
+          "cheesecloth",
+          "strain"
+        ]
+      ],
+      "difficulty": 2,
+      "baitTags": [
+        "kitchen-objects",
+        "process-tools"
+      ]
+    },
+    {
+      "id": "set-plan",
+      "relationshipLabel": "written form of a thing and the thing itself",
+      "explanation": "A recipe is the written form that becomes kimchi, just as a formula is the written form that becomes brine.",
+      "pairs": [
+        [
+          "recipe",
+          "kimchi"
+        ],
+        [
+          "formula",
+          "brine"
+        ]
+      ],
+      "difficulty": 3,
+      "baitTags": [
+        "brine-vs-brining",
+        "written-instructions"
+      ]
+    },
+    {
+      "id": "set-prevention",
+      "relationshipLabel": "the thing that stops another thing",
+      "explanation": "Salt necessarily halts spoilage, just as vinegar's acidity necessarily halts bacteria — each is a cause that reliably prevents its effect.",
+      "pairs": [
+        [
+          "salt",
+          "spoilage"
+        ],
+        [
+          "vinegar",
+          "bacteria"
+        ]
+      ],
+      "difficulty": 4,
+      "baitTags": [
+        "salt-and-brine",
+        "preservation-ingredients"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "word": "weight stone",
+      "definition": "a clean heavy stone used to hold food down inside a container"
+    }
+  ],
+  "definitions": [
+    {
+      "word": "crock",
+      "definition": "A sturdy clay jar people use for pickling and storing food."
+    },
+    {
+      "word": "cucumber",
+      "definition": "A crisp green garden vegetable often turned into pickles."
+    },
+    {
+      "word": "barrel",
+      "definition": "A large round wooden or metal container for storing liquids or food."
+    },
+    {
+      "word": "herring",
+      "definition": "A small oily fish often salted, smoked, or pickled."
+    },
+    {
+      "word": "weight stone",
+      "definition": "A heavy stone placed on food to keep it pushed down under liquid."
+    },
+    {
+      "word": "submerge",
+      "definition": "To push something completely under the surface of a liquid."
+    },
+    {
+      "word": "cheesecloth",
+      "definition": "A loosely woven cloth used to strain liquids or wrap food."
+    },
+    {
+      "word": "strain",
+      "definition": "To separate liquid from solids by passing it through something fine."
+    },
+    {
+      "word": "recipe",
+      "definition": "A set of written instructions for turning ingredients into a dish."
+    },
+    {
+      "word": "kimchi",
+      "definition": "A spicy fermented cabbage dish from Korea."
+    },
+    {
+      "word": "formula",
+      "definition": "A written set of exact proportions used to make a mixture."
+    },
+    {
+      "word": "brine",
+      "definition": "A strong mix of salt and water used for pickling or preserving."
+    },
+    {
+      "word": "salt",
+      "definition": "A mineral seasoning that draws out moisture and helps food keep."
+    },
+    {
+      "word": "spoilage",
+      "definition": "The rotting or decay that ruins food over time."
+    },
+    {
+      "word": "vinegar",
+      "definition": "A sour acidic liquid made from fermented alcohol, used in pickling."
+    },
+    {
+      "word": "bacteria",
+      "definition": "Tiny living organisms that can multiply in food and cause it to spoil."
+    }
+  ],
+  "date": "2027-01-07"
+}
