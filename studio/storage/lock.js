@@ -38,10 +38,11 @@ export function acquireLock(runDir, { pid = process.pid } = {}) {
   } catch (error) {
     if (error.code !== 'EEXIST') throw error;
     const holder = readHolderPid(lockPath);
-    if (holder !== null && isProcessAlive(holder)) {
+    if (holder === null || isProcessAlive(holder)) {
       throw new LockHeldError(lockPath, holder);
     }
-    // Stale (dead holder or unreadable lock file): steal it.
+    // Only a known dead holder can be reclaimed. An empty file may be a live
+    // writer between exclusive creation and writing its PID; fail closed.
     unlinkSync(lockPath);
     tryCreate(lockPath, pid);
   }

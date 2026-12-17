@@ -142,22 +142,17 @@ export function createApi({
 
   /** Stage 09's glossary for an attempt, or null — shared by save and publish. */
   const glossaryOf = (runId, attemptId) => {
-    try {
-      const gloss = store.readStageArtifact(runId, attemptId, '09-glossary-author', 'output.json');
-      return Array.isArray(gloss?.glossary) && gloss.glossary.length > 0 ? gloss.glossary : null;
-    } catch {
-      return null; // pre-D-18 runs have no glossary stage
-    }
+    if (!store.hasStageArtifact(runId, attemptId, '09-glossary-author', 'output.json')) return null;
+    const output = store.readStageArtifact(runId, attemptId, '09-glossary-author', 'output.json');
+    if (!Array.isArray(output?.glossary)) throw new Error('invalid saved glossary');
+    return output.glossary;
   };
 
-  /** Stage 10's definitions for an attempt, or null — Learning Mode (D-33). */
   const definitionsOf = (runId, attemptId) => {
-    try {
-      const output = store.readStageArtifact(runId, attemptId, '10-definitions-author', 'output.json');
-      return Array.isArray(output?.definitions) && output.definitions.length > 0 ? output.definitions : null;
-    } catch {
-      return null; // pre-D-33 runs have no definitions stage
-    }
+    if (!store.hasStageArtifact(runId, attemptId, '10-definitions-author', 'output.json')) return null;
+    const output = store.readStageArtifact(runId, attemptId, '10-definitions-author', 'output.json');
+    if (!Array.isArray(output?.definitions)) throw new Error('invalid saved definitions');
+    return output.definitions;
   };
 
   // --- reads ---
@@ -749,12 +744,16 @@ export function createApi({
   }
 
   function publishRun(runId, body) {
+    return store.withRunTransaction(runId, locked => publishRunLocked(runId, body, locked));
+  }
+
+  function publishRunLocked(runId, body, runStore) {
     if (!isPlainObject(body)) return bad('body must be an object');
     for (const key of Object.keys(body)) {
       if (key !== 'slug' && key !== 'acknowledgeUnapplied') return bad(`unknown field: ${key}`);
     }
 
-    const manifest = store.readManifest(runId);
+    const manifest = runStore.readManifest(runId);
     if (manifest.status !== 'approved') {
       return conflict(
         `only an approved run can be published — run ${runId} is ${manifest.status}`,
@@ -823,7 +822,7 @@ export function createApi({
 
     // A republish is this run reclaiming its own file. Another run claiming an
     // occupied slug is a collision, and the store refuses it.
-    const replace = store
+    const replace = runStore
       .readDecisions(runId)
       .some((event) => event.type === 'publish' && event.publishedAs === `${slug}.json`);
 
@@ -844,7 +843,7 @@ export function createApi({
         : { status: 409, body: refusal };
     }
 
-    store.appendDecision(runId, {
+    runStore.appendDecision(runId, {
       type: 'publish',
       attemptId: manifest.currentAttemptId,
       boardId: published.originalId,

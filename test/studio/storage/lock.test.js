@@ -3,7 +3,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -101,4 +101,8 @@ test('withLock releases even when the function throws', () => {
   } finally {
     rmSync(d, { recursive: true, force: true });
   }
+});
+
+test('an empty lock may be a live writer and is never stolen', () => {
+ const d=makeDir();try {writeFileSync(join(d,'.lock'),'');assert.throws(()=>acquireLock(d),LockHeldError);} finally {rmSync(d,{recursive:true,force:true});}
 });

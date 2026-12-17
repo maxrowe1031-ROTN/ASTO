@@ -476,3 +476,19 @@ test('rebuilding an unchanged manifest is a no-op — the tool can be run any ti
     assert.equal(readFileSync(join(rootDir, 'index.json'), 'utf8'), before);
   });
 });
+
+test('queued publication checks its deadline after validation immediately before writing', () => {
+ const d=tempDir();try {
+  const store=createPuzzleStore({rootDir:d});let checked=0;
+  assert.throws(()=>store.publishQueued({board:goodBoard(),slug:'late',guard:()=>{checked++;throw new Error('expired')}}),/expired/);
+  assert.equal(checked,1);assert.equal(store.has('late'),false);
+ } finally {rmSync(d,{recursive:true,force:true});}
+});
+test('a null public board fails closed instead of freeing its occupied date', () => {
+ const d=tempDir();try {
+  const store=createPuzzleStore({rootDir:d});writeFileSync(join(d,'broken.json'),'null');
+  assert.throws(()=>store.list(),/invalid public puzzle/);
+  assert.throws(()=>store.publishQueued({board:goodBoard(),slug:'new'}),/invalid public puzzle/);
+  assert.equal(store.has('new'),false);
+ } finally {rmSync(d,{recursive:true,force:true});}
+});

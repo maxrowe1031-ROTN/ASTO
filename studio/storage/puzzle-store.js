@@ -109,7 +109,7 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
     return latest !== null && latest >= today() ? nextDay(latest) : today();
   };
 
-  function publishUnlocked({ board, slug, replace = false }) {
+  function publishUnlocked({ board, slug, replace = false, guard = () => {} }) {
       if (typeof slug !== 'string' || !SLUG.test(slug)) {
         throw new PublishRefused(
           'bad-slug',
@@ -166,6 +166,7 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
       }
 
       mkdirSync(rootDir, { recursive: true });
+      guard(); // Last operation before the public write, after all validation.
       writeJsonAtomic(destination, published);
 
       // The board and the list that advertises it land together. Anything that
@@ -219,18 +220,21 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
     },
 
     // Allocate under the same lock as manual publication; never replace a board.
-    publishQueued({ board, slug }) {
+    publishQueued({ board, slug, guard }) {
       mkdirSync(rootDir, { recursive: true });
       return withLock(rootDir, () => {
         store.assertReadableCatalog();
-        return publishUnlocked({ board: { ...board, date: nextFreeDate() }, slug, replace: false });
+        return publishUnlocked({ board: { ...board, date: nextFreeDate() }, slug, replace: false, guard });
       });
     },
 
     assertReadableCatalog() {
       if (!existsSync(rootDir)) return;
       for (const filename of readdirSync(rootDir)) {
-        if (filename.endsWith('.json') && !RESERVED.has(filename)) readBoard(filename.slice(0, -5));
+        if (filename.endsWith('.json') && !RESERVED.has(filename)) {
+          const board = readBoard(filename.slice(0, -5));
+          if (!board || !validatePuzzle(board).ok) throw new Error(`invalid public puzzle: ${filename}`);
+        }
       }
     },
 
@@ -271,19 +275,18 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
 
     read: (slug) => readBoard(slug),
 
-    /** Every published board, by slug. Unreadable files are skipped, not thrown. */
+    /** Every published board, by slug. Corruption fails closed to preserve the queue. */
     list() {
       if (!existsSync(rootDir)) return [];
       const entries = [];
       for (const filename of readdirSync(rootDir).sort()) {
         if (!filename.endsWith('.json') || RESERVED.has(filename)) continue;
         const slug = filename.slice(0, -'.json'.length);
-        try {
-          const board = readBoard(slug);
-          entries.push({ slug, filename, id: board.id, title: board.title, date: board.date });
-        } catch {
-          continue;
+        const board = readBoard(slug);
+        if (!board || typeof board !== 'object' || !validatePuzzle(board).ok) {
+          throw new Error(`invalid public puzzle: ${filename}`);
         }
+        entries.push({ slug, filename, id: board.id, title: board.title, date: board.date });
       }
       return entries;
     },

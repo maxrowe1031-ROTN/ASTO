@@ -1719,7 +1719,7 @@ test('GET /api/schedule reports the queue the way check-schedule does, plus the 
   const { api, cleanup } = setup(undefined, { puzzles, clock: () => `${TODAY}T18:00:00.000Z` });
   try {
     const { writeFileSync } = await import('node:fs');
-    const board = (slug, date) => ({ id: `asto-${slug}`, title: slug, ...(date ? { date } : {}) });
+    const board = (slug, date) => ({ ...BOARD, id: `asto-${slug}`, title: slug, ...(date ? { date } : {}) });
     writeFileSync(join(puzzlesDir, 'today.json'), JSON.stringify(board('today', TODAY)));
     writeFileSync(join(puzzlesDir, 'next.json'), JSON.stringify(board('next', '2026-09-09')));
     writeFileSync(join(puzzlesDir, 'later.json'), JSON.stringify(board('later', '2026-09-11')));

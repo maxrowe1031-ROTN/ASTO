@@ -21,7 +21,7 @@ import {
 import { join } from 'node:path';
 
 import { writeJsonAtomic, writeTextAtomic } from './atomic-write.js';
-import { withLock } from './lock.js';
+import { withLock, acquireLock } from './lock.js';
 import { isValidStageId, stagesFrom } from '../stage-registry.js';
 import {
   MANIFEST_SCHEMA_VERSION,
@@ -31,8 +31,11 @@ import {
   validateManifest,
 } from '../schemas.js';
 
-export function createRunStore({ rootDir, clock = () => new Date().toISOString() }) {
+export function createRunStore(options) { return buildRunStore(options); }
+
+function buildRunStore({ rootDir, clock = () => new Date().toISOString(), lockedRun = null }) {
   const runDir = (runId) => join(rootDir, runId);
+  const mutate = (runId, fn) => lockedRun === runId ? fn() : withLock(runDir(runId), fn);
   const attemptDir = (runId, attemptId) => join(runDir(runId), 'attempts', attemptId);
   const attemptPath = (runId, attemptId) => join(attemptDir(runId, attemptId), 'attempt.json');
   const manifestPath = (runId) => join(runDir(runId), 'manifest.json');
@@ -93,7 +96,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
   // writes decisions and feedback, so these logs have two writers.
   const appendEvent = (runId, file, event) => {
     const stamped = { ...event, at: clock() };
-    return withLock(runDir(runId), () => {
+    return mutate(runId, () => {
       appendFileSync(join(runDir(runId), file), `${JSON.stringify(stamped)}\n`);
       return stamped;
     });
@@ -109,6 +112,25 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
   };
 
   return {
+    async withRunTransaction(runId, fn) {
+      if (lockedRun === runId) return fn(buildRunStore({ rootDir, clock, lockedRun }));
+      const release = acquireLock(runDir(runId));
+      try { return await fn(buildRunStore({ rootDir, clock, lockedRun: runId })); }
+      finally { release(); }
+    },
+
+    recordAutomaticPublication(runId, attemptId, event) {
+      if (lockedRun !== runId) throw new Error('automatic publication requires a run transaction');
+      return mutate(runId, () => {
+        const manifest = readManifest(runId);
+        if (!['failed', 'awaiting-review', 'approved'].includes(manifest.status) || readAttempt(runId, attemptId).status !== 'complete') {
+          throw new Error('run is not eligible for automatic publication');
+        }
+        appendEvent(runId, 'decisions.jsonl', event);
+        writeManifest(runId, { ...manifest, currentAttemptId: attemptId, status: 'approved' });
+      });
+    },
+
     createRun({ slug, theme = null, brief = {} }) {
       const stamp = clock().replace(/:/g, '-');
       const runId = `${stamp}-${slug}`;
@@ -139,35 +161,8 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
 
     readManifest,
 
-    // Explicit editorial selection; never rewrites completed attempt artifacts.
-    selectCompletedAttempt(runId, attemptId) {
-      return withLock(runDir(runId), () => {
-        const manifest = readManifest(runId);
-        if (!['failed', 'awaiting-review'].includes(manifest.status)) {
-          throw new Error('only inactive, undecided runs can select a completed attempt');
-        }
-        if (readAttempt(runId, attemptId).status !== 'complete') {
-          throw new Error('only a complete attempt can be selected');
-        }
-        writeManifest(runId, { ...manifest, currentAttemptId: attemptId, status: 'awaiting-review' });
-      });
-    },
-
-    reopenUnpublishedAutoApproval(runId) {
-      withLock(runDir(runId), () => {
-        const manifest = readManifest(runId);
-        const events = readJsonl(runId, 'decisions.jsonl');
-        if (manifest.status !== 'approved' || events.some(e => e.type === 'publish') ||
-            !events.some(e => e.type === 'auto-approval-authority')) {
-          throw new Error('only an unpublished automatic approval may be reopened');
-        }
-        writeManifest(runId, { ...manifest, status: 'awaiting-review' });
-      });
-      appendEvent(runId, 'decisions.jsonl', { type: 'auto-approval-reopened', reason: 'publication did not complete' });
-    },
-
     updateStatus(runId, to) {
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const manifest = readManifest(runId);
         if (!canTransition(manifest.status, to)) {
           throw new Error(`illegal run status transition: ${manifest.status} → ${to}`);
@@ -180,7 +175,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
       if (!isValidStageId(startingStage)) {
         throw new Error(`unknown stage id: ${startingStage}`);
       }
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const manifest = readManifest(runId);
         if (manifest.currentAttemptId !== null) {
           const current = readAttempt(runId, manifest.currentAttemptId);
@@ -218,7 +213,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
       if (status !== 'complete' && status !== 'failed') {
         throw new Error(`completeAttempt status must be complete or failed, got ${status}`);
       }
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const attempt = readAttempt(runId, attemptId);
         if (attempt.status !== 'running') {
           throw new Error(`attempt ${attemptId} is already ${attempt.status}`);
@@ -231,7 +226,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
 
     writeStageArtifact(runId, attemptId, stageId, filename, value) {
       if (!isValidStageId(stageId)) throw new Error(`unknown stage id: ${stageId}`);
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         assertMutable(readAttempt(runId, attemptId));
         const stageDir = join(attemptDir(runId, attemptId), 'stages', stageId);
         mkdirSync(stageDir, { recursive: true });
@@ -243,7 +238,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
     // reviewer reads the prompt the model actually saw.
     writeStageText(runId, attemptId, stageId, filename, text) {
       if (!isValidStageId(stageId)) throw new Error(`unknown stage id: ${stageId}`);
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         assertMutable(readAttempt(runId, attemptId));
         const stageDir = join(attemptDir(runId, attemptId), 'stages', stageId);
         mkdirSync(stageDir, { recursive: true });
@@ -265,7 +260,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
     // Attempt-level documents: board.json, blackboard.json, failure.json,
     // revision.json, parent-attempt.json. Same immutability rule as stages.
     writeAttemptArtifact(runId, attemptId, filename, value) {
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         assertMutable(readAttempt(runId, attemptId));
         writeJsonAtomic(join(attemptDir(runId, attemptId), filename), value);
       });
@@ -287,7 +282,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
     // The Revision Proposer runs when Max rejects a board, so its brief has
     // nowhere honest to live inside the attempt and lives here instead.
     writeRunArtifact(runId, filename, value) {
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         readManifest(runId); // a run that does not exist cannot hold artifacts
         writeJsonAtomic(join(runDir(runId), filename), value);
       });
@@ -311,7 +306,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
 
     recordStageStatus(runId, attemptId, stageId, status) {
       if (!isValidStageId(stageId)) throw new Error(`unknown stage id: ${stageId}`);
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const attempt = readAttempt(runId, attemptId);
         assertMutable(attempt);
         writeAttempt(runId, {
@@ -327,7 +322,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
     // cost is only interpretable beside the rates that priced it and the
     // effort levels that produced it.
     recordUsage(runId, attemptId, { usage, pricingVersion, effortProfile }) {
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const attempt = readAttempt(runId, attemptId);
         assertMutable(attempt);
         writeAttempt(runId, { ...attempt, usage, pricingVersion, effortProfile });
@@ -346,7 +341,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
         const stageDir = join(stagesDir, stage.id);
         if (!existsSync(stageDir)) return stage.id;
         if (isStageComplete(stageDir)) continue;
-        withLock(runDir(runId), () => {
+        mutate(runId, () => {
           let n = 1;
           while (existsSync(join(stagesDir, `${stage.id}.partial-${n}`))) n += 1;
           renameSync(stageDir, join(stagesDir, `${stage.id}.partial-${n}`));
@@ -358,7 +353,7 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
 
     recordResume(runId, attemptId, { reenteredAt }) {
       if (!isValidStageId(reenteredAt)) throw new Error(`unknown stage id: ${reenteredAt}`);
-      return withLock(runDir(runId), () => {
+      return mutate(runId, () => {
         const attempt = readAttempt(runId, attemptId);
         assertMutable(attempt);
         writeAttempt(runId, {

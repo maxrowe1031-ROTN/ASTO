@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { createRunStore } from '../../studio/storage/run-store.js';
 import { createPuzzleStore } from '../../studio/storage/puzzle-store.js';
 import { autoPublish } from '../../studio/auto-publish.js';
+import { createApi } from '../../studio/review/api.js';
 import { deriveWords } from '../../src/engine/arrangements.js';
 const board = JSON.parse(readFileSync(new URL('../../puzzles/first-light.json', import.meta.url)));
 board.definitions = deriveWords(board.sets).map(word => ({ word, definition: 'A word used in this test board.' }));
@@ -76,7 +77,7 @@ test('morning publication rejects stale dates and exact cutoff, permits eligible
 test('corrupt saved glossary or catalog blocks before approval', async t => {
  for (const corrupt of ['glossary','catalog']) {
   const {store,puzzles,seed,root}=setup(t);const id=seed(corrupt);
-  const checked=corrupt==='glossary'?{...store,hasStageArtifact:()=>true,readStageArtifact:()=>{throw new Error('corrupt glossary')}}:store;
+  const checked=corrupt==='glossary'?{...store,withRunTransaction:(id,fn)=>store.withRunTransaction(id,locked=>fn({...locked,hasStageArtifact:()=>true,readStageArtifact:()=>{throw new Error('corrupt glossary')}}))}:store;
   if(corrupt==='catalog') {puzzles.publish({board,slug:'existing'});writeFileSync(join(root,'puzzles/existing.json'),'{');}
   const r=await autoPublish({store:checked,puzzles,apply:true,backlog:true});
   assert.equal(r[0].status,'blocked');assert.equal(store.readManifest(id).status,'awaiting-review');
@@ -95,9 +96,34 @@ test('overlapping automatic publication never overwrites or duplicates a run', a
  const results=await Promise.all([autoPublish({store,puzzles,apply:true,backlog:true}),autoPublish({store,puzzles,apply:true,backlog:true})]);
  assert.equal(results.flat().filter(r=>r.status==='published').length,1);assert.equal(puzzles.list().length,1);
 });
-test('a failed write reopens an automatic approval for repair', async t => {
+test('a failed write leaves the run unapproved and editable', async t => {
  const {store,puzzles,seed}=setup(t);const id=seed('write-fails');
  const failing={...puzzles,publishQueued:()=>{throw new Error('disk failure')}};
  const result=await autoPublish({store,puzzles:failing,apply:true,backlog:true});
  assert.equal(result[0].status,'blocked');assert.equal(store.readManifest(id).status,'awaiting-review');
+});
+
+test('label and explanation requests block automatic approval', async t => {
+ for(const action of ['change-label','change-explanation']) {
+  const {store,puzzles,seed}=setup(t);const id=seed(action);
+  store.appendFeedback(id,{schemaVersion:'1.0',id:'fb-1',attemptId:'0001',action,scope:{type:'set',setId:board.sets[0].id},tags:[],source:'review-studio',after:{[action==='change-label'?'label':'explanation']:'Requested replacement'}});
+  assert.equal((await autoPublish({store,puzzles,apply:true,backlog:true}))[0].status,'blocked');
+ }
+});
+test('manual publication and feedback cannot race an automatic run transaction',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('manual-overlap');store.updateStatus(id,'approved');
+ const automatic=autoPublish({store,puzzles,apply:true,backlog:true});
+ const manual=await createApi({store,puzzles}).handle({method:'POST',path:`/api/runs/${id}/publish`,body:{slug:'manual-name'}});
+ assert.notEqual(manual.status,200);assert.equal((await automatic)[0].status,'published');assert.equal(puzzles.list().length,1);
+});
+test('audit write failure is reported as published-unrecorded without approving or deleting',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('audit-failure');
+ const failing={...store,withRunTransaction:(id,fn)=>store.withRunTransaction(id,locked=>fn({...locked,recordAutomaticPublication:()=>{throw new Error('audit disk failure')}}))};
+ const result=await autoPublish({store:failing,puzzles,apply:true,backlog:true});
+ assert.equal(result[0].status,'published-unrecorded');assert.equal(puzzles.list().length,1);assert.equal(store.readManifest(id).status,'awaiting-review');
+});
+test('fallback skips a complete revision missing definitions',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('incomplete-defs');store.updateStatus(id,'revision-requested');store.updateStatus(id,'revising');
+ const second=store.createAttempt(id);store.writeAttemptArtifact(id,second,'board.json',board);store.completeAttempt(id,second,{status:'complete'});store.updateStatus(id,'failed');
+ const result=await autoPublish({store,puzzles,apply:true,backlog:true});assert.equal(result[0].status,'published');assert.equal(result[0].attemptId,'0001');
 });

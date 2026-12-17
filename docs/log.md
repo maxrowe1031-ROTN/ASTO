@@ -1,3 +1,9 @@
+Review round 2: Codex, requested gpt-6.3-astra, head b60e0d8870972b6a5e68ad4189d935971f06147a,
+do-not-approve; seal de5fc2f2b22651da039b0559e3f60091d58a5b61d0c1088834574e9676b77595.
+Further findings cover publication transactions, late editorial feedback, mixed CLI modes,
+post-write audit failures, strict reads and lock creation races. Fixes use one run lock,
+shared queue lock, strict artifact reads and a final storage-level deadline check.
+
 Review round 1: Codex, requested gpt-6.3-astra (same engine, independent context),
 head 496e824f0074b31b08d47fa3a2d43fb9cb985f3c, do-not-approve.
 Seal: f13b026f569d95d9afe64d739d051a5cf49a7255edc2974ef972aef44f735fce.
