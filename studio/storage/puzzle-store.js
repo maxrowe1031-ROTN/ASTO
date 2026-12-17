@@ -37,6 +37,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { writeJsonAtomic } from './atomic-write.js';
+import { withLock } from './lock.js';
 import { SLUG } from '../slug.js';
 import { validatePuzzle } from '../../src/source/validate-puzzle.js';
 import { checkBoard } from '../../src/engine/board-integrity.js';
@@ -108,25 +109,7 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
     return latest !== null && latest >= today() ? nextDay(latest) : today();
   };
 
-  const store = {
-    /** The day the next publish will land — read by the Studio's runway panel (D-35). */
-    nextFreeDate,
-
-    /**
-     * Publishes an approved board as game content.
-     *
-     * The board is copied with its `id` rewritten to the convention; nothing
-     * else about it is touched, because it already IS schema v1.0 — that is
-     * the whole reason no translation layer exists between the pipeline and
-     * the game.
-     *
-     * Throws PublishRefused, having written nothing, if the slug is malformed,
-     * the board fails the schema or the integrity sweep, or the destination is
-     * occupied and `replace` was not asked for.
-     *
-     * Returns { slug, filename, path, id, originalId, title }.
-     */
-    publish({ board, slug, replace = false }) {
+  function publishUnlocked({ board, slug, replace = false }) {
       if (typeof slug !== 'string' || !SLUG.test(slug)) {
         throw new PublishRefused(
           'bad-slug',
@@ -207,6 +190,48 @@ export function createPuzzleStore({ rootDir = PUZZLES_DIR, today = () => dateKey
         listedAt: manifest.puzzles.findIndex((entry) => entry.slug === slug),
         listedCount: manifest.puzzles.length,
       };
+      }
+
+  const store = {
+    /** The day the next publish will land — read by the Studio's runway panel (D-35). */
+    nextFreeDate,
+
+    /**
+     * Publishes an approved board as game content.
+     *
+     * The board is copied with its `id` rewritten to the convention; nothing
+     * else about it is touched, because it already IS schema v1.0 — that is
+     * the whole reason no translation layer exists between the pipeline and
+     * the game.
+     *
+     * Throws PublishRefused, having written nothing, if the slug is malformed,
+     * the board fails the schema or the integrity sweep, or the destination is
+     * occupied and `replace` was not asked for.
+     *
+     * Returns { slug, filename, path, id, originalId, title }.
+     */
+    publish(options) {
+      mkdirSync(rootDir, { recursive: true });
+      return withLock(rootDir, () => {
+        store.assertReadableCatalog();
+        return publishUnlocked(options);
+      });
+    },
+
+    // Allocate under the same lock as manual publication; never replace a board.
+    publishQueued({ board, slug }) {
+      mkdirSync(rootDir, { recursive: true });
+      return withLock(rootDir, () => {
+        store.assertReadableCatalog();
+        return publishUnlocked({ board: { ...board, date: nextFreeDate() }, slug, replace: false });
+      });
+    },
+
+    assertReadableCatalog() {
+      if (!existsSync(rootDir)) return;
+      for (const filename of readdirSync(rootDir)) {
+        if (filename.endsWith('.json') && !RESERVED.has(filename)) readBoard(filename.slice(0, -5));
+      }
     },
 
     has: (slug) => SLUG.test(slug ?? '') && existsSync(pathFor(slug)),

@@ -6,16 +6,16 @@ import { createRunStore } from '../studio/storage/run-store.js';
 import { createPuzzleStore } from '../studio/storage/puzzle-store.js';
 import { autoPublish } from '../studio/auto-publish.js';
 const args = process.argv.slice(2);
-const allowed = new Set(['--apply', '--root', '--run']);
+const allowed = new Set(['--apply', '--root', '--run', '--date', '--backlog']);
 const options = {};
 for (let i = 0; i < args.length; i++) {
   if (!allowed.has(args[i])) throw new Error(`unknown option: ${args[i]}`);
-  if (args[i] === '--apply') options.apply = true;
+  if (['--apply', '--backlog'].includes(args[i])) options[args[i].slice(2)] = true;
   else { const key = args[i].slice(2); if (!args[i + 1] || args[i + 1].startsWith('--')) throw new Error(`missing ${key}`); options[key] = args[++i]; }
 }
 const root = resolve(options.root ?? fileURLToPath(new URL('../', import.meta.url)));
 const store = createRunStore({ rootDir: resolve(root, 'studio/runs') });
 const puzzles = createPuzzleStore({ rootDir: resolve(root, 'puzzles') });
-const results = await autoPublish({ store, puzzles, apply: options.apply, ...(options.run ? { runIds: [options.run] } : {}) });
+const results = await autoPublish({ store, puzzles, apply: options.apply, backlog: options.backlog, scheduledDate: options.date, ...(options.run ? { runIds: [options.run] } : {}) });
 console.log(JSON.stringify(results, null, 2));
 if (results.some(r => r.status === 'blocked')) process.exitCode = 1;

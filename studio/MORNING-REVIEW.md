@@ -13,10 +13,10 @@ not catch-up generation. The live site reveals one queued puzzle per calendar da
 Keep the existing two-candidate paid generation cap and daily 06:30 schedule.
 
 Use `node tools/auto-publish.js` to preview eligible saved runs. Use
-`node tools/auto-publish.js --apply --run RUN_ID` to publish each eligible morning
-slot. Omit `--run` only for an explicitly requested backlog release. The command
+`node tools/auto-publish.js --apply --date YYYY-MM-DD --run RUN_ID` to publish each eligible morning
+slot. Use `--apply --backlog` (without `--run`) only for an explicitly requested backlog release. The command
 uses saved hand edits, glossary and definitions through the existing publishing API,
-records approval and publication, and assigns the next free release day. It skips
+checks editorial requests and complete definitions before approval, records publication, and assigns the next free release day. It skips
 already published runs. If a revision failed, it may select the latest complete,
 valid original; failed and partial artifacts remain intact. Unapplied editorial
 requests still block publication. Do not generate replacements to bypass a failure.

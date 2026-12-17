@@ -153,6 +153,19 @@ export function createRunStore({ rootDir, clock = () => new Date().toISOString()
       });
     },
 
+    reopenUnpublishedAutoApproval(runId) {
+      withLock(runDir(runId), () => {
+        const manifest = readManifest(runId);
+        const events = readJsonl(runId, 'decisions.jsonl');
+        if (manifest.status !== 'approved' || events.some(e => e.type === 'publish') ||
+            !events.some(e => e.type === 'auto-approval-authority')) {
+          throw new Error('only an unpublished automatic approval may be reopened');
+        }
+        writeManifest(runId, { ...manifest, status: 'awaiting-review' });
+      });
+      appendEvent(runId, 'decisions.jsonl', { type: 'auto-approval-reopened', reason: 'publication did not complete' });
+    },
+
     updateStatus(runId, to) {
       return withLock(runDir(runId), () => {
         const manifest = readManifest(runId);

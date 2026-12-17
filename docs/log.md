@@ -1,3 +1,9 @@
+Review round 1: Codex, requested gpt-6.3-astra (same engine, independent context),
+head 496e824f0074b31b08d47fa3a2d43fb9cb985f3c, do-not-approve.
+Seal: f13b026f569d95d9afe64d739d051a5cf49a7255edc2974ef972aef44f735fce.
+Findings R1-F1 through R1-F8 require hardening; R1-F9 requires the review criteria
+to include Max's current site-publication and standing email authorization.
+
 ## 2026-12-17 — Automatic daily publication
 
 Max explicitly authorized releasing the saved backlog and publishing future daily
