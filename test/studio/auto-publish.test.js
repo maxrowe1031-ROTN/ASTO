@@ -127,3 +127,47 @@ test('fallback skips a complete revision missing definitions',async t=>{
  const second=store.createAttempt(id);store.writeAttemptArtifact(id,second,'board.json',board);store.completeAttempt(id,second,{status:'complete'});store.updateStatus(id,'failed');
  const result=await autoPublish({store,puzzles,apply:true,backlog:true});assert.equal(result[0].status,'published');assert.equal(result[0].attemptId,'0001');
 });
+
+test('explicit set rejection and failed manual revision hold the original',async t=>{
+ for(const reason of ['reject','manual']) {
+  const {store,puzzles,seed}=setup(t);const id=seed(reason);
+  if(reason==='reject') store.appendFeedback(id,{schemaVersion:'1.0',id:'fb-1',attemptId:'0001',action:'reject-set',scope:{type:'set',setId:board.sets[0].id},tags:[],source:'review-studio'});
+  else {
+   store.updateStatus(id,'revision-requested');store.updateStatus(id,'revising');const child=store.createAttempt(id);store.completeAttempt(id,child,{status:'failed'});store.updateStatus(id,'failed');
+   store.appendDecision(id,{type:'revision-requested',attemptId:child,parentAttemptId:'0001',notes:'Replace the set'});
+  }
+  assert.equal((await autoPublish({store,puzzles,apply:true,backlog:true}))[0].status,'blocked');assert.equal(puzzles.list().length,0);
+ }
+});
+test('an applied wording request publishes the saved edit; a null edit is held',async t=>{
+ for(const corrupt of [false,true]) {
+  const {store,puzzles,seed}=setup(t);const id=seed(corrupt?'null-edit':'applied-edit');
+  const edited=structuredClone(board);edited.sets[0].explanation='A revised explanation.';
+  store.appendFeedback(id,{schemaVersion:'1.0',id:'fb-1',attemptId:'0001',action:'change-explanation',scope:{type:'set',setId:board.sets[0].id},tags:[],source:'review-studio',after:{explanation:edited.sets[0].explanation}});
+  store.writeRunArtifact(id,'edited-board-0001.json',corrupt?null:{attemptId:'0001',board:edited});
+  const result=await autoPublish({store,puzzles,apply:true,backlog:true});
+  assert.equal(result[0].status,corrupt?'blocked':'published');
+  if(!corrupt) assert.equal(puzzles.read(result[0].slug).sets[0].explanation,edited.sets[0].explanation);
+ }
+});
+test('Studio republish reuses automatic filename and cannot duplicate it',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('republish');await autoPublish({store,puzzles,apply:true,backlog:true});
+ const api=createApi({store,puzzles});const result=await api.handle({method:'POST',path:`/api/runs/${id}/publish`,body:{}});
+ assert.equal(result.status,200);assert.equal(puzzles.list().length,1);
+ const renamed=await api.handle({method:'POST',path:`/api/runs/${id}/publish`,body:{slug:'another-name'}});
+ assert.equal(renamed.status,409);assert.equal(puzzles.list().length,1);
+});
+test('pending audit recovery blocks manual duplicate and expired repeat is already-published',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('morning-2026-12-17-1');store.updateStatus(id,'approved');
+ const failing={...store,withRunTransaction:(id,fn)=>store.withRunTransaction(id,locked=>fn({...locked,recordAutomaticPublication:()=>{throw new Error('audit failed')}}))};
+ assert.equal((await autoPublish({store:failing,puzzles,apply:true,backlog:true}))[0].status,'published-unrecorded');
+ assert.equal((await createApi({store,puzzles}).handle({method:'POST',path:`/api/runs/${id}/publish`,body:{slug:'duplicate'}})).status,409);
+ assert.equal(puzzles.list().length,1);
+ const other=setup(t);other.seed('morning-2026-12-17-1');await autoPublish({...other,apply:true,backlog:true});
+ assert.equal((await autoPublish({...other,apply:true,scheduledDate:'2026-12-17',now:()=>new Date('2026-12-17T20:00:00Z')}))[0].status,'already-published');
+});
+test('fallback skips a structurally malformed complete board before glossary merging',async t=>{
+ const {store,puzzles,seed}=setup(t);const id=seed('null-sets');store.updateStatus(id,'revision-requested');store.updateStatus(id,'revising');
+ const bad=store.createAttempt(id);store.writeAttemptArtifact(id,bad,'board.json',{...board,sets:null});store.completeAttempt(id,bad,{status:'complete'});store.updateStatus(id,'failed');
+ const result=await autoPublish({store,puzzles,apply:true,backlog:true});assert.equal(result[0].status,'published');assert.equal(result[0].attemptId,'0001');
+});

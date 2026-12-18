@@ -716,6 +716,14 @@ export function createApi({
       };
     }
 
+    // Advisory, not a refusal: the definition's word left the board, and Max
+    // should learn that now rather than from the publish record.
+    const dropped = [
+      ...mergeGlossary(board, glossaryOf(runId, attemptId)).dropped,
+      ...mergeDefinitions(board, definitionsOf(runId, attemptId)).dropped,
+    ];
+
+
     store.writeRunArtifact(runId, editedBoardFile(attemptId), {
       attemptId,
       at: clock(),
@@ -728,12 +736,6 @@ export function createApi({
     });
     for (const event of events) store.appendFeedback(runId, event);
 
-    // Advisory, not a refusal: the definition's word left the board, and Max
-    // should learn that now rather than from the publish record.
-    const dropped = [
-      ...mergeGlossary(board, glossaryOf(runId, attemptId)).dropped,
-      ...mergeDefinitions(board, definitionsOf(runId, attemptId)).dropped,
-    ];
 
     return ok({
       changed: diff.length,
@@ -766,6 +768,10 @@ export function createApi({
     const editedEnvelope = store.hasRunArtifact(runId, editedBoardFile(manifest.currentAttemptId))
       ? store.readRunArtifact(runId, editedBoardFile(manifest.currentAttemptId))
       : null;
+    if (store.hasRunArtifact(runId, editedBoardFile(manifest.currentAttemptId)) &&
+        (!editedEnvelope || !validatePuzzle(editedEnvelope.board).ok)) {
+      return conflict('saved hand edit is invalid; refusing to publish the original');
+    }
     const generated = currentBoard(runId);
     let board = editedEnvelope ? editedEnvelope.board : generated;
     if (!board) return conflict(`run ${runId} has no board to publish`);
@@ -818,7 +824,14 @@ export function createApi({
     // `beach-retry` records that the first beach run truncated — and baking
     // that into a puzzle id would make the game's content remember the
     // Studio's accidents. `asto-first-light` is the precedent to join.
-    const slug = body.slug ?? slugify(board.title) ?? slugOfRun(runId);
+    const prior = runStore.readDecisions(runId).filter(e => e.type === 'publish').at(-1);
+    const priorSlug = prior?.publishedAs?.replace(/\.json$/, '');
+    if (priorSlug && body.slug && body.slug !== priorSlug) return conflict('republish must reuse this run’s existing filename');
+    if (!prior && runStore.hasRunArtifact(runId, 'publication-intent.json') &&
+        runStore.readRunArtifact(runId, 'publication-intent.json').state === 'pending') {
+      return conflict('an interrupted publication needs reconciliation before publishing again');
+    }
+    const slug = priorSlug ?? body.slug ?? slugify(board.title) ?? slugOfRun(runId);
 
     // A republish is this run reclaiming its own file. Another run claiming an
     // occupied slug is a collision, and the store refuses it.
@@ -827,9 +840,11 @@ export function createApi({
       .some((event) => event.type === 'publish' && event.publishedAs === `${slug}.json`);
 
     let published;
+    runStore.writeRunArtifact(runId, 'publication-intent.json', { state: 'pending', slug, attemptId: manifest.currentAttemptId });
     try {
       published = puzzles.publish({ board, slug, replace });
     } catch (error) {
+      if (!puzzles.has(slug)) runStore.writeRunArtifact(runId, 'publication-intent.json', { state: 'failed', slug });
       if (!(error instanceof PublishRefused)) throw error;
       // A malformed slug is a bad request; everything else is a conflict with
       // the state of the board or of the puzzles directory.

@@ -19,7 +19,10 @@ uses saved hand edits, glossary and definitions through the existing publishing 
 checks editorial requests and complete definitions before approval, records publication, and assigns the next free release day. It skips
 already published runs. If a revision failed, it may select the latest complete,
 valid original; failed and partial artifacts remain intact. Unapplied editorial
-requests still block publication. Do not generate replacements to bypass a failure.
+requests and failed manual revisions still block publication. Publication holds a run
+lock and a queue lock; a saved publication intent prevents duplicates after interruption.
+A `published-unrecorded` result means a file landed but its audit record needs repair;
+do not publish it again under another name. Studio republish reuses the existing name. Do not generate replacements to bypass a failure.
 
 Publication writes local puzzle files; delivery requires a separate checked release:
 - Inspect the exact files in the command report and current git state.

@@ -1,3 +1,20 @@
+## 2026-12-17 — Publication transaction verification
+
+Independent review round 3 was invalidated by the launcher (reported packet-boundary
+violation), so it is neither an approval nor a rejection. Requested reviewer:
+Codex gpt-6.3-astra, head f6788b12097179bdce4341f4fe5d8160e26f9af2.
+Seal: 1c57d29320070361e99839992312967eda67ebe609adf61fdb92ec82ccb2ddef.
+No fourth review round was started. Its diagnostic cases were treated as bug reports:
+set rejection/manual revision holds, applied wording edits, null hand-edit artifacts,
+post-write audit recovery, stable Studio republish names and serialized stale-lock
+recovery have explicit fixes and regression coverage. Publication intent prevents
+manual/automatic duplicates after audit failure. Optional artifact checks distinguish
+missing files from access errors; saving edits checks stage readability before writing.
+Final local review: approved for the user-authorized release. All 1,910 tests pass;
+all public boards validate and the calendar has 63 consecutive days from December 17.
+Independent approval is not claimed. Scheduler ID, ACTIVE state, recipient and daily
+06:30 recurrence were read back after update; future executions remain unobserved.
+
 Review round 2: Codex, requested gpt-6.3-astra, head b60e0d8870972b6a5e68ad4189d935971f06147a,
 do-not-approve; seal de5fc2f2b22651da039b0559e3f60091d58a5b61d0c1088834574e9676b77595.
 Further findings cover publication transactions, late editorial feedback, mixed CLI modes,

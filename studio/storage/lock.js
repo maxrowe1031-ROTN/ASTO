@@ -7,6 +7,7 @@
 
 import { closeSync, openSync, readFileSync, unlinkSync, writeSync } from 'node:fs';
 import { join } from 'node:path';
+import { randomUUID } from 'node:crypto';
 
 export class LockHeldError extends Error {
   constructor(lockPath, holderPid) {
@@ -25,26 +26,35 @@ const isProcessAlive = (pid) => {
   }
 };
 
-const tryCreate = (lockPath, pid) => {
+const tryCreate = (lockPath, pid, token) => {
   const fd = openSync(lockPath, 'wx');
-  writeSync(fd, `${JSON.stringify({ pid, acquiredAt: new Date().toISOString() }, null, 2)}\n`);
+  writeSync(fd, `${JSON.stringify({ pid, token, acquiredAt: new Date().toISOString() }, null, 2)}\n`);
   closeSync(fd);
 };
 
 export function acquireLock(runDir, { pid = process.pid } = {}) {
   const lockPath = join(runDir, '.lock');
+  const token = randomUUID();
   try {
-    tryCreate(lockPath, pid);
+    tryCreate(lockPath, pid, token);
   } catch (error) {
     if (error.code !== 'EEXIST') throw error;
     const holder = readHolderPid(lockPath);
     if (holder === null || isProcessAlive(holder)) {
       throw new LockHeldError(lockPath, holder);
     }
-    // Only a known dead holder can be reclaimed. An empty file may be a live
-    // writer between exclusive creation and writing its PID; fail closed.
-    unlinkSync(lockPath);
-    tryCreate(lockPath, pid);
+    // Serialize stale recovery and re-read the owner inside that mutex.
+    // An abandoned recovery mutex fails closed and needs manual inspection.
+    const recoveryPath = join(runDir, '.lock-recovery');
+    let recovery;
+    try { recovery = openSync(recoveryPath, 'wx'); }
+    catch { throw new LockHeldError(recoveryPath, null); }
+    try {
+      const current = readHolderPid(lockPath);
+      if (current === null || isProcessAlive(current)) throw new LockHeldError(lockPath, current);
+      unlinkSync(lockPath);
+      tryCreate(lockPath, pid, token);
+    } finally { closeSync(recovery); unlinkSync(recoveryPath); }
   }
 
   let released = false;
@@ -52,7 +62,8 @@ export function acquireLock(runDir, { pid = process.pid } = {}) {
     if (released) return;
     released = true;
     try {
-      unlinkSync(lockPath);
+      const owner = JSON.parse(readFileSync(lockPath, 'utf8'));
+      if (owner.token === token) unlinkSync(lockPath);
     } catch {
       // Already gone — releasing an absent lock is not an error.
     }

@@ -36,6 +36,10 @@ export function createRunStore(options) { return buildRunStore(options); }
 function buildRunStore({ rootDir, clock = () => new Date().toISOString(), lockedRun = null }) {
   const runDir = (runId) => join(rootDir, runId);
   const mutate = (runId, fn) => lockedRun === runId ? fn() : withLock(runDir(runId), fn);
+  const existsStrict = path => {
+    try { statSync(path); return true; }
+    catch (error) { if (error.code === 'ENOENT') return false; throw error; }
+  };
   const attemptDir = (runId, attemptId) => join(runDir(runId), 'attempts', attemptId);
   const attemptPath = (runId, attemptId) => join(attemptDir(runId, attemptId), 'attempt.json');
   const manifestPath = (runId) => join(runDir(runId), 'manifest.json');
@@ -254,7 +258,7 @@ function buildRunStore({ rootDir, clock = () => new Date().toISOString(), locked
     },
 
     hasStageArtifact(runId, attemptId, stageId, filename) {
-      return existsSync(join(attemptDir(runId, attemptId), 'stages', stageId, filename));
+      return existsStrict(join(attemptDir(runId, attemptId), 'stages', stageId, filename));
     },
 
     // Attempt-level documents: board.json, blackboard.json, failure.json,
@@ -293,7 +297,7 @@ function buildRunStore({ rootDir, clock = () => new Date().toISOString(), locked
     },
 
     hasRunArtifact(runId, filename) {
-      return existsSync(join(runDir(runId), filename));
+      return existsStrict(join(runDir(runId), filename));
     },
 
     listAttempts(runId) {
