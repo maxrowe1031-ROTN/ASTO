@@ -12,8 +12,9 @@ The public website consumes the dated queue independently of any running compute
    `automation-state`. Keep the key unchanged; losing it makes those snapshots
    unreadable. Local originals are preserved separately on Max's Mac.
 3. Pages must use **GitHub Actions** as its build source, keeping www.playasto.com.
-4. After a successful nonpaid workflow deployment and secret setup, pause the old
-   Mac heartbeat. Only one daily generator may be active.
+4. After a successful nonpaid workflow deployment, pause the old Mac heartbeat
+   before enabling the API key. Only one daily generator may be active. The existing
+   public queue continues releasing daily while the key is pending.
 
 Manual workflow dispatch is a safe deployment check and never buys puzzles.
 The first scheduled run after setup verifies real cloud generation. Watch it at
@@ -44,3 +45,11 @@ or inconsistent publication audit requires manual repair, never a replacement bu
 To roll back to the Mac scheduler, first disable the cloud schedule and restore
 cloud run history privately through the store, then reactivate the old heartbeat.
 Never run both schedulers or regenerate already claimed slots.
+
+## Migration verification — December 17, 2026
+
+Workflow run 50191420891 passed on GitHub: 238 private runs restored successfully,
+all 1,916 tests passed, and the public Pages deployment completed. The live-site
+comparison matched. The Mac heartbeat was then paused through its supported API.
+ANTHROPIC_API_KEY remains the one-time user setup requirement; no paid cloud
+request was made during migration. Existing public coverage ends February 17, 2027.
