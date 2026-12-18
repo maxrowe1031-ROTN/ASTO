@@ -18,6 +18,8 @@
 
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { dateKeyFor } from '../src/source/release.js';
+import { SLUG } from '../studio/slug.js';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DEFAULT_BASE = 'https://www.playasto.com';
@@ -62,12 +64,20 @@ export async function compareDeploy({ files = DEPLOY_CHECK_FILES, readLocal, fet
 async function main() {
   const base = process.env.ASTO_DEPLOY_URL ?? DEFAULT_BASE;
 
+  const manifest = JSON.parse(await readFile(ROOT + 'puzzles/index.json', 'utf8'));
+  const today = manifest.puzzles.find(p => p.date === dateKeyFor(new Date()));
+  if (!today) throw new Error('No board scheduled for today');
+  const slugs = new Set([today.slug, ...process.argv.slice(2)]);
+  for (const slug of slugs) {
+    if (!SLUG.test(slug) || !manifest.puzzles.some(p => p.slug === slug)) throw new Error('Unknown puzzle slug');
+  }
   const report = await compareDeploy({
+    files: [...DEPLOY_CHECK_FILES, ...Array.from(slugs, slug => `puzzles/${slug}.json`)],
     readLocal: (path) => readFile(new URL(path, `file://${ROOT}`), 'utf8'),
     fetchRemote: async (path) => {
       // Cache-busting query: Pages sits behind a CDN, and a stale cached copy
       // would report the exact failure this tool exists to catch.
-      const response = await fetch(`${base}/${path}?check=${Date.now()}`);
+      const response = await fetch(`${base}/${path}?check=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
       return {
         ok: response.ok,
         status: response.status,

@@ -152,8 +152,8 @@ on December 17, 2026. Preserve validation and the two-candidate cap. Morning wor
 and emails stop at 07:30 America/Denver on the scheduled date; never backfill missed
 generation. `tools/auto-publish.js` queues saved eligible boards without human approval.
 Commit/push only checked public content, then verify the live deployment.
-Cloud execution uses `.github/workflows/asto.yml`; the Mac heartbeat is paused
-at cutover. See `docs/cloud-publishing.md` for secrets and encrypted state.
+Only hosted ChatGPT subscription authoring is authorized. Keep the Mac heartbeat
+paused. GitHub Actions only verifies and deploys. See `docs/cloud-publishing.md`.
 
 Every substantial project gives Max a local, web-based surface where he can see what's
 going on and functionally change things — through the project's real public seams, which

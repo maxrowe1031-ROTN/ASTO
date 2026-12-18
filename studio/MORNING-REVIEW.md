@@ -1,16 +1,56 @@
 # Automatic daily publishing policy
 
-## Current override — no additional API spending
+## Subscription only, December 17, 2026
 
-On December 17, Max clarified that he wants no additional API costs. The cloud
-generation schedule and paid workflow step are disabled. The Mac generator stays
-paused. Do not add API credentials, reactivate paid generation, or treat older
-authorization below as permission to incur new API costs. GitHub still deploys
-existing public content on pushes or manual dispatch; the saved daily queue
-continues revealing puzzles without the Mac through February 17, 2027. Historical
-cloud setup details below describe the prepared implementation, not an active
-paid generator. A no-additional-API-cost replenishment method remains unresolved.
+Max authorized automatic publication without manual approval. Only an actual
+hosted ChatGPT/Codex task with included usage may author candidates. No model
+APIs, paid credits, API credentials, external generators, local machines, Mac
+heartbeat, email, calendar changes or exposed Studio. Never use studio/run.js
+or the retired paid runner. Stop on an unavailable subscription or tool.
+Activation and recovery are described in ../docs/cloud-publishing.md.
 
+### Daily task
+
+1. Confirm the execution provider is Cloud, use a fresh Linux clone of
+   https://github.com/maxrowe1031-ROTN/ASTO.git on main, Node 24, no dependencies.
+   Fix the date from the scheduled occurrence in America/Denver. Run only for
+   that date, from 06:25 until 07:30 exclusive, normally at 06:30. No catch-up.
+2. Before drafting, run `node tools/subscription.js claim YYYY-MM-DD` with that
+   date. Only author slots in the returned JSON array, in order. Stop if empty
+   or on any error. Never repeat a slot, even if a run was interrupted.
+3. Read recent titles in puzzles/index.json and the editorial rules in
+   studio/corpus. Write one original candidate per claimed slot yourself.
+   Use distinct subjects, concise inviting titles, four analogies of increasing
+   difficulty, 16 distinct tiles, a clear parallel relationship in each direction,
+   and tempting near misses without defensible alternative solutions. Check facts,
+   solve it blind, then review explanations and all definitions for answer leaks.
+   Hold weak, disputed, rejected, archived, mock or incomplete material. Never
+   generate replacements or use prior Studio artifacts as new submissions.
+4. Put a JSON array in ignored `dist/boards.json`. Each entry is null for a hold,
+   or an object with only the following fields.
+   - `title` is a short string.
+   - `sets` contains four objects in Green, Yellow, Red, Black order. Each has
+     only `pairs` (two ordered two-string arrays), `relationshipLabel` and
+     `explanation`. Explain both halves of the analogy.
+   - `definitions` maps all sixteen exact tiles to plain nonempty meanings.
+   - Optional `glossary` is one object with `word` and `definition`.
+5. Run `node tools/subscription.js publish dist/boards.json` once in the same
+   clone. This runs the Studio checks, queues eligible boards, runs npm test
+   and npm run check-schedule, checks staged paths and pushes main and the
+   ledger together. Never force, override the clock, retry failed generation,
+   or commit anything separately. If a check fails, preserve the checkout.
+6. Confirm the matching GitHub Actions run and Pages deployment. Use
+   `NODE_USE_ENV_PROXY=1 NODE_USE_SYSTEM_CA=1 npm run check-deploy -- SLUG ...`
+   with every returned public slug. Allow time for Pages propagation. Report
+   held slots, release dates, commit and verification evidence or specific
+   failure. A queued file alone does not prove deployment.
+
+### Isolated rehearsal
+
+When explicitly testing, skip the production claim and publish commands.
+Author two original candidates using the same format and run only
+`node tools/subscription.js rehearse dist/boards.json`. Never send rehearsal
+boards, Studio records or logs to GitHub.
 
 ## Publication authority (December 17, 2026)
 
@@ -22,9 +62,9 @@ Do not publish rejected, archived, mock, incomplete or invalid boards.
 
 The December 17 backlog release is an explicit one-time publication of saved boards,
 not catch-up generation. The live site reveals one queued puzzle per calendar day.
-Keep the existing two-candidate paid generation cap and daily 06:30 schedule.
+Keep the two-candidate cap and 06:30 Denver schedule.
 
-Use `node tools/auto-publish.js` to preview eligible saved runs. Use
+For manual recovery only, use `node tools/auto-publish.js` to preview eligible saved runs. Use
 `node tools/auto-publish.js --apply --date YYYY-MM-DD --run RUN_ID` to publish each eligible morning
 slot. Use `--apply --backlog` (without `--run`) only for an explicitly requested backlog release. The command
 uses saved hand edits, glossary and definitions through the existing publishing API,
@@ -46,54 +86,3 @@ Publication writes local puzzle files; delivery requires a separate checked rele
   Confirm today's public puzzle is available. Do not claim delivery from local files.
 - If release is blocked, preserve the queued files and report the specific problem.
   A later eligible morning may deliver those already-published files without regenerating.
-
-## Cloud execution (December 17, 2026)
-
-Max authorized running generation and publication without his Mac. The production
-scheduler is `.github/workflows/asto.yml`: GitHub-hosted Linux, daily 06:30
-America/Denver. Pause the old `asto-morning-puzzle-review` Mac heartbeat at cutover;
-never leave both schedulers active. Preserve its identity for optional rollback.
-An old queued Mac prompt must stop when that heartbeat is paused. Do not change
-Max's calendar event or expose the local Studio.
-
-`tools/cloud-publish.js` uses the workflow creation date in Denver, fixed for the
-invocation. Generation and public writes require the same date between 06:25
-and **07:30 exclusive**. The existing pipeline checks before every paid request,
-including retries. An in-flight request may finish and its artifacts may be saved
-past the cutoff; no new paid request or public push may start then. Never backfill
-missed dates or automatically resume expired runs. Push/manual-dispatch workflows
-only validate and deploy existing content; they do not generate paid candidates.
-
-Each eligible day has exactly `morning-YYYY-MM-DD-1` and `-2`. A durable claim on
-the separate `automation-state` branch must be pushed before each paid run.
-Claimed slots are never purchased again on reruns, even after runner interruption.
-No replacements or extra retries beyond the existing pipeline limits. Existing
-archived slots also prevent duplicate generation. A failed slot stays held.
-
-Private artifacts are restored through run-store into a temporary isolated folder.
-AES-256-GCM encrypted snapshots are saved every minute during generation and on
-completion to `automation-state`; original local runs remain untouched. Abrupt
-runner loss can lose the last minute of artifacts but cannot cause a repeat buy.
-The branch contains only encrypted snapshots, a minimal slot ledger and README.
-Never commit plaintext run records, logs, credentials or environment files. The
-public Pages artifact is built with an explicit public-file allowlist.
-
-Required GitHub repository secrets:
-- `ANTHROPIC_API_KEY`: entered directly by Max in GitHub's encrypted secrets UI.
-- `ASTO_STATE_KEY`: a random base64-encoded 32-byte encryption key installed during
-  migration. Do not replace it without re-encrypting every saved snapshot.
-
-Use only `GITHUB_TOKEN` for the repository and Pages deployment. Keep default
-branch protections and required checks; never bypass or force-push. Tests and the
-schedule validator must pass before public content is committed. If main moves,
-the push fails safely and encrypted pending boards can be delivered next morning.
-The workflow builds/deploys the current queue even if generation fails. Verify
-Actions and the live site before claiming delivery.
-
-Daily Gmail review/publishing emails are retired with the Mac heartbeat. Cloud
-jobs write GitHub Actions summaries and report failures through workflow status;
-GitHub notification delivery depends on Max's account settings. No new email
-service or credentials are configured. Existing emails and boards are preserved.
-The queued site reveals one puzzle daily without any running Studio or Mac.
-
-See `docs/cloud-publishing.md` for setup, verification and recovery.
