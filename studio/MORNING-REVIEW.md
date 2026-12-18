@@ -1,5 +1,17 @@
 # Automatic daily publishing policy
 
+## Current override — no additional API spending
+
+On December 17, Max clarified that he wants no additional API costs. The cloud
+generation schedule and paid workflow step are disabled. The Mac generator stays
+paused. Do not add API credentials, reactivate paid generation, or treat older
+authorization below as permission to incur new API costs. GitHub still deploys
+existing public content on pushes or manual dispatch; the saved daily queue
+continues revealing puzzles without the Mac through February 17, 2027. Historical
+cloud setup details below describe the prepared implementation, not an active
+paid generator. A no-additional-API-cost replenishment method remains unresolved.
+
+
 ## Publication authority (December 17, 2026)
 
 Max authorized publishing the complete backlog and automatically publishing future
