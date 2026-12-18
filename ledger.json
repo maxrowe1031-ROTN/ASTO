@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "slots": {
+    "morning-2026-10-07-1": {
+      "state": "historical",
+      "runId": "2026-10-07T14-01-31.135Z-morning-2026-10-07-1"
+    },
+    "morning-2026-10-07-2": {
+      "state": "historical",
+      "runId": "2026-10-07T14-20-29.531Z-morning-2026-10-07-2"
+    },
+    "morning-2026-10-08-1": {
+      "state": "historical",
+      "runId": "2026-10-08T14-01-26.509Z-morning-2026-10-08-1"
+    },
+    "morning-2026-10-08-2": {
+      "state": "historical",
+      "runId": "2026-10-08T14-07-57.366Z-morning-2026-10-08-2"
+    },
+    "morning-2026-10-09-1": {
+      "state": "historical",
+      "runId": "2026-10-09T14-00-47.877Z-morning-2026-10-09-1"
+    },
+    "morning-2026-10-09-2": {
+      "state": "historical",
+      "runId": "2026-10-09T14-15-05.896Z-morning-2026-10-09-2"
+    },
+    "morning-2026-10-10-1": {
+      "state": "historical",
+      "runId": "2026-10-10T14-01-12.193Z-morning-2026-10-10-1"
+    },
+    "morning-2026-10-10-2": {
+      "state": "historical",
+      "runId": "2026-10-10T14-09-41.783Z-morning-2026-10-10-2"
+    },
+    "morning-2026-10-11-1": {
+      "state": "historical",
+      "runId": "2026-10-11T13-55-23.852Z-morning-2026-10-11-1"
+    },
+    "morning-2026-10-11-2": {
+      "state": "historical",
+      "runId": "2026-10-11T14-01-03.597Z-morning-2026-10-11-2"
+    },
+    "morning-2026-10-12-1": {
+      "state": "historical",
+      "runId": "2026-10-12T18-08-42.625Z-morning-2026-10-12-1"
+    },
+    "morning-2026-10-12-2": {
+      "state": "historical",
+      "runId": "2026-10-12T18-18-41.234Z-morning-2026-10-12-2"
+    },
+    "morning-2026-10-13-1": {
+      "state": "historical",
+      "runId": "2026-10-13T13-59-34.298Z-morning-2026-10-13-1"
+    },
+    "morning-2026-10-13-2": {
+      "state": "historical",
+      "runId": "2026-10-13T14-12-23.811Z-morning-2026-10-13-2"
+    },
+    "morning-2026-10-14-1": {
+      "state": "historical",
+      "runId": "2026-10-14T14-00-32.358Z-morning-2026-10-14-1"
+    },
+    "morning-2026-10-14-2": {
+      "state": "historical",
+      "runId": "2026-10-14T14-15-57.416Z-morning-2026-10-14-2"
+    },
+    "morning-2026-10-15-1": {
+      "state": "historical",
+      "runId": "2026-10-15T14-00-04.390Z-morning-2026-10-15-1"
+    },
+    "morning-2026-10-15-2": {
+      "state": "historical",
+      "runId": "2026-10-15T14-13-23.604Z-morning-2026-10-15-2"
+    },
+    "morning-2026-10-17-1": {
+      "state": "historical",
+      "runId": "2026-10-18T02-39-24.866Z-morning-2026-10-17-1"
+    },
+    "morning-2026-10-17-2": {
+      "state": "historical",
+      "runId": "2026-10-18T02-50-36.722Z-morning-2026-10-17-2"
+    },
+    "morning-2026-10-21-1": {
+      "state": "historical",
+      "runId": "2026-10-21T13-56-26.117Z-morning-2026-10-21-1"
+    },
+    "morning-2026-10-21-2": {
+      "state": "historical",
+      "runId": "2026-10-21T14-07-49.876Z-morning-2026-10-21-2"
+    },
+    "morning-2026-10-23-1": {
+      "state": "historical",
+      "runId": "2026-10-23T14-23-42.605Z-morning-2026-10-23-1"
+    },
+    "morning-2026-10-23-2": {
+      "state": "historical",
+      "runId": "2026-10-23T14-29-00.095Z-morning-2026-10-23-2"
+    },
+    "morning-2026-10-24-1": {
+      "state": "historical",
+      "runId": "2026-10-24T13-59-14.212Z-morning-2026-10-24-1"
+    },
+    "morning-2026-10-24-2": {
+      "state": "historical",
+      "runId": "2026-10-24T14-04-42.646Z-morning-2026-10-24-2"
+    },
+    "morning-2026-10-25-1": {
+      "state": "historical",
+      "runId": "2026-10-25T13-58-41.562Z-morning-2026-10-25-1"
+    },
+    "morning-2026-10-25-2": {
+      "state": "historical",
+      "runId": "2026-10-25T14-02-56.634Z-morning-2026-10-25-2"
+    },
+    "morning-2026-10-26-1": {
+      "state": "historical",
+      "runId": "2026-10-26T14-09-10.438Z-morning-2026-10-26-1"
+    },
+    "morning-2026-10-27-1": {
+      "state": "historical",
+      "runId": "2026-10-27T14-01-59.823Z-morning-2026-10-27-1"
+    },
+    "morning-2026-10-27-2": {
+      "state": "historical",
+      "runId": "2026-10-27T14-10-47.882Z-morning-2026-10-27-2"
+    },
+    "morning-2026-10-31-1": {
+      "state": "historical",
+      "runId": "2026-10-31T13-56-14.109Z-morning-2026-10-31-1"
+    },
+    "morning-2026-10-31-2": {
+      "state": "historical",
+      "runId": "2026-10-31T14-05-30.451Z-morning-2026-10-31-2"
+    },
+    "morning-2026-11-01-1": {
+      "state": "historical",
+      "runId": "2026-11-01T14-55-46.082Z-morning-2026-11-01-1"
+    },
+    "morning-2026-11-01-2": {
+      "state": "historical",
+      "runId": "2026-11-01T15-06-29.729Z-morning-2026-11-01-2"
+    },
+    "morning-2026-11-02-1": {
+      "state": "historical",
+      "runId": "2026-11-02T15-03-41.151Z-morning-2026-11-02-1"
+    },
+    "morning-2026-11-02-2": {
+      "state": "historical",
+      "runId": "2026-11-02T15-14-00.716Z-morning-2026-11-02-2"
+    },
+    "morning-2026-11-03-1": {
+      "state": "historical",
+      "runId": "2026-11-03T15-00-04.804Z-morning-2026-11-03-1"
+    },
+    "morning-2026-11-03-2": {
+      "state": "historical",
+      "runId": "2026-11-03T15-12-11.274Z-morning-2026-11-03-2"
+    },
+    "morning-2026-11-04-1": {
+      "state": "historical",
+      "runId": "2026-11-04T15-02-47.470Z-morning-2026-11-04-1"
+    },
+    "morning-2026-11-04-2": {
+      "state": "historical",
+      "runId": "2026-11-04T15-20-29.539Z-morning-2026-11-04-2"
+    },
+    "morning-2026-11-06-1": {
+      "state": "historical",
+      "runId": "2026-11-06T15-04-32.521Z-morning-2026-11-06-1"
+    },
+    "morning-2026-11-06-2": {
+      "state": "historical",
+      "runId": "2026-11-06T15-10-09.031Z-morning-2026-11-06-2"
+    },
+    "morning-2026-11-07-1": {
+      "state": "historical",
+      "runId": "2026-11-07T15-03-05.769Z-morning-2026-11-07-1"
+    },
+    "morning-2026-11-07-2": {
+      "state": "historical",
+      "runId": "2026-11-07T15-20-40.934Z-morning-2026-11-07-2"
+    },
+    "morning-2026-11-08-1": {
+      "state": "historical",
+      "runId": "2026-11-08T15-04-45.682Z-morning-2026-11-08-1"
+    },
+    "morning-2026-11-10-1": {
+      "state": "historical",
+      "runId": "2026-11-10T15-15-37.583Z-morning-2026-11-10-1"
+    },
+    "morning-2026-11-11-1": {
+      "state": "historical",
+      "runId": "2026-11-11T14-57-35.481Z-morning-2026-11-11-1"
+    },
+    "morning-2026-11-11-2": {
+      "state": "historical",
+      "runId": "2026-11-11T15-04-08.361Z-morning-2026-11-11-2"
+    },
+    "morning-2026-11-12-1": {
+      "state": "historical",
+      "runId": "2026-11-12T15-05-34.492Z-morning-2026-11-12-1"
+    },
+    "morning-2026-11-13-1": {
+      "state": "historical",
+      "runId": "2026-11-13T15-02-18.784Z-morning-2026-11-13-1"
+    },
+    "morning-2026-11-13-2": {
+      "state": "historical",
+      "runId": "2026-11-13T15-15-28.356Z-morning-2026-11-13-2"
+    },
+    "morning-2026-11-14-1": {
+      "state": "historical",
+      "runId": "2026-11-14T15-13-11.132Z-morning-2026-11-14-1"
+    },
+    "morning-2026-11-15-1": {
+      "state": "historical",
+      "runId": "2026-11-15T15-08-02.043Z-morning-2026-11-15-1"
+    },
+    "morning-2026-11-15-2": {
+      "state": "historical",
+      "runId": "2026-11-15T15-50-38.325Z-morning-2026-11-15-2"
+    },
+    "morning-2026-11-16-1": {
+      "state": "historical",
+      "runId": "2026-11-16T15-18-39.293Z-morning-2026-11-16-1"
+    },
+    "morning-2026-11-17-1": {
+      "state": "historical",
+      "runId": "2026-11-17T14-00-58.226Z-morning-2026-11-17-1"
+    },
+    "morning-2026-11-18-1": {
+      "state": "historical",
+      "runId": "2026-11-18T13-32-07.522Z-morning-2026-11-18-1"
+    },
+    "morning-2026-11-20-1": {
+      "state": "historical",
+      "runId": "2026-11-20T13-49-59.553Z-morning-2026-11-20-1"
+    },
+    "morning-2026-11-24-1": {
+      "state": "historical",
+      "runId": "2026-11-24T13-30-32.026Z-morning-2026-11-24-1"
+    },
+    "morning-2026-11-24-2": {
+      "state": "historical",
+      "runId": "2026-11-24T13-47-20.131Z-morning-2026-11-24-2"
+    },
+    "morning-2026-11-26-1": {
+      "state": "historical",
+      "runId": "2026-11-26T13-47-05.366Z-morning-2026-11-26-1"
+    },
+    "morning-2026-11-28-1": {
+      "state": "historical",
+      "runId": "2026-11-28T13-32-09.686Z-morning-2026-11-28-1"
+    },
+    "morning-2026-11-28-2": {
+      "state": "historical",
+      "runId": "2026-11-28T14-12-39.194Z-morning-2026-11-28-2"
+    },
+    "morning-2026-11-30-1": {
+      "state": "historical",
+      "runId": "2026-11-30T13-30-33.782Z-morning-2026-11-30-1"
+    },
+    "morning-2026-12-03-1": {
+      "state": "historical",
+      "runId": "2026-12-03T13-33-12.588Z-morning-2026-12-03-1"
+    },
+    "morning-2026-12-03-2": {
+      "state": "historical",
+      "runId": "2026-12-03T13-40-22.607Z-morning-2026-12-03-2"
+    },
+    "morning-2026-12-04-1": {
+      "state": "historical",
+      "runId": "2026-12-04T13-28-28.119Z-morning-2026-12-04-1"
+    },
+    "morning-2026-12-04-2": {
+      "state": "historical",
+      "runId": "2026-12-04T13-44-36.016Z-morning-2026-12-04-2"
+    },
+    "morning-2026-12-05-1": {
+      "state": "historical",
+      "runId": "2026-12-05T13-26-15.046Z-morning-2026-12-05-1"
+    },
+    "morning-2026-12-05-2": {
+      "state": "historical",
+      "runId": "2026-12-05T13-39-43.105Z-morning-2026-12-05-2"
+    },
+    "morning-2026-12-06-1": {
+      "state": "historical",
+      "runId": "2026-12-06T13-30-24.979Z-morning-2026-12-06-1"
+    },
+    "morning-2026-12-06-2": {
+      "state": "historical",
+      "runId": "2026-12-06T13-36-08.871Z-morning-2026-12-06-2"
+    },
+    "morning-2026-12-07-1": {
+      "state": "historical",
+      "runId": "2026-12-07T13-37-41.913Z-morning-2026-12-07-1"
+    },
+    "morning-2026-12-08-1": {
+      "state": "historical",
+      "runId": "2026-12-08T13-32-07.606Z-morning-2026-12-08-1"
+    },
+    "morning-2026-12-08-2": {
+      "state": "historical",
+      "runId": "2026-12-08T13-39-36.286Z-morning-2026-12-08-2"
+    },
+    "morning-2026-12-09-1": {
+      "state": "historical",
+      "runId": "2026-12-09T13-32-03.573Z-morning-2026-12-09-1"
+    },
+    "morning-2026-12-09-2": {
+      "state": "historical",
+      "runId": "2026-12-09T13-45-30.572Z-morning-2026-12-09-2"
+    },
+    "morning-2026-12-10-1": {
+      "state": "historical",
+      "runId": "2026-12-10T13-28-14.418Z-morning-2026-12-10-1"
+    },
+    "morning-2026-12-10-2": {
+      "state": "historical",
+      "runId": "2026-12-10T13-37-49.245Z-morning-2026-12-10-2"
+    },
+    "morning-2026-12-11-1": {
+      "state": "historical",
+      "runId": "2026-12-11T13-28-16.366Z-morning-2026-12-11-1"
+    },
+    "morning-2026-12-12-1": {
+      "state": "historical",
+      "runId": "2026-12-12T13-34-34.409Z-morning-2026-12-12-1"
+    },
+    "morning-2026-12-12-2": {
+      "state": "historical",
+      "runId": "2026-12-12T14-28-34.782Z-morning-2026-12-12-2"
+    },
+    "morning-2026-12-13-1": {
+      "state": "historical",
+      "runId": "2026-12-13T13-53-46.218Z-morning-2026-12-13-1"
+    },
+    "morning-2026-12-14-1": {
+      "state": "historical",
+      "runId": "2026-12-14T13-30-12.356Z-morning-2026-12-14-1"
+    },
+    "morning-2026-12-14-2": {
+      "state": "historical",
+      "runId": "2026-12-14T13-40-58.605Z-morning-2026-12-14-2"
+    },
+    "morning-2026-12-15-1": {
+      "state": "historical",
+      "runId": "2026-12-15T13-32-57.655Z-morning-2026-12-15-1"
+    },
+    "morning-2026-12-15-2": {
+      "state": "historical",
+      "runId": "2026-12-15T13-40-45.365Z-morning-2026-12-15-2"
+    },
+    "morning-2026-12-16-1": {
+      "state": "historical",
+      "runId": "2026-12-16T13-26-20.964Z-morning-2026-12-16-1"
+    },
+    "morning-2026-12-16-2": {
+      "state": "historical",
+      "runId": "2026-12-16T13-50-09.916Z-morning-2026-12-16-2"
+    },
+    "morning-2026-12-17-1": {
+      "state": "historical",
+      "runId": "2026-12-17T13-33-10.406Z-morning-2026-12-17-1"
+    },
+    "morning-2026-12-17-2": {
+      "state": "historical",
+      "runId": "2026-12-17T13-38-15.442Z-morning-2026-12-17-2"
+    }
+  }
+}
