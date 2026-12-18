@@ -35,6 +35,7 @@ const FIXTURES_DIR = fileURLToPath(new URL('./fixtures/responses/', import.meta.
 
 const OPTIONS = {
   theme: { type: 'string' },
+  'runs-dir': { type: 'string' },
   slug: { type: 'string' },
   run: { type: 'string' },
   'revise-from': { type: 'string' },
@@ -75,6 +76,7 @@ export function parseArgv(argv) {
 
   return {
     theme,
+    ...(values['runs-dir'] ? { runsDir: values['runs-dir'] } : {}),
     // null for a surprise-me run with no explicit --slug: the slug follows the
     // subject, and the subject is not drawn until launch. parseArgv stays pure
     // — the same argv must not mean a different run each time it is parsed.
@@ -132,7 +134,7 @@ export function briefFor({ index, theme, count, mock = false, autoRevise = true,
 
 async function main(argv) {
   const options = parseArgv(argv);
-  const store = createRunStore({ rootDir: RUNS_DIR });
+  const store = createRunStore({ rootDir: options.runsDir ?? RUNS_DIR });
   // Protect even queued invocations carrying the old automation command. Resume
   // uses the saved slug, never a new date supplied by a caller. Manual Studio
   // authoring and fixture runs keep their existing behavior.

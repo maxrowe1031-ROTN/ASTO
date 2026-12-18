@@ -6101,3 +6101,15 @@ board was added. Everything here is new `studio/` and `test/studio/`.
 Adopted versioned birth/warmup/pause/wrapup procedures with host entry points, explicit project policy and platform verification. Preserved product scope, characters, private records and shipping exceptions. Evidence and untested host/device paths: `system/workflow/VALIDATION.md`. This workflow-only migration does not advance an application phase or declare human acceptance.
 
 Next: review and integrate the migration branch, then validate the lifecycle on the next real task.
+
+## 2026-12-17 — Cloud daily publishing
+
+Max authorized moving daily generation and automatic publication off his Mac.
+Added the GitHub-hosted 06:30 Denver workflow, same two-slot cap and 07:30 cutoff,
+durable claims before spend, authenticated encrypted private history, and explicit
+Pages deployment of public-only files. Manual dispatch performs no paid requests.
+Local verification: 1,916 tests passed; schedule validator reports 63 covered days.
+Local review approved the exact change with no unresolved findings. Cloud deployment
+and private-history restoration are verified separately in Actions after release.
+Real generation awaits Max adding ANTHROPIC_API_KEY directly to repository secrets;
+pause the old Mac heartbeat at cutover so there is only one paid scheduler.

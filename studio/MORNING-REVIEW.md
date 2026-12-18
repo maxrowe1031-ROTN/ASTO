@@ -35,55 +35,53 @@ Publication writes local puzzle files; delivery requires a separate checked rele
 - If release is blocked, preserve the queued files and report the specific problem.
   A later eligible morning may deliver those already-published files without regenerating.
 
-The existing daily email may summarize publishing and link to https://www.playasto.com/;
-it must not request approval. Use subject `ASTO publishing — YYYY-MM-DD`, recipient
-maxrowe1031@gmail.com only. Search Sent for that exact subject and recipient before
-sending, and after ambiguous send results. Send only within the gate below. Report
-actual live/queued counts and failures honestly; no answers, credentials or raw logs.
-Private Studio/Tailscale access is optional and does not block public publication.
-Do not change the calendar event, expose Studio publicly, or add another scheduler.
+## Cloud execution (December 17, 2026)
 
-## Generation and notification window
+Max authorized running generation and publication without his Mac. The production
+scheduler is `.github/workflows/asto.yml`: GitHub-hosted Linux, daily 06:30
+America/Denver. Pause the old `asto-morning-puzzle-review` Mac heartbeat at cutover;
+never leave both schedulers active. Preserve its identity for optional rollback.
+An old queued Mac prompt must stop when that heartbeat is paused. Do not change
+Max's calendar event or expose the local Studio.
 
+`tools/cloud-publish.js` uses the workflow creation date in Denver, fixed for the
+invocation. Generation and public writes require the same date between 06:25
+and **07:30 exclusive**. The existing pipeline checks before every paid request,
+including retries. An in-flight request may finish and its artifacts may be saved
+past the cutoff; no new paid request or public push may start then. Never backfill
+missed dates or automatically resume expired runs. Push/manual-dispatch workflows
+only validate and deploy existing content; they do not generate paid candidates.
 
-Max requested this on October 18, 2026: if his Mac misses the morning, skip that
-day, without creating a backlog. This supersedes old morning prompts that said
-to send whenever generation finishes. It does not change public puzzle dates.
+Each eligible day has exactly `morning-YYYY-MM-DD-1` and `-2`. A durable claim on
+the separate `automation-state` branch must be pushed before each paid run.
+Claimed slots are never purchased again on reruns, even after runner interruption.
+No replacements or extra retries beyond the existing pipeline limits. Existing
+archived slots also prevent duplicate generation. A failed slot stays held.
 
-Max moved review to 07:30 on November 16, 2026, with a one-hour lead.
+Private artifacts are restored through run-store into a temporary isolated folder.
+AES-256-GCM encrypted snapshots are saved every minute during generation and on
+completion to `automation-state`; original local runs remain untouched. Abrupt
+runner loss can lose the last minute of artifacts but cannot cause a repeat buy.
+The branch contains only encrypted snapshots, a minimal slot ledger and README.
+Never commit plaintext run records, logs, credentials or environment files. The
+public Pages artifact is built with an explicit public-file allowlist.
 
-The existing `asto-morning-puzzle-review` heartbeat stays ACTIVE, daily at 06:30
-America/Denver. It prepares at most two candidates for automatic publication using the existing
-`morning-YYYY-MM-DD-1` and `-2` slots. Do not add another schedule.
+Required GitHub repository secrets:
+- `ANTHROPIC_API_KEY`: entered directly by Max in GitHub's encrypted secrets UI.
+- `ASTO_STATE_KEY`: a random base64-encoded 32-byte encryption key installed during
+  migration. Do not replace it without re-encrypting every saved snapshot.
 
-Before doing any work, use the trigger's scheduled Denver date when supplied.
-Never turn an old trigger into today's batch. If no nominal date is supplied,
-fix the current Denver date once for the whole invocation; existing slots still
-prevent more than two candidates on that date. Do not loop over missed days.
-Run `node studio/check-morning-window.js YYYY-MM-DD`. Only exit 0 permits work;
-exit 78, any error, missing gate or uncertain date means skip quietly.
+Use only `GITHUB_TOKEN` for the repository and Pages deployment. Keep default
+branch protections and required checks; never bypass or force-push. Tests and the
+schedule validator must pass before public content is committed. If main moves,
+the push fails safely and encrypted pending boards can be delivered next morning.
+The workflow builds/deploys the current queue even if generation fails. Verify
+Actions and the live site before claiming delivery.
 
-The deadline is **07:30 exclusive, America/Denver, on that date**.
-The scheduler may dispatch a few minutes before nominal 06:30; this is allowed.
-Recheck before each candidate/resume and immediately before every Gmail send or
-retry (after all verification and Sent deduplication checks). Do not start a send
-at or after 07:30, including status/failure emails. A send already submitted
-before 07:30 can arrive later; Gmail delivery time cannot be guaranteed.
+Daily Gmail review/publishing emails are retired with the Mac heartbeat. Cloud
+jobs write GitHub Actions summaries and report failures through workflow status;
+GitHub notification delivery depends on Max's account settings. No new email
+service or credentials are configured. Existing emails and boards are preserved.
+The queued site reveals one puzzle daily without any running Studio or Mac.
 
-If the Mac wakes after the window, skip that day. If an on-time run overruns or
-sleeps past the deadline, stop the batch. The CLI rejects expired morning slugs
-and checks the clock before every paid transport request, including retries.
-An in-flight request may complete and save its output; its cost cannot be undone.
-Keep all partial/completed artifacts for optional manual review; publish only inside the window. Do not start the next
-candidate, retry later, send a late email, or resume expired runs next morning.
-Manual Studio review remains available. Future eligible mornings run normally.
-
-The Gmail connector is operated by the automation agent, not this repository;
-the mandatory pre-send gate is an instruction, not a connector-level interceptor.
-A queued copy of an old prompt must read this policy before acting. Existing
-emails and candidate boards are never deleted. No backfill for October 16–17.
-
-Local scheduler access: `automation.toml` is outside this repository. Its update
-must preserve ID, target thread, ACTIVE state and approved daily 06:30 recurrence.
-There is no verified scheduler-level misfire setting in this task; the guards make stale
-execution harmless rather than claiming the scheduler cannot wake late.
+See `docs/cloud-publishing.md` for setup, verification and recovery.

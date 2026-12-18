@@ -17,8 +17,9 @@ import {
   renameSync,
   appendFileSync,
   statSync,
+  lstatSync,
 } from 'node:fs';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 
 import { writeJsonAtomic, writeTextAtomic } from './atomic-write.js';
 import { withLock, acquireLock } from './lock.js';
@@ -116,6 +117,41 @@ function buildRunStore({ rootDir, clock = () => new Date().toISOString(), locked
   };
 
   return {
+    // Cloud backups contain only this store's artifacts, never environment files.
+    exportRun(runId) {
+      readManifest(runId);
+      const files = {};
+      const walk = (dir, prefix = '') => {
+        for (const entry of readdirSync(dir, { withFileTypes: true })) {
+          if (entry.name.startsWith('.')) continue;
+          const path = join(dir, entry.name);
+          if (lstatSync(path).isSymbolicLink()) throw new Error('run snapshots cannot include symlinks');
+          const name = prefix + entry.name;
+          if (entry.isDirectory()) walk(path, name + '/');
+          else if (/\.(json|jsonl|txt|md)$/.test(name)) files[name] = readFileSync(path, 'utf8');
+        }
+      };
+      walk(runDir(runId));
+      return { runId, files };
+    },
+
+    importRun({ runId, files }) {
+      if (!/^\d{4}-\d{2}-\d{2}T\d{2}-\d{2}-\d{2}\.\d{3}Z-[a-z0-9-]+$/.test(runId)) throw new Error('invalid snapshot run id');
+      if (existsSync(runDir(runId))) throw new Error('refusing to overwrite an existing run during restore');
+      if (!files || typeof files !== 'object') throw new Error('invalid snapshot files');
+      const manifest = JSON.parse(files['manifest.json']);
+      if (!validateManifest(manifest).ok || manifest.runId !== runId) throw new Error('invalid snapshot manifest');
+      for (const [path, value] of Object.entries(files)) {
+        if (typeof value !== 'string' || !/\.(json|jsonl|txt|md)$/.test(path) ||
+            path.split('/').some(part => !/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(part))) throw new Error('unsafe snapshot path');
+      }
+      for (const [path, value] of Object.entries(files)) {
+        const target = join(runDir(runId), path);
+        mkdirSync(dirname(target), { recursive: true });
+        writeTextAtomic(target, value);
+      }
+    },
+
     async withRunTransaction(runId, fn) {
       if (lockedRun === runId) return fn(buildRunStore({ rootDir, clock, lockedRun }));
       const release = acquireLock(runDir(runId));
