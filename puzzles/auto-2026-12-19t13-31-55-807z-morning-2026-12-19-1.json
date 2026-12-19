@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-19t13-31-55-807z-morning-2026-12-19-1",
+  "title": "A Few Letters Apart",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "flour",
+          "flower"
+        ],
+        [
+          "sea",
+          "see"
+        ]
+      ],
+      "relationshipLabel": "Same sound, different spelling",
+      "explanation": "Flour and flower sound alike, whether you’re baking or gardening. Sea and see sound alike too, even though one is water and the other is something you do."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "mouse",
+          "mice"
+        ],
+        [
+          "tooth",
+          "teeth"
+        ]
+      ],
+      "relationshipLabel": "Make it plural without adding an S",
+      "explanation": "One mouse becomes several mice. One tooth becomes several teeth. In each pair the vowel sound changes to signal more than one."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "drawer",
+          "reward"
+        ],
+        [
+          "stressed",
+          "desserts"
+        ]
+      ],
+      "relationshipLabel": "Read the letters backward",
+      "explanation": "Read drawer from right to left to get reward. Give stressed the same treatment and you get desserts."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "hare",
+          "share"
+        ],
+        [
+          "pear",
+          "spear"
+        ]
+      ],
+      "relationshipLabel": "Slip an S in front",
+      "explanation": "An S turns a hare into a share and a pear into a spear. Listen to how the new letter changes the start of each word."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "flour",
+      "definition": "A fine powder made by grinding grain, often used in baking."
+    },
+    {
+      "word": "flower",
+      "definition": "The part of a plant that blooms, often with colorful petals."
+    },
+    {
+      "word": "sea",
+      "definition": "A large body of salt water."
+    },
+    {
+      "word": "see",
+      "definition": "To notice something with your eyes."
+    },
+    {
+      "word": "mouse",
+      "definition": "A small rodent with a pointed nose and a long tail."
+    },
+    {
+      "word": "mice",
+      "definition": "Small rodents that often make nests in hidden places."
+    },
+    {
+      "word": "tooth",
+      "definition": "One of the hard structures in the mouth used for biting."
+    },
+    {
+      "word": "teeth",
+      "definition": "The hard structures set in the jaws that help you chew."
+    },
+    {
+      "word": "drawer",
+      "definition": "A storage compartment that slides in and out of a piece of furniture."
+    },
+    {
+      "word": "reward",
+      "definition": "Something given in return for a service or achievement."
+    },
+    {
+      "word": "stressed",
+      "definition": "Feeling tense or under too much pressure."
+    },
+    {
+      "word": "desserts",
+      "definition": "Sweet dishes served at the end of a meal."
+    },
+    {
+      "word": "hare",
+      "definition": "A fast, long-eared relative of the rabbit."
+    },
+    {
+      "word": "share",
+      "definition": "A portion of something divided among several people."
+    },
+    {
+      "word": "pear",
+      "definition": "A fruit with a rounded base and a narrower top."
+    },
+    {
+      "word": "spear",
+      "definition": "A long shaft with a pointed tip for thrusting or throwing."
+    }
+  ],
+  "date": "2027-02-18"
+}

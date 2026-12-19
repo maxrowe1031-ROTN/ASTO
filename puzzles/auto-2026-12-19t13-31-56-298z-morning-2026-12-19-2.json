@@ -1,0 +1,143 @@
+{
+  "id": "asto-auto-2026-12-19t13-31-56-298z-morning-2026-12-19-2",
+  "title": "From the Orchestra Pit",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "trumpet",
+          "brass"
+        ],
+        [
+          "violin",
+          "strings"
+        ]
+      ],
+      "relationshipLabel": "An instrument and its orchestral family",
+      "explanation": "The trumpet belongs in the brass section, where players buzz their lips. The violin sits with the strings, where players bow or pluck."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "duet",
+          "two"
+        ],
+        [
+          "octet",
+          "eight"
+        ]
+      ],
+      "relationshipLabel": "Count the performers",
+      "explanation": "A duet calls for two performers. To put together an octet, you need eight."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "crescendo",
+          "louder"
+        ],
+        [
+          "accelerando",
+          "faster"
+        ]
+      ],
+      "relationshipLabel": "What the score asks you to change",
+      "explanation": "A crescendo tells you to get gradually louder. An accelerando tells you to go gradually faster. Try one while keeping the other steady."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "ear",
+          "drum"
+        ],
+        [
+          "wind",
+          "pipe"
+        ]
+      ],
+      "relationshipLabel": "Put the words together to name a body part",
+      "explanation": "An eardrum vibrates when sound reaches it. A windpipe carries air toward and away from the lungs. Both names end with something you can play."
+    }
+  ],
+  "glossary": [
+    {
+      "word": "accelerando",
+      "definition": "A direction to speed up a little at a time as you play."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "trumpet",
+      "definition": "A bright-sounding instrument with a flared bell and usually three valves."
+    },
+    {
+      "word": "brass",
+      "definition": "The family of instruments sounded by buzzing the lips against a mouthpiece."
+    },
+    {
+      "word": "violin",
+      "definition": "A high-pitched instrument held under the chin and usually played with a bow."
+    },
+    {
+      "word": "strings",
+      "definition": "The orchestral family of bowed instruments that can also be plucked."
+    },
+    {
+      "word": "duet",
+      "definition": "A musical piece for a pair of performers."
+    },
+    {
+      "word": "two",
+      "definition": "The number that comes just after one."
+    },
+    {
+      "word": "octet",
+      "definition": "A musical group the size of a pair of quartets, or a piece written for that group."
+    },
+    {
+      "word": "eight",
+      "definition": "The whole number between seven and nine."
+    },
+    {
+      "word": "crescendo",
+      "definition": "A gradual increase in musical volume."
+    },
+    {
+      "word": "louder",
+      "definition": "At a higher volume."
+    },
+    {
+      "word": "accelerando",
+      "definition": "A musical direction to increase the tempo gradually."
+    },
+    {
+      "word": "faster",
+      "definition": "At a greater speed."
+    },
+    {
+      "word": "ear",
+      "definition": "The organ used for hearing and balance."
+    },
+    {
+      "word": "drum",
+      "definition": "A percussion instrument with a stretched surface that vibrates when struck."
+    },
+    {
+      "word": "wind",
+      "definition": "Air in motion."
+    },
+    {
+      "word": "pipe",
+      "definition": "A hollow tube that can produce a musical note when air passes through it."
+    }
+  ],
+  "date": "2027-02-19"
+}
