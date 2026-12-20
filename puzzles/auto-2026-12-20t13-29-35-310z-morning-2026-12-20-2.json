@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-20t13-29-35-310z-morning-2026-12-20-2",
+  "title": "Behind the Bakery Counter",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "grape",
+          "raisin"
+        ],
+        [
+          "plum",
+          "prune"
+        ]
+      ],
+      "relationshipLabel": "Fresh fruit and its dried form",
+      "explanation": "Dry a grape and you get a raisin. Dry a plum and you get a prune."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "rolling pin",
+          "flatten"
+        ],
+        [
+          "sieve",
+          "sift"
+        ]
+      ],
+      "relationshipLabel": "A baker’s tool and the job it does",
+      "explanation": "A baker uses a rolling pin to flatten dough and a sieve to sift flour."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "baker’s dozen",
+          "thirteen"
+        ],
+        [
+          "score",
+          "twenty"
+        ]
+      ],
+      "relationshipLabel": "How many are in the order?",
+      "explanation": "Ask for a baker’s dozen and you get thirteen. Ask for a score and you get twenty. That’s seven more treats in the second bag."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "turn",
+          "over"
+        ],
+        [
+          "lady",
+          "finger"
+        ]
+      ],
+      "relationshipLabel": "Join two words to find a treat",
+      "explanation": "Turn and over make a turnover, a pastry folded around a filling. Lady and finger make a ladyfinger, a slender sponge biscuit."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "grape",
+      "definition": "A small, juicy fruit that grows in bunches on a vine."
+    },
+    {
+      "word": "raisin",
+      "definition": "A wrinkled piece of dried fruit often baked into oatmeal cookies."
+    },
+    {
+      "word": "plum",
+      "definition": "A smooth-skinned stone fruit with a single pit."
+    },
+    {
+      "word": "prune",
+      "definition": "A dark, soft dried stone fruit."
+    },
+    {
+      "word": "rolling pin",
+      "definition": "A smooth cylinder pushed back and forth across dough."
+    },
+    {
+      "word": "flatten",
+      "definition": "To press something into a thinner, more level shape."
+    },
+    {
+      "word": "sieve",
+      "definition": "A tool with a mesh screen that separates fine particles from larger pieces."
+    },
+    {
+      "word": "sift",
+      "definition": "To pass a powder through fine mesh to remove lumps."
+    },
+    {
+      "word": "baker’s dozen",
+      "definition": "A traditional count that includes an extra item beyond the usual dozen."
+    },
+    {
+      "word": "thirteen",
+      "definition": "The whole number immediately after twelve."
+    },
+    {
+      "word": "score",
+      "definition": "An old counting unit equal to two groups of ten."
+    },
+    {
+      "word": "twenty",
+      "definition": "The whole number immediately after nineteen."
+    },
+    {
+      "word": "turn",
+      "definition": "To rotate or change course."
+    },
+    {
+      "word": "over",
+      "definition": "From one side to the other, as across a bridge."
+    },
+    {
+      "word": "lady",
+      "definition": "A polite term for a woman."
+    },
+    {
+      "word": "finger",
+      "definition": "One of the slender parts of a hand used to grasp things."
+    }
+  ],
+  "date": "2027-02-21"
+}
