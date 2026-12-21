@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-21t13-34-37-942z-morning-2026-12-21-2",
+  "title": "Flying Colors",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "zebra",
+          "stripes"
+        ],
+        [
+          "leopard",
+          "spots"
+        ]
+      ],
+      "relationshipLabel": "An animal and its coat pattern",
+      "explanation": "The zebra wears its markings in long stripes. The leopard wears spots, many of them grouped into little rosettes."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "navy",
+          "blue"
+        ],
+        [
+          "scarlet",
+          "red"
+        ]
+      ],
+      "relationshipLabel": "A shade and its color family",
+      "explanation": "Navy is a deep, dark blue. Scarlet is a bright red with a hint of orange."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "white",
+          "truce"
+        ],
+        [
+          "checkered",
+          "finish"
+        ]
+      ],
+      "relationshipLabel": "What a waving flag can signal",
+      "explanation": "On a battlefield, a white flag requests a truce to talk. At a racetrack, a checkered flag marks the finish."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "black",
+          "sheep"
+        ],
+        [
+          "pink",
+          "elephant"
+        ]
+      ],
+      "relationshipLabel": "Colorful animals in figures of speech",
+      "explanation": "The black sheep is the one who doesn’t fit in with the family. Someone seeing pink elephants is imagining things that aren’t there."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "zebra",
+      "definition": "A wild African relative of the horse with an upright mane."
+    },
+    {
+      "word": "stripes",
+      "definition": "Long, narrow bands that contrast with the surface around them."
+    },
+    {
+      "word": "leopard",
+      "definition": "A large wild cat of Africa and Asia that often carries prey into trees."
+    },
+    {
+      "word": "spots",
+      "definition": "Small, distinct patches of color on a surface."
+    },
+    {
+      "word": "navy",
+      "definition": "A country’s armed force at sea, or the dark shade of a traditional sailor’s uniform."
+    },
+    {
+      "word": "blue",
+      "definition": "The color of a clear daytime sky."
+    },
+    {
+      "word": "scarlet",
+      "definition": "A vivid, warm hue often used for ceremonial robes."
+    },
+    {
+      "word": "red",
+      "definition": "The color of a ripe strawberry."
+    },
+    {
+      "word": "white",
+      "definition": "The color of fresh snow."
+    },
+    {
+      "word": "truce",
+      "definition": "An agreement to pause a conflict."
+    },
+    {
+      "word": "checkered",
+      "definition": "Patterned with alternating squares of contrasting colors."
+    },
+    {
+      "word": "finish",
+      "definition": "The point at which a course or event ends."
+    },
+    {
+      "word": "black",
+      "definition": "The color of soot."
+    },
+    {
+      "word": "sheep",
+      "definition": "A grazing animal raised for wool, milk or meat."
+    },
+    {
+      "word": "pink",
+      "definition": "The color of many cherry blossoms."
+    },
+    {
+      "word": "elephant",
+      "definition": "A large mammal with a long trunk and broad ears."
+    }
+  ],
+  "date": "2027-02-23"
+}

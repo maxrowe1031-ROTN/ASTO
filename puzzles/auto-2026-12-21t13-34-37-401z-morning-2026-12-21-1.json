@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-21t13-34-37-401z-morning-2026-12-21-1",
+  "title": "Keeping Time",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "hourglass",
+          "sand"
+        ],
+        [
+          "sundial",
+          "shadow"
+        ]
+      ],
+      "relationshipLabel": "What you watch to tell time",
+      "explanation": "In an hourglass, you watch sand trickle through a narrow opening. On a sundial, you watch a shadow move across the markings."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "fortnight",
+          "two weeks"
+        ],
+        [
+          "decade",
+          "ten years"
+        ]
+      ],
+      "relationshipLabel": "Two ways to name the same stretch of time",
+      "explanation": "A fortnight lasts exactly two weeks. A decade lasts exactly ten years, even if it starts halfway through the 1990s."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "spring",
+          "forward"
+        ],
+        [
+          "fall",
+          "back"
+        ]
+      ],
+      "relationshipLabel": "Which way to set the clocks",
+      "explanation": "In places that change their clocks for daylight saving time, the reminder doubles as a pair of moves. Spring forward to start it and fall back to end it."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "Monday",
+          "Moon"
+        ],
+        [
+          "Saturday",
+          "Saturn"
+        ]
+      ],
+      "relationshipLabel": "The namesake in the night sky",
+      "explanation": "Monday comes from an Old English name meaning the Moon’s day. Saturday keeps the Roman name for Saturn’s day."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "hourglass",
+      "definition": "A timer made of two clear bulbs joined at a narrow neck."
+    },
+    {
+      "word": "sand",
+      "definition": "Tiny loose grains of rock or mineral."
+    },
+    {
+      "word": "sundial",
+      "definition": "An outdoor timepiece with a raised pointer and a marked surface."
+    },
+    {
+      "word": "shadow",
+      "definition": "A dark shape cast when something blocks the light."
+    },
+    {
+      "word": "fortnight",
+      "definition": "A period of fourteen consecutive nights and days."
+    },
+    {
+      "word": "two weeks",
+      "definition": "A pair of seven-day periods."
+    },
+    {
+      "word": "decade",
+      "definition": "One tenth of a century."
+    },
+    {
+      "word": "ten years",
+      "definition": "A span of 120 months."
+    },
+    {
+      "word": "spring",
+      "definition": "The season between winter and summer."
+    },
+    {
+      "word": "forward",
+      "definition": "In the direction you are facing."
+    },
+    {
+      "word": "fall",
+      "definition": "The season between summer and winter, also called autumn."
+    },
+    {
+      "word": "back",
+      "definition": "In the direction from which you came."
+    },
+    {
+      "word": "Monday",
+      "definition": "The weekday between Sunday and Tuesday."
+    },
+    {
+      "word": "Moon",
+      "definition": "Earth’s natural satellite."
+    },
+    {
+      "word": "Saturday",
+      "definition": "The day between Friday and Sunday."
+    },
+    {
+      "word": "Saturn",
+      "definition": "The sixth planet from the Sun, famous for its rings."
+    }
+  ],
+  "date": "2027-02-22"
+}
