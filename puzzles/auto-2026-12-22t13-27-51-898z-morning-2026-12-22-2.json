@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-22t13-27-51-898z-morning-2026-12-22-2",
+  "title": "What’s That Sound?",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "donkey",
+          "bray"
+        ],
+        [
+          "owl",
+          "hoot"
+        ]
+      ],
+      "relationshipLabel": "An animal and its familiar call",
+      "explanation": "A donkey’s hee-haw is a bray. The deep hoo-hoo of a great horned owl is a hoot."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "guitar",
+          "string"
+        ],
+        [
+          "clarinet",
+          "reed"
+        ]
+      ],
+      "relationshipLabel": "The part a musician sets vibrating",
+      "explanation": "A guitarist plucks a string to start a note. A clarinetist blows into the mouthpiece, setting a single reed vibrating."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "frequency",
+          "hertz"
+        ],
+        [
+          "sound level",
+          "decibels"
+        ]
+      ],
+      "relationshipLabel": "A sound measurement and its unit",
+      "explanation": "Frequency in hertz tells you how many cycles a sound wave completes each second. Sound level in decibels tells you how strong the sound is relative to a reference."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "knock",
+          "K"
+        ],
+        [
+          "whistle",
+          "T"
+        ]
+      ],
+      "relationshipLabel": "A noise and a letter that stays silent",
+      "explanation": "Even the loudest knock starts with a silent K. Say whistle aloud and the T in the middle makes no sound either."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "donkey",
+      "definition": "A long-eared relative of the horse often used to carry loads."
+    },
+    {
+      "word": "bray",
+      "definition": "A loud, rough cry that rises and falls in pitch."
+    },
+    {
+      "word": "owl",
+      "definition": "A bird of prey with forward-facing eyes and a broad face."
+    },
+    {
+      "word": "hoot",
+      "definition": "A low, rounded call that can carry a long way."
+    },
+    {
+      "word": "guitar",
+      "definition": "A musical instrument with a long fretted neck, often played by strumming."
+    },
+    {
+      "word": "string",
+      "definition": "A thin length of tightly stretched material that can produce a musical note."
+    },
+    {
+      "word": "clarinet",
+      "definition": "A woodwind instrument with a mostly cylindrical bore and a flared bell."
+    },
+    {
+      "word": "reed",
+      "definition": "A thin, flexible strip of cane or synthetic material used in some wind instruments."
+    },
+    {
+      "word": "frequency",
+      "definition": "The number of times a repeating event occurs in a given interval."
+    },
+    {
+      "word": "hertz",
+      "definition": "A unit equal to one cycle per second."
+    },
+    {
+      "word": "sound level",
+      "definition": "A measure of the strength of a sound compared with a reference value."
+    },
+    {
+      "word": "decibels",
+      "definition": "Units on a logarithmic scale often used to describe noise."
+    },
+    {
+      "word": "knock",
+      "definition": "To strike a hard surface sharply, as when asking to be let in."
+    },
+    {
+      "word": "K",
+      "definition": "The eleventh letter of the English alphabet."
+    },
+    {
+      "word": "whistle",
+      "definition": "To make a clear, high note by blowing air through pursed lips."
+    },
+    {
+      "word": "T",
+      "definition": "The twentieth letter of the English alphabet."
+    }
+  ],
+  "date": "2027-02-25"
+}

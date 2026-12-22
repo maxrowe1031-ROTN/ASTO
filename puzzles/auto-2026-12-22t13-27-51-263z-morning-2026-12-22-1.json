@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-22t13-27-51-263z-morning-2026-12-22-1",
+  "title": "Game Night",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "hearts",
+          "red"
+        ],
+        [
+          "spades",
+          "black"
+        ]
+      ],
+      "relationshipLabel": "A suit and its ink color",
+      "explanation": "In a standard two-color deck, hearts are printed in red and spades in black."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "checkers",
+          "squares"
+        ],
+        [
+          "backgammon",
+          "triangles"
+        ]
+      ],
+      "relationshipLabel": "The shape of a space on the board",
+      "explanation": "In checkers, you jump from square to square. In backgammon, the spaces are long triangles called points."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "queen",
+          "one"
+        ],
+        [
+          "pawn",
+          "eight"
+        ]
+      ],
+      "relationshipLabel": "How many of each piece a chess player starts with",
+      "explanation": "Each side begins with one queen beside the king and eight pawns lined up in front."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "snake eyes",
+          "double ones"
+        ],
+        [
+          "boxcars",
+          "double sixes"
+        ]
+      ],
+      "relationshipLabel": "Nicknames for the lowest and highest rolls",
+      "explanation": "Roll two ordinary dice. Double ones give you snake eyes, a pair of lonely dots. Double sixes give you boxcars, two faces packed with dots."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "hearts",
+      "definition": "The playing card suit marked with a symbol of love."
+    },
+    {
+      "word": "red",
+      "definition": "The color of ripe cherries."
+    },
+    {
+      "word": "spades",
+      "definition": "The playing card suit marked with a pointed leaf shape on a stem."
+    },
+    {
+      "word": "black",
+      "definition": "The color of coal."
+    },
+    {
+      "word": "checkers",
+      "definition": "A board game in which players capture pieces by jumping over them."
+    },
+    {
+      "word": "squares",
+      "definition": "Four-sided shapes with equal sides and right angles."
+    },
+    {
+      "word": "backgammon",
+      "definition": "A game in which two players roll dice to race their pieces around a board and off it."
+    },
+    {
+      "word": "triangles",
+      "definition": "Flat shapes with three straight sides."
+    },
+    {
+      "word": "queen",
+      "definition": "A chess piece that can move any distance along an open row, column or diagonal."
+    },
+    {
+      "word": "one",
+      "definition": "A single unit."
+    },
+    {
+      "word": "pawn",
+      "definition": "A chess piece that normally moves straight ahead but captures diagonally."
+    },
+    {
+      "word": "eight",
+      "definition": "The number of legs on a spider."
+    },
+    {
+      "word": "snake eyes",
+      "definition": "A gambling expression for a roll named after a reptile’s gaze."
+    },
+    {
+      "word": "double ones",
+      "definition": "A roll in which each die shows a single dot."
+    },
+    {
+      "word": "boxcars",
+      "definition": "Enclosed railway freight cars, also the nickname for a dice roll."
+    },
+    {
+      "word": "double sixes",
+      "definition": "A roll in which each die shows half a dozen dots."
+    }
+  ],
+  "date": "2027-02-24"
+}

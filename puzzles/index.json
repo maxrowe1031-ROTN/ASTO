@@ -828,6 +828,18 @@
       "id": "asto-auto-2026-12-21t13-34-37-942z-morning-2026-12-21-2",
       "title": "Flying Colors",
       "date": "2027-02-23"
+    },
+    {
+      "slug": "auto-2026-12-22t13-27-51-263z-morning-2026-12-22-1",
+      "id": "asto-auto-2026-12-22t13-27-51-263z-morning-2026-12-22-1",
+      "title": "Game Night",
+      "date": "2027-02-24"
+    },
+    {
+      "slug": "auto-2026-12-22t13-27-51-898z-morning-2026-12-22-2",
+      "id": "asto-auto-2026-12-22t13-27-51-898z-morning-2026-12-22-2",
+      "title": "What’s That Sound?",
+      "date": "2027-02-25"
     }
   ]
 }
