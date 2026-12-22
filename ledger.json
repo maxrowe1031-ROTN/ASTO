@@ -418,14 +418,20 @@
       "date": "2027-02-23"
     },
     "morning-2026-12-22-1": {
-      "state": "claimed",
+      "state": "delivered",
       "owner": "889a78a0-1d19-4ffe-a25a-ea0298e53385",
-      "claimedAt": "2026-12-22T13:26:12.219Z"
+      "claimedAt": "2026-12-22T13:26:12.219Z",
+      "runId": "2026-12-22T13-27-51.263Z-morning-2026-12-22-1",
+      "slug": "auto-2026-12-22t13-27-51-263z-morning-2026-12-22-1",
+      "date": "2027-02-24"
     },
     "morning-2026-12-22-2": {
-      "state": "claimed",
+      "state": "delivered",
       "owner": "889a78a0-1d19-4ffe-a25a-ea0298e53385",
-      "claimedAt": "2026-12-22T13:26:12.221Z"
+      "claimedAt": "2026-12-22T13:26:12.221Z",
+      "runId": "2026-12-22T13-27-51.898Z-morning-2026-12-22-2",
+      "slug": "auto-2026-12-22t13-27-51-898z-morning-2026-12-22-2",
+      "date": "2027-02-25"
     }
   }
 }
