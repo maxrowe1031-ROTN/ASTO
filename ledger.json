@@ -432,6 +432,16 @@
       "runId": "2026-12-22T13-27-51.898Z-morning-2026-12-22-2",
       "slug": "auto-2026-12-22t13-27-51-898z-morning-2026-12-22-2",
       "date": "2027-02-25"
+    },
+    "morning-2026-12-31-1": {
+      "state": "claimed",
+      "owner": "57e990a1-a111-44f8-b7be-bfc76abf4c26",
+      "claimedAt": "2026-12-31T13:34:57.882Z"
+    },
+    "morning-2026-12-31-2": {
+      "state": "claimed",
+      "owner": "57e990a1-a111-44f8-b7be-bfc76abf4c26",
+      "claimedAt": "2026-12-31T13:34:57.911Z"
     }
   }
 }
