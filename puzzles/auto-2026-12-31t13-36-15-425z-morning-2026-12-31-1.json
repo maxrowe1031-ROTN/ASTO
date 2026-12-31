@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-31t13-36-15-425z-morning-2026-12-31-1",
+  "title": "A Body of Clues",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "helmet",
+          "head"
+        ],
+        [
+          "mitten",
+          "hand"
+        ]
+      ],
+      "relationshipLabel": "What each covering protects",
+      "explanation": "A helmet shields your head from a blow. A mitten keeps your hand safe from the cold."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "incisor",
+          "cut"
+        ],
+        [
+          "molar",
+          "grind"
+        ]
+      ],
+      "relationshipLabel": "A tooth and the job its shape suits",
+      "explanation": "The thin edge of an incisor cuts into an apple. The broad surface of a molar grinds each bite into smaller pieces."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "elbow",
+          "hinge"
+        ],
+        [
+          "hip",
+          "ball and socket"
+        ]
+      ],
+      "relationshipLabel": "A joint and its mechanical design",
+      "explanation": "Bend and straighten your elbow and it swings like a hinge. Your hip can turn in several directions because the thighbone fits into the pelvis like a ball in a socket."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "Achilles",
+          "tendon"
+        ],
+        [
+          "Adam",
+          "apple"
+        ]
+      ],
+      "relationshipLabel": "A name that completes an anatomy term",
+      "explanation": "The Achilles tendon joins your calf muscles to your heel. The bump at the front of your throat is known as your Adam’s apple."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "helmet",
+      "definition": "A hard covering worn for safety while riding or playing sports."
+    },
+    {
+      "word": "head",
+      "definition": "The part of the body that houses the brain."
+    },
+    {
+      "word": "mitten",
+      "definition": "A warm covering with a separate space for the thumb and a shared space for the fingers."
+    },
+    {
+      "word": "hand",
+      "definition": "The part of the body at the end of the wrist, used for grasping."
+    },
+    {
+      "word": "incisor",
+      "definition": "A front tooth with a thin, chisel-shaped edge."
+    },
+    {
+      "word": "cut",
+      "definition": "To divide something with a sharp edge."
+    },
+    {
+      "word": "molar",
+      "definition": "A broad tooth near the back of the mouth."
+    },
+    {
+      "word": "grind",
+      "definition": "To break something into small pieces by pressing and rubbing."
+    },
+    {
+      "word": "elbow",
+      "definition": "The joint between the upper arm and the forearm."
+    },
+    {
+      "word": "hinge",
+      "definition": "A fitting that lets a door swing around a fixed axis."
+    },
+    {
+      "word": "hip",
+      "definition": "The joint where the upper leg meets the pelvis."
+    },
+    {
+      "word": "ball and socket",
+      "definition": "A mechanism in which a rounded end swivels inside a cup."
+    },
+    {
+      "word": "Achilles",
+      "definition": "A Greek warrior in stories of the Trojan War."
+    },
+    {
+      "word": "tendon",
+      "definition": "A tough band of tissue that connects muscle to bone."
+    },
+    {
+      "word": "Adam",
+      "definition": "The first man in the biblical account of creation."
+    },
+    {
+      "word": "apple",
+      "definition": "A round orchard fruit with a core and crisp flesh."
+    }
+  ],
+  "date": "2027-02-26"
+}

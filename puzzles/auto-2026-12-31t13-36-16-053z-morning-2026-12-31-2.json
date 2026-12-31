@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2026-12-31t13-36-16-053z-morning-2026-12-31-2",
+  "title": "Follow the Money",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "nickel",
+          "five cents"
+        ],
+        [
+          "quarter",
+          "twenty-five cents"
+        ]
+      ],
+      "relationshipLabel": "A U.S. coin and its face value",
+      "explanation": "A nickel is worth five cents. A quarter is worth twenty-five cents, so it takes five nickels to match it."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "Mexico",
+          "peso"
+        ],
+        [
+          "Japan",
+          "yen"
+        ]
+      ],
+      "relationshipLabel": "The currency you spend in each country",
+      "explanation": "Prices in Mexico are quoted in pesos. In Japan, the unit of currency is the yen."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "bull",
+          "rising"
+        ],
+        [
+          "bear",
+          "falling"
+        ]
+      ],
+      "relationshipLabel": "The animal and the market trend it names",
+      "explanation": "A bull market is a stretch of rising prices. A bear market is a stretch of falling prices."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "Hamilton",
+          "ten dollars"
+        ],
+        [
+          "Franklin",
+          "one hundred dollars"
+        ]
+      ],
+      "relationshipLabel": "The portrait on the front of a U.S. bill",
+      "explanation": "Alexander Hamilton appears on the ten-dollar bill and Benjamin Franklin on the hundred. Neither man served as president."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "nickel",
+      "definition": "A silvery metal and the name of a U.S. coin that contains it."
+    },
+    {
+      "word": "five cents",
+      "definition": "One twentieth of a dollar."
+    },
+    {
+      "word": "quarter",
+      "definition": "A U.S. coin with a ridged edge and a portrait of George Washington."
+    },
+    {
+      "word": "twenty-five cents",
+      "definition": "The amount you get by dividing a dollar equally among four people."
+    },
+    {
+      "word": "Mexico",
+      "definition": "A North American country that borders the United States, Guatemala and Belize."
+    },
+    {
+      "word": "peso",
+      "definition": "A currency unit used in several Latin American countries and the Philippines."
+    },
+    {
+      "word": "Japan",
+      "definition": "An East Asian island nation whose capital is Tokyo."
+    },
+    {
+      "word": "yen",
+      "definition": "A currency unit written with the symbol ¥."
+    },
+    {
+      "word": "bull",
+      "definition": "A fully grown male bovine."
+    },
+    {
+      "word": "rising",
+      "definition": "Moving upward or increasing in value."
+    },
+    {
+      "word": "bear",
+      "definition": "A large mammal with thick fur, powerful paws and a short tail."
+    },
+    {
+      "word": "falling",
+      "definition": "Moving downward or decreasing in value."
+    },
+    {
+      "word": "Hamilton",
+      "definition": "The surname of the first U.S. secretary of the Treasury."
+    },
+    {
+      "word": "ten dollars",
+      "definition": "The combined value of a pair of five-dollar bills."
+    },
+    {
+      "word": "Franklin",
+      "definition": "The surname of the Philadelphia printer and inventor who helped draft the Declaration of Independence."
+    },
+    {
+      "word": "one hundred dollars",
+      "definition": "The combined value of five twenty-dollar bills."
+    }
+  ],
+  "date": "2027-02-27"
+}
