@@ -1,0 +1,143 @@
+{
+  "id": "asto-auto-2027-01-01t13-27-10-685z-morning-2027-01-01-1",
+  "title": "Rock Solid",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "island",
+          "water"
+        ],
+        [
+          "oasis",
+          "desert"
+        ]
+      ],
+      "relationshipLabel": "A place and what surrounds it",
+      "explanation": "An island is a patch of land surrounded by water. An oasis is a patch of fertile ground surrounded by desert."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "stalactite",
+          "ceiling"
+        ],
+        [
+          "stalagmite",
+          "floor"
+        ]
+      ],
+      "relationshipLabel": "Where a cave formation starts",
+      "explanation": "A stalactite hangs from the ceiling. A stalagmite grows up from the floor. If they meet, they form a column."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "limestone",
+          "marble"
+        ],
+        [
+          "shale",
+          "slate"
+        ]
+      ],
+      "relationshipLabel": "A rock and what heat and pressure can turn it into",
+      "explanation": "Buried deep enough, limestone can recrystallize into marble. Heat and pressure can also turn shale into slate, which splits into thin sheets."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "talc",
+          "one"
+        ],
+        [
+          "diamond",
+          "ten"
+        ]
+      ],
+      "relationshipLabel": "The two ends of the Mohs hardness scale",
+      "explanation": "Talc sets the soft end of the scale at one. Diamond sets the hard end at ten. The test is which mineral can scratch the other."
+    }
+  ],
+  "glossary": [
+    {
+      "word": "talc",
+      "definition": "A mineral so soft you can scratch it with a fingernail."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "island",
+      "definition": "A piece of land completely cut off from the mainland by a sea, lake or river."
+    },
+    {
+      "word": "water",
+      "definition": "The liquid that fills rivers, lakes and oceans."
+    },
+    {
+      "word": "oasis",
+      "definition": "A fertile spot fed by a spring or other source of moisture in an otherwise arid region."
+    },
+    {
+      "word": "desert",
+      "definition": "A region that receives very little precipitation."
+    },
+    {
+      "word": "stalactite",
+      "definition": "A mineral deposit that grows downward from an overhanging surface."
+    },
+    {
+      "word": "ceiling",
+      "definition": "The upper inside surface of an enclosed space."
+    },
+    {
+      "word": "stalagmite",
+      "definition": "A mound or spire built up by mineral-rich drops landing in the same spot."
+    },
+    {
+      "word": "floor",
+      "definition": "The bottom surface of a room or cave."
+    },
+    {
+      "word": "limestone",
+      "definition": "A sedimentary rock made mostly of calcium carbonate, often from ancient shells."
+    },
+    {
+      "word": "marble",
+      "definition": "A crystalline rock often polished for sculptures and countertops."
+    },
+    {
+      "word": "shale",
+      "definition": "A fine-grained sedimentary rock formed from layers of mud."
+    },
+    {
+      "word": "slate",
+      "definition": "A fine-grained rock that splits into flat sheets used for roofing."
+    },
+    {
+      "word": "talc",
+      "definition": "A soft mineral with a smooth, soapy feel."
+    },
+    {
+      "word": "one",
+      "definition": "The smallest positive whole number."
+    },
+    {
+      "word": "diamond",
+      "definition": "A crystal of carbon prized as a gemstone and used in cutting tools."
+    },
+    {
+      "word": "ten",
+      "definition": "The number of fingers on a typical pair of hands, counting thumbs."
+    }
+  ],
+  "date": "2027-02-28"
+}

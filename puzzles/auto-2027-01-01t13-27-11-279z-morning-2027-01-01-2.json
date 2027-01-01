@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2027-01-01t13-27-11-279z-morning-2027-01-01-2",
+  "title": "Roll the Credits",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "comedy",
+          "amuse"
+        ],
+        [
+          "horror",
+          "frighten"
+        ]
+      ],
+      "relationshipLabel": "A film genre and what it aims to do",
+      "explanation": "A comedy sets out to amuse you. A horror movie sets out to frighten you. A good spoof might manage both."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "screenwriter",
+          "script"
+        ],
+        [
+          "composer",
+          "score"
+        ]
+      ],
+      "relationshipLabel": "Who wrote which part of the movie?",
+      "explanation": "The screenwriter writes the script that guides the actors. The composer writes the score that guides the musicians."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "prequel",
+          "earlier"
+        ],
+        [
+          "sequel",
+          "later"
+        ]
+      ],
+      "relationshipLabel": "Where the new story fits on the timeline",
+      "explanation": "A prequel takes you to events earlier in the story. A sequel picks up later. Both films can arrive in theaters after the original."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "pan",
+          "side to side"
+        ],
+        [
+          "tilt",
+          "up and down"
+        ]
+      ],
+      "relationshipLabel": "How a camera turns from a fixed spot",
+      "explanation": "Pan the camera from side to side as if shaking your head no. Tilt it up and down as if nodding yes."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "comedy",
+      "definition": "A story built around jokes, comic situations or playful misunderstandings."
+    },
+    {
+      "word": "amuse",
+      "definition": "To entertain someone or make them laugh."
+    },
+    {
+      "word": "horror",
+      "definition": "A genre that explores fear, dread and the disturbing."
+    },
+    {
+      "word": "frighten",
+      "definition": "To make someone feel afraid."
+    },
+    {
+      "word": "screenwriter",
+      "definition": "A person who writes stories and dialogue for movies or television."
+    },
+    {
+      "word": "script",
+      "definition": "A written plan for a production, including dialogue and action."
+    },
+    {
+      "word": "composer",
+      "definition": "A person who creates original music."
+    },
+    {
+      "word": "score",
+      "definition": "The music written to accompany a film or play."
+    },
+    {
+      "word": "prequel",
+      "definition": "A work that explores the lead-up to events in an existing story."
+    },
+    {
+      "word": "earlier",
+      "definition": "Closer to the beginning of a period of time."
+    },
+    {
+      "word": "sequel",
+      "definition": "A work that continues a story beyond its original ending."
+    },
+    {
+      "word": "later",
+      "definition": "Further along in time."
+    },
+    {
+      "word": "pan",
+      "definition": "To pivot a camera horizontally while filming."
+    },
+    {
+      "word": "side to side",
+      "definition": "Across a space from left to right and back."
+    },
+    {
+      "word": "tilt",
+      "definition": "To angle a camera vertically while filming."
+    },
+    {
+      "word": "up and down",
+      "definition": "Toward a higher position and then a lower one."
+    }
+  ],
+  "date": "2027-03-01"
+}

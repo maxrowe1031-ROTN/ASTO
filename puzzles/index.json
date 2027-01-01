@@ -852,6 +852,18 @@
       "id": "asto-auto-2026-12-31t13-36-16-053z-morning-2026-12-31-2",
       "title": "Follow the Money",
       "date": "2027-02-27"
+    },
+    {
+      "slug": "auto-2027-01-01t13-27-10-685z-morning-2027-01-01-1",
+      "id": "asto-auto-2027-01-01t13-27-10-685z-morning-2027-01-01-1",
+      "title": "Rock Solid",
+      "date": "2027-02-28"
+    },
+    {
+      "slug": "auto-2027-01-01t13-27-11-279z-morning-2027-01-01-2",
+      "id": "asto-auto-2027-01-01t13-27-11-279z-morning-2027-01-01-2",
+      "title": "Roll the Credits",
+      "date": "2027-03-01"
     }
   ]
 }
