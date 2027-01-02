@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2027-01-02t13-29-13-369z-morning-2027-01-02-1",
+  "title": "A Walk Through the Gallery",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "portrait",
+          "person"
+        ],
+        [
+          "landscape",
+          "scenery"
+        ]
+      ],
+      "relationshipLabel": "The usual subject of the picture",
+      "explanation": "A portrait captures the likeness of a person. A landscape captures the scenery of a place."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "easel",
+          "canvas"
+        ],
+        [
+          "pedestal",
+          "statue"
+        ]
+      ],
+      "relationshipLabel": "A stand and what it holds up",
+      "explanation": "A painter props a canvas on an easel. A gallery sets a statue on a pedestal."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "stippling",
+          "dots"
+        ],
+        [
+          "hatching",
+          "parallel lines"
+        ]
+      ],
+      "relationshipLabel": "The marks that build up the shading",
+      "explanation": "Stippling builds shadows out of tiny dots. Hatching uses parallel lines. In either technique, crowding the marks together makes the shadow darker."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "Hokusai",
+          "The Great Wave"
+        ],
+        [
+          "Munch",
+          "The Scream"
+        ]
+      ],
+      "relationshipLabel": "The artist behind an iconic image",
+      "explanation": "Katsushika Hokusai sent a wall of water curling over boats in The Great Wave. Edvard Munch gave us the open-mouthed figure beneath a fiery sky in The Scream."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "portrait",
+      "definition": "A picture made to capture the appearance and character of its subject."
+    },
+    {
+      "word": "person",
+      "definition": "An individual human being."
+    },
+    {
+      "word": "landscape",
+      "definition": "A view across an expanse of land, or a picture of that view."
+    },
+    {
+      "word": "scenery",
+      "definition": "The visible features of a place, such as its hills, fields and trees."
+    },
+    {
+      "word": "easel",
+      "definition": "An upright frame that holds artwork at a convenient angle."
+    },
+    {
+      "word": "canvas",
+      "definition": "Sturdy woven cloth often stretched over a frame for painting."
+    },
+    {
+      "word": "pedestal",
+      "definition": "A raised base used to support or display an object."
+    },
+    {
+      "word": "statue",
+      "definition": "A three-dimensional likeness of a figure, often carved or cast."
+    },
+    {
+      "word": "stippling",
+      "definition": "A way of shading by repeatedly touching the tip of a pen to the page."
+    },
+    {
+      "word": "dots",
+      "definition": "Small round marks."
+    },
+    {
+      "word": "hatching",
+      "definition": "A way of shading with a series of closely spaced pen or pencil strokes."
+    },
+    {
+      "word": "parallel lines",
+      "definition": "Straight paths in a plane that stay the same distance apart."
+    },
+    {
+      "word": "Hokusai",
+      "definition": "A Japanese artist known for woodblock prints and views of Mount Fuji."
+    },
+    {
+      "word": "The Great Wave",
+      "definition": "A print showing small boats in rough seas with a distant mountain framed by the water."
+    },
+    {
+      "word": "Munch",
+      "definition": "A Norwegian artist known for vivid depictions of emotion."
+    },
+    {
+      "word": "The Scream",
+      "definition": "An artwork showing a figure with hands raised to its face beside a railing."
+    }
+  ],
+  "date": "2027-03-02"
+}

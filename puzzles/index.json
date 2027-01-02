@@ -864,6 +864,18 @@
       "id": "asto-auto-2027-01-01t13-27-11-279z-morning-2027-01-01-2",
       "title": "Roll the Credits",
       "date": "2027-03-01"
+    },
+    {
+      "slug": "auto-2027-01-02t13-29-13-369z-morning-2027-01-02-1",
+      "id": "asto-auto-2027-01-02t13-29-13-369z-morning-2027-01-02-1",
+      "title": "A Walk Through the Gallery",
+      "date": "2027-03-02"
+    },
+    {
+      "slug": "auto-2027-01-02t13-29-13-936z-morning-2027-01-02-2",
+      "id": "asto-auto-2027-01-02t13-29-13-936z-morning-2027-01-02-2",
+      "title": "Going for Gold",
+      "date": "2027-03-03"
     }
   ]
 }

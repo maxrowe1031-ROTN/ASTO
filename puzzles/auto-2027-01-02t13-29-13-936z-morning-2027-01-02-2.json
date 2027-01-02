@@ -1,0 +1,137 @@
+{
+  "id": "asto-auto-2027-01-02t13-29-13-936z-morning-2027-01-02-2",
+  "title": "Going for Gold",
+  "sets": [
+    {
+      "id": "set-1",
+      "difficulty": 1,
+      "pairs": [
+        [
+          "archery",
+          "arrow"
+        ],
+        [
+          "badminton",
+          "shuttlecock"
+        ]
+      ],
+      "relationshipLabel": "What the athlete sends flying",
+      "explanation": "An archer releases an arrow toward a target. A badminton player hits a shuttlecock over a net."
+    },
+    {
+      "id": "set-2",
+      "difficulty": 2,
+      "pairs": [
+        [
+          "triathlon",
+          "three"
+        ],
+        [
+          "decathlon",
+          "ten"
+        ]
+      ],
+      "relationshipLabel": "How many parts make up the competition?",
+      "explanation": "A swim, a bike ride and a run make up the three stages of a triathlon. A decathlon combines the scores from ten track and field events."
+    },
+    {
+      "id": "set-3",
+      "difficulty": 3,
+      "pairs": [
+        [
+          "Fosbury flop",
+          "high jump"
+        ],
+        [
+          "front crawl",
+          "swimming"
+        ]
+      ],
+      "relationshipLabel": "The technique and where to use it",
+      "explanation": "In the high jump, the Fosbury flop takes you over the bar back first. In competitive swimming, the front crawl is the usual choice for freestyle races."
+    },
+    {
+      "id": "set-4",
+      "difficulty": 4,
+      "pairs": [
+        [
+          "luge",
+          "face up"
+        ],
+        [
+          "skeleton",
+          "face down"
+        ]
+      ],
+      "relationshipLabel": "How the rider lies on the sled",
+      "explanation": "In luge, riders lie face up and travel feet first. In skeleton, they lie face down and lead with their heads."
+    }
+  ],
+  "definitions": [
+    {
+      "word": "archery",
+      "definition": "A sport in which competitors shoot at a target with a bow."
+    },
+    {
+      "word": "arrow",
+      "definition": "A slender shaft with a point at the front and stabilizing fins or feathers at the rear."
+    },
+    {
+      "word": "badminton",
+      "definition": "A racket sport played across a net with a lightweight, cone-shaped projectile."
+    },
+    {
+      "word": "shuttlecock",
+      "definition": "A small, rounded base fitted with a skirt of feathers or plastic."
+    },
+    {
+      "word": "triathlon",
+      "definition": "An endurance race that takes competitors from the water to a bicycle and then onto a running course."
+    },
+    {
+      "word": "three",
+      "definition": "The number of sides on a triangle."
+    },
+    {
+      "word": "decathlon",
+      "definition": "A combined athletics competition that includes races, jumps and throws over two days."
+    },
+    {
+      "word": "ten",
+      "definition": "The whole number immediately after nine."
+    },
+    {
+      "word": "Fosbury flop",
+      "definition": "A technique named for an American athlete in which the body arches backward over a bar."
+    },
+    {
+      "word": "high jump",
+      "definition": "An event in which athletes take off from one foot to clear a raised horizontal bar."
+    },
+    {
+      "word": "front crawl",
+      "definition": "A stroke that combines alternating arm pulls with a flutter kick."
+    },
+    {
+      "word": "swimming",
+      "definition": "Moving through water using the body’s own motions."
+    },
+    {
+      "word": "luge",
+      "definition": "A racing sport in which riders steer a small sled with pressure from their legs and shoulders."
+    },
+    {
+      "word": "face up",
+      "definition": "Lying on your back with your eyes toward the sky."
+    },
+    {
+      "word": "skeleton",
+      "definition": "A winter racing sport in which a solo athlete runs alongside a sled before diving onto it."
+    },
+    {
+      "word": "face down",
+      "definition": "Lying on your stomach with your eyes toward the ground."
+    }
+  ],
+  "date": "2027-03-03"
+}
